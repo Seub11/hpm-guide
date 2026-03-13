@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head id="htmlHeader" data-doclevel="0">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>HPM Guide</title>
+    <script src="../js/jquery.min.js"></script>
+    <script src="../js/papaparse.js"></script>
+    <script src="../js/bootstrap.bundle.min.js"></script>
+    <script src="../js/cardCreator.js"></script>
+    <script src="../js/headerLoader.js"></script>
+  </head>
+  <body class="overflow-auto">
+    <!--Keyence Header-->
+    <div class="row mt-2 position-relative" id="frame">
+      <!--Menu-->
+      <div class="d-flex col my-auto lowFormat justify-content-start ms-2">
+        <div class="row" id="menu">
+          <!--Return Home-->
+          <div class="col-sm-auto justify-content-center lowFormat" style="padding-left: 0.5em;">
+            <nav style="--bs-breadcrumb-divider: '>';" aria-label="breadcrumb">
+              <ol class="breadcrumb lowFormat">
+                <li class="breadcrumb-item lowFormat"><a href="index.html" class="" name="003"></a></li>
+                <li class="breadcrumb-item active lowFormat" aria-current="page" name="021"></li>
+              </ol>
+            </nav>
+          </div>
+        </div>
+      </div>
+      <!--Title & Logo -->
+      <div id="titleLogo" data-title="021"></div>
+    </div>
+    <!--Sidebar-->
+    <div id="sideBarWrapper"></div>
+    <!--Content-->
+    <div id="mainBody" style="opacity: 0">
+      <!--Row 1-->
+      <div class="row mx-2">
+	  	  	 		
+		<script>createCard("SharePoint MEA",3,"","cards/SharePoint.png","S","...","793","LINK","https://keyence.sharepoint.com/sites/MEA_NE_KF/Produits%20MEA/Forms/AllItems.aspx","","","",0);</script>
+        <script>createCard("HPM G-Net link",3,"","icons/globe.svg","S","...","177","LINK","https://keyence.sharepoint.com/sites/Measurement_GLB","","","",0);</script>
+        <script>createCard("Téléchargement des DLL",3,"","icons/ticket.svg","S","...","Téléchargement des DLL","LINK","https://keyence.sharepoint.com/sites/Measurement_GLB/Lists/DLL/AllItems.aspx?viewid=f0b1d3fc%2Da728%2D4a42%2D8859%2Df8c00072be89","","","",0);</script>
+		<script>createCard("Téléchargement des drivers LabVIEW",3,"","icons/ticket.svg","S","...","Téléchargement des drivers LabVIEW","LINK","https://keyence.sharepoint.com/sites/Measurement_GLB/Lists/LabVIEW/AllItems.aspx","","","",0);</script>
+		<script>createCard("Certificat link",3,"","cards/certificat.png","S","...","Certificat (CE, CSA, UL, ISO ...) ","LINK","https://keyence.sharepoint.com/:f:/r/sites/MEA_NE_KF/Shared%20Documents/General/Certificats%20et%20documents?csf=1&web=1&e=8bC8Ee","","","",0);</script>
+		<script>createCard("Certificat FDA",3,"","cards/fda.png","S","...","Certificat FDA ","LINK","⁣Modèles certifiés : Numéro d'identification FDA | KEYENCE France","","","",0);</script>
+		<script>createCard("Repair Service Request link",3,"","icons/gavel.svg","S","...","Global Repair","LINK","https://keyencetec.outsystemsenterprise.com/GlobalRepairForSales/Main?pageId=1","","","",0);</script>
+        <script>createCard("Measurement Products Home link",3,"","icons/link.svg","S","...","Produit Mesure - Page d'accueil site de KF","LINK","https://www.keyence.fr/products/measure/","","","",0);</script>
+    
+		
+        <script>createCard("LK Links",3,"","products/lk-g5000.jpg","S","...","182","DROPDOWN","","","","",1);</script>
+          <script>createCard("LK-G5000 Links",6,"","products/lk-g5000.jpg","S","...","031","DROPDOWN","dropend","","","",1);</script>
+            <script>createCard("LK-G5000 Product Home Page",6,"","products/lk-g5000.jpg","S","...","187","LINK","https://www.keyence.fr/products/measure/laser-1d/lk-g5000/?search_sl=1","","","",1);</script>
+            <script>createCard("LK-G5000 Navigator Trial Download",6,"","products/lk-g5000.jpg","S","...","190","LINK","https://www.keyence.eu/download/download/confirmation/?dlAssetId=AS_88041","","","",1);</script>
+            <script>createCard("LK-G5000 Navigator Full Download",6,"","products/lk-g5000.jpg","S","...","191","LINK","https://www.keyence.eu/download/download/confirmation/?dlAssetId=AS_115861","","","",1);</script>
+          <script>closeDropdownLevel();</script>
+          <script>createCard("LK-G3000 Links",6,"","products/lk-g3000.png","S","...","030","DROPDOWN","dropend","","","",1);</script>
+            <script>createCard("LK-G3000 Product Home Page",6,"","products/lk-g3000.png","S","...","187","LINK","https://www.keyence.fr/products/measure/laser-1d/lk-g3000/?search_sl=1","","","",1);</script>
+            <script>createCard("LK-G3000 Navigator Trial Download",6,"","products/lk-g3000.png","S","...","190","LINK","https://www.keyence.eu/download/download/confirmation/?dlAssetId=AS_88038","","","",1);</script>
+            <script>createCard("LK-G3000 Navigator Full Download",6,"","products/lk-g3000.png","S","...","191","LINK","https://www.keyence.eu/download/download/confirmation/?dlAssetId=AS_115862","","","",1);</script>
+          <script>closeDropdownLevel();</script>
+        <script>finishDropdown();</script>
+        <script>createCard("LS Links",3,"","products/ls-9000.jpg","S","...","183","DROPDOWN","","","","",1);</script>
+          <script>createCard("LS-9000 Links",6,"","products/ls-9000.jpg","S","...","036","DROPDOWN","dropend","","","",1);</script>
+            <script>createCard("LS-9000 Product Home Page",6,"","products/ls-9000.jpg","S","...","187","LINK","https://www.keyence.fr/products/measure/micrometer/ls-9000/?search_sl=1","","","",1);</script>
+            <script>createCard("LS-9000 Navigator Trial Download",6,"","products/ls-9000.jpg","S","...","190","LINK","https://www.keyence.eu/download/download/confirmation/?dlAssetId=AS_88040","","","",1);</script>
+            <script>createCard("LS-9000 Navigator Full Download",6,"","products/ls-9000.jpg","S","...","191","LINK","https://www.keyence.eu/download/download/confirmation/?dlAssetId=AS_115863","","","",1);</script>
+          <script>closeDropdownLevel();</script>
+          <script>createCard("LS-7000 Links",6,"","products/ls-7000.jpg","S","...","035","DROPDOWN","dropend","","","",1);</script>
+            <script>createCard("LS-7000 Product Home Page",6,"","products/ls-7000.jpg","S","...","187","LINK","https://www.keyence.fr/products/measure/micrometer/ls-7000/?search_sl=1","","","",1);</script>
+            <script>createCard("LS-7000 Navigator Trial Download",6,"","products/ls-7000.jpg","S","...","190","LINK","https://www.keyence.eu/download/download/confirmation/?dlAssetId=AS_88037","","","",1);</script>
+            <script>createCard("LS-7000 Navigator Full Download",6,"","products/ls-7000.jpg","S","...","191","LINK","https://www.keyence.eu/download/download/confirmation/?dlAssetId=AS_115864","","","",1);</script>
+          <script>closeDropdownLevel();</script>
+        <script>finishDropdown();</script>
+        <script>createCard("CL Links",3,"","products/cl-3000.jpg","S","...","184","DROPDOWN","","","","",1);</script>
+          <script>createCard("CL-3000 Product Home Page",6,"","products/cl-3000.jpg","S","...","187","LINK","https://www.keyence.fr/products/measure/laser-1d/cl-3000/?search_sl=1","","","",1);</script>
+          <script>createCard("CL-3000 Product Support Page",6,"","products/cl-3000.jpg","S","...","188","LINK","https://www.keyence.fr/support/user/measure/cl-3000/","","","",1);</script>
+          <script>createCard("CL-3000 Navigator Full Download",6,"","products/cl-3000.jpg","S","...","191","LINK","https://www.keyence.eu/download/download/confirmation/?dlAssetId=AS_117158","","","",1);</script>
+	<script>createCard("CL-3000 Graisse recommandée",6,"","products/graisse-cl.jpg","S","...","197","LINK","https://www.thorlabs.com/thorproduct.cfm?partnumber=G608N3#:~:text=Nous%20voudrions%20effectuer%20une%20description","","","",1);</script>
+        <script>finishDropdown();</script>
+        <script>createCard("LJ Links",3,"","products/lj-x8000.jpg","S","...","185","DROPDOWN","","","","",1);</script>
+          <script>createCard("LJ-X8000 Links",6,"","products/lj-x8000.jpg","S","...","033","DROPDOWN","dropend","","","",1);</script>
+            <script>createCard("LJ-X8000 Product Home Page",6,"","products/lj-x8000.jpg","S","...","187","LINK","https://www.keyence.fr/products/measure/laser-2d/lj-x8000/?search_sl=1","","","",1);</script>
+            <script>createCard("LJ-X8000 Product Support Page",6,"","products/lj-x8000.jpg","S","...","188","LINK","https://www.keyence.fr/support/user/measure/lj-x8000/","","","",1);</script>
+            <script>createCard("LJ-X8000A Product Support Page",6,"","products/lj-x8000.jpg","S","...","214","LINK","https://www.keyence.fr/support/user/lj-x8000a/","","","",1);</script>
+            <script>createCard("LJ-X8000 Terminal Software Download Page",6,"","products/lj-x8000.jpg","S","...","192","LINK","https://www.keyence.eu/download/download/confirmation/?dlAssetId=AS_121893","","","",1);</script>
+            <script>createCard("LJ-X8000 Simulation Software Download Page",6,"","products/lj-x8000.jpg","S","...","193","LINK","https://www.keyence.fr/support/user/measure/lj-x8000/software/","","","",1);</script>
+            <script>createCard("LJ-X8000 Simulation Software Activation Page",6,"","products/lj-x8000.jpg","S","...","194","LINK","https://www.keyence.fr/support/software-activation/lj-x8000/","","","",1);</script>
+          <script>closeDropdownLevel();</script>
+ 	 <script>createCard("LJ-S8000 Links",6,"","products/lj-s8000.jpg","S","...","040","DROPDOWN","dropend","","","",1);</script>
+            <script>createCard("LJ-S8000 Product Home Page",6,"","products/lj-s8000.jpg","S","...","187","LINK","https://www.keyence.fr/support/user/measure/lj-s8000/","","","",1);</script>
+            <script>createCard("LJ-S8000 Product Support Page",6,"","products/lj-s8000.jpg","S","...","188","LINK","https://www.keyence.fr/support/user/","","","",1);</script>
+            <script>createCard("LJ-S8000PC Product Support Page",6,"","products/lj-s8000.jpg","S","...","196","LINK","https://www.keyence.fr/support/user/measure/lj-s8000_pc/","","","",1);</script>
+            <script>createCard("LJ-S8000 Software Download Page",6,"","products/lj-s8000.jpg","S","...","193","LINK","https://www.keyence.fr/support/user/measure/lj-s8000/software/","","","",1);</script>
+          <script>closeDropdownLevel();</script>
+
+          <script>createCard("LJ-V7000 Links",6,"","products/lj-v7000.jpg","S","...","032","DROPDOWN","dropend","","","",1);</script>
+            <script>createCard("LJ-V7000 Product Home Page",6,"","products/lj-v7000.jpg","S","...","187","LINK","https://www.keyence.eu/products/measure/laser-2d/lj-v/","","","",1);</script>
+            <script>createCard("LJ-V7000 Navigator Trial Download",6,"","products/lj-v7000.jpg","S","...","190","LINK","https://www.keyence.eu/download/download/confirmation/?dlAssetId=AS_88036","","","",1);</script>
+            <script>createCard("LJ-V7000 Navigator Full Download",6,"","products/lj-v7000.jpg","S","...","191","LINK","https://www.keyence.eu/download/download/confirmation/?dlAssetId=AS_115859","","","",1);</script>
+          <script>closeDropdownLevel();</script>
+        <script>finishDropdown();</script>
+        <script>createCard("TM Links",3,"","products/tm-x5000.jpg","S","...","186","DROPDOWN","","","","",1);</script>
+          <script>createCard("TM-X5000 Links",6,"","products/tm-x5000.jpg","S","...","038","DROPDOWN","dropend","","","",1);</script>
+            <script>createCard("TM-X5000 Product Home Page",6,"","products/tm-x5000.jpg","S","...","187","LINK","https://www.keyence.fr/products/measure/micrometer/tm-x5000/?search_sl=1","","","",1);</script>
+            <script>createCard("TM-X5000 Product Support Page",6,"","products/tm-x5000.jpg","S","...","188","LINK","https://www.keyence.fr/support/user/measure/tm-x5000/","","","",1);</script>
+            <script>createCard("TM-X5000 Navigator Full Download",6,"","products/tm-x5000.jpg","S","...","191","LINK","https://www.keyence.fr/support/user/measure/tm-x5000/software/","","","",1);</script>
+            <script>createCard("TM-X5000 Navigator Software Activation Page",6,"","products/tm-x5000.jpg","S","...","194","LINK","https://www.keyence.eu/support/software-activation/tm-x5000/","","","",1);</script>
+            <script>createCard("TM-X5000 Product Sharepoint Page",6,"","products/tm-x5000.jpg","S","...","189","LINK","https://keyence.sharepoint.com/sites/KIB-MEA-MANAGEMENT/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FKIB%2DMEA%2DMANAGEMENT%2FShared%20Documents%2FTM%2DX&viewid=0ebc9a3b%2Dd05a%2D4630%2D886a%2D7d99b4269192","","","",1);</script>
+          <script>closeDropdownLevel();</script>
+          <script>createCard("TM-3000 Links",6,"","products/tm-3000.png","S","...","037","DROPDOWN","dropend","","","",1);</script>
+            <script>createCard("TM-3000 Product Home Page",6,"","products/tm-3000.png","S","...","187","LINK","https://www.keyence.eu/products/measure/micrometer/tm-3000/","","","",1);</script>
+            <script>createCard("TM-3000 Navigator Trial Download",6,"","products/tm-3000.png","S","...","190","LINK","https://www.keyence.com/download/download/confirmation/?dlAssetId=AS_88035","","","",1);</script>
+            <script>createCard("TM-3000 Navigator Full Download",6,"","products/tm-3000.png","S","...","191","LINK","https://www.keyence.eu/download/download/confirmation/?dlAssetId=AS_115382","","","",1);</script>
+          <script>closeDropdownLevel();</script>
+        <script>finishDropdown();</script>
+      </div>
+    </div>
+  </body>
+</html>

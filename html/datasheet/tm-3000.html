@@ -1,0 +1,627 @@
+<!doctype html>
+<html lang="en">
+  <head id="htmlHeader" data-doclevel="1">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>HPM Guide</title>
+    <script src="../../js/jquery.min.js"></script>
+    <script src="../../js/papaparse.js"></script>
+    <script src="../../js/bootstrap.bundle.min.js"></script>
+    <script src="../../js/cardCreator.js"></script>
+    <script src="../../js/headerLoader.js"></script>
+  </head>
+  <body class="overflow-auto">
+    <!--Keyence Header-->
+    <div class="row mt-2 position-relative" id="frame">
+      <!--Menu-->
+      <div class="d-flex col my-auto lowFormat justify-content-start ms-2">
+        <div class="row" id="menu">
+          <!--Return Home-->
+          <div class="col-sm-auto justify-content-center lowFormat" style="padding-left: 0.5em;">
+            <nav style="--bs-breadcrumb-divider: '>';" aria-label="breadcrumb">
+              <ol class="breadcrumb lowFormat">
+                <li class="breadcrumb-item lowFormat"><a href="../index.html" class="" name="003"></a></li>
+                <li class="breadcrumb-item lowFormat"><a href="../datasheets.html" class="" name="024"></a></li>
+                <li class="breadcrumb-item active lowFormat" aria-current="page" name="037"></li>
+              </ol>
+            </nav>
+          </div>
+        </div>
+      </div>
+      <!--Title & Logo -->
+      <div id="titleLogo" data-title="037"></div>
+    </div>
+    <!--Sidebar-->
+    <div id="sideBarWrapper"></div>
+    <!--Content-->
+    <div id="mainBody" style="opacity: 0">
+      <!--Row 1-->
+      <div class="row mx-2">
+        <div class="col-12">
+            <div class="card text-center card-wrapper ">
+                <div class="card-body">
+                    <div class="container text-center">
+                        <div class="table-responsive">
+                            <table class="table table-hover align-middle text-center table-fit" style="table-layout: auto;">
+                                <thead class="align-middle" style="width: auto;">
+                                    <tr>
+                                      <td><input class="form-control" id="filter-1" onkeyup="filter6();" type="text" name="795" placeholder="Filter table"></td>
+                                      <td><input class="form-control" id="filter-2" onkeyup="filter6();" type="text" name="796" placeholder="Filter table"></td>
+                                      <td><input class="form-control" id="filter-3" onkeyup="filter6();" type="text" name="794" placeholder="Filter table"></td>
+                                      <td><input class="form-control" id="filter-4" onkeyup="filter6();" type="text" name="797" placeholder="Filter table"></td>
+                                      <td><input class="form-control" id="filter-5" onkeyup="filter6();" type="text" name="816" placeholder="Filter table"></td>
+                                      <td><input class="form-control" id="filter-6" onkeyup="filter6();" type="text" name="817" placeholder="Filter table"></td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="col" colspan="1" name="795"></th>
+                                        <th scope="col" colspan="1" name="796"></th>
+                                        <th scope="col" colspan="1" name="794"></th>
+                                        <th scope="col" colspan="1" name="797"></th>
+                                        <th scope="col" colspan="1" name="816"></th>
+                                        <th scope="col" colspan="1" name="817"></th>
+                                    </tr>
+                                </thead>
+                                <tbody style="width: auto;" id="filterTable">
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM006/TM006repeatabilityX1mm30mm60mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-006</td>
+                                        <td name="819"></td>
+										<td>X</td>
+                                        <td name="824" data-delayed-text-before="true">, 1 mm</td>
+                                        <td>★ 30 mm</td>
+                                        <td>★ 60 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM006/TM006repeatabilityY1mm30mm60mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-006</td>
+                                        <td name="819"></td>
+										<td>Y</td>
+                                        <td name="824" data-delayed-text-before="true">, 1 mm</td>
+                                        <td>★ 30 mm</td>
+                                        <td>★ 60 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM006/TM006repeatabilityTRY1mm30mm60mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-006</td>
+                                        <td name="819"></td>
+										<td>X</td>
+                                        <td name="824" data-delayed-text-before="true">, 1 mm</td>
+                                        <td>20, 25, 30, 35, 40 mm</td>
+                                        <td>★ 60 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM006/TM006repeatabilityaveX1mm30mm60mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-006</td>
+                                        <td name="843"></td>
+										<td>X</td>
+                                        <td name="824" data-delayed-text-before="true">, 1 mm</td>
+                                        <td>★ 30 mm</td>
+                                        <td>★ 60 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM006/TM006repeatabilityaveY1mm30mm60mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-006</td>
+                                        <td name="843"></td>
+										<td>Y</td>
+                                        <td name="824" data-delayed-text-before="true">, 1 mm</td>
+                                        <td>★ 30 mm</td>
+                                        <td>★ 60 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM006/TM006measurementaccuracyX1mm30mm60mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-006</td>
+                                        <td name="821"></td>
+										<td>X</td>
+                                        <td name="824" data-delayed-text-before="true">, 1 mm</td>
+                                        <td>★ 30 mm</td>
+                                        <td>★ 60 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM006/TM006measurementaccuracyY1mm30mm60mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-006</td>
+                                        <td name="821"></td>
+										<td>Y</td>
+                                        <td name="824" data-delayed-text-before="true">, 1 mm</td>
+                                        <td>★ 30 mm</td>
+                                        <td>★ 60 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM006/TM006measurementaccuracyY1mm20mm60mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-006</td>
+                                        <td name="821"></td>
+										<td>Y</td>
+                                        <td name="824" data-delayed-text-before="true">, 1 mm</td>
+                                        <td>20, 25, 28, 29, 30, 31, 32, 35, 40 mm</td>
+                                        <td>★ 60 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM006/TM006measurementaccuracyTRY1mm30mm60mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-006</td>
+                                        <td name="822"></td>
+										<td>Y</td>
+                                        <td name="824" data-delayed-text-before="true">, 1 mm</td>
+                                        <td></td>
+                                        <td>★ 60 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM006/TM006GapY1mm30mm60mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-006</td>
+                                        <td name="823"></td>
+										<td>Y</td>
+                                        <td></td>
+                                        <td>★ 30 mm</td>
+                                        <td>★ 60 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM006/TM006LinearityX1mm30mm60mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-006</td>
+                                        <td name="820"></td>
+										<td>X</td>
+                                        <td name="824" data-delayed-text-before="true">, 1 mm</td>
+                                        <td>★ 30 mm</td>
+                                        <td>★ 60 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM006/TM006repeatabilityY1mm30mm100mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-006</td>
+                                        <td name="819"></td>
+										<td>Y</td>
+                                        <td name="824" data-delayed-text-before="true">, 1 mm</td>
+                                        <td>★ 30 mm</td>
+                                        <td>100 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM006/TM006repeatabilityaveY1mm30mm100mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-006</td>
+                                        <td name="843"></td>
+										<td>Y</td>
+                                        <td name="824" data-delayed-text-before="true">, 1 mm</td>
+                                        <td>★ 30 mm</td>
+                                        <td>100 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM006/TM006measurementaccuracyY1mm30mm100mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-006</td>
+                                        <td name="821"></td>
+										<td>Y</td>
+                                        <td name="824" data-delayed-text-before="true">, 1 mm</td>
+                                        <td>★ 30 mm</td>
+                                        <td>100 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM006/TM006GapY1mm30mm100mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-006</td>
+                                        <td name="823"></td>
+										<td>Y</td>
+                                        <td></td>
+                                        <td>★ 30 mm</td>
+                                        <td>100 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM040/TM040repeatabilityX10mm90mm180mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-040</td>
+                                        <td name="819"></td>
+										<td>X</td>
+                                        <td name="824" data-delayed-text-before="true">, 10 mm</td>
+                                        <td>★ 90 mm</td>
+                                        <td>★ 180 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM040/TM040repeatabilityY10mm90mm180mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-040</td>
+                                        <td name="819"></td>
+										<td>Y</td>
+                                        <td name="824" data-delayed-text-before="true">, 10 mm</td>
+                                        <td>★ 90 mm</td>
+                                        <td>★ 180 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM040/TM040repeatabilityTRY10mm90mm180mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-040</td>
+                                        <td name="819"></td>
+										<td>X</td>
+                                        <td name="824" data-delayed-text-before="true">, 10 mm</td>
+                                        <td>80, 85, 90, 95, 100 mm</td>
+                                        <td>★ 180 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM040/TM040repeatabilityaveX10mm90mm180mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-040</td>
+                                        <td name="843"></td>
+										<td>X</td>
+                                        <td name="824" data-delayed-text-before="true">, 10 mm</td>
+                                        <td>★ 90 mm</td>
+                                        <td>★ 180 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM040/TM040repeatabilityaveY10mm90mm180mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-040</td>
+                                        <td name="843"></td>
+										<td>Y</td>
+                                        <td name="824" data-delayed-text-before="true">, 10 mm</td>
+                                        <td>★ 90 mm</td>
+                                        <td>★ 180 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM040/TM040measurementaccuracyX10mm90mm180mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-040</td>
+                                        <td name="821"></td>
+										<td>X</td>
+                                        <td name="824" data-delayed-text-before="true">, 10 mm</td>
+                                        <td>★ 90 mm</td>
+                                        <td>★ 180 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM040/TM040measurementaccuracyY10mm90mm180mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-040</td>
+                                        <td name="821"></td>
+										<td>Y</td>
+                                        <td name="824" data-delayed-text-before="true">, 10 mm</td>
+                                        <td>★ 90 mm</td>
+                                        <td>★ 180 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM040/TM040measurementaccuracyY10mm20mm180mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-040</td>
+                                        <td name="821"></td>
+										<td>Y</td>
+                                        <td name="824" data-delayed-text-before="true">, 10 mm</td>
+                                        <td>40, 60, 70, 80, 85, 90, 95, 100, 110, 120, 140 mm</td>
+                                        <td>★ 180 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM040/TM040measurementaccuracyTRY10mm90mm180mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-040</td>
+                                        <td name="822"></td>
+										<td>Y</td>
+                                        <td name="824" data-delayed-text-before="true">, 10 mm</td>
+                                        <td></td>
+                                        <td>★ 180 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM040/TM040GapY10mm90mm180mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-040</td>
+                                        <td name="823"></td>
+										<td>Y</td>
+                                        <td></td>
+                                        <td>★ 90 mm</td>
+                                        <td>★ 180 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM040/TM040LinearityX10mm90mm180mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-040</td>
+                                        <td name="820"></td>
+										<td>X</td>
+                                        <td name="824" data-delayed-text-before="true">, 10 mm</td>
+                                        <td>★ 90 mm</td>
+                                        <td>★ 180 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM040/TM040repeatabilityY10mm90mm300mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-040</td>
+                                        <td name="819"></td>
+										<td>Y</td>
+                                        <td name="824" data-delayed-text-before="true">, 10 mm</td>
+                                        <td>★ 90 mm</td>
+                                        <td>300 mm</td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM040/TM040repeatabilityY10mm150mm300mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-040</td>
+                                        <td name="819"></td>
+										<td>Y</td>
+                                        <td name="824" data-delayed-text-before="true">, 10 mm</td>
+                                        <td>150 mm</td>
+                                        <td>300 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM040/TM040repeatabilityaveY10mm90mm300mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-040</td>
+                                        <td name="843"></td>
+										<td>Y</td>
+                                        <td name="824" data-delayed-text-before="true">, 10 mm</td>
+                                        <td>★ 90 mm</td>
+                                        <td>300 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM040/TM040repeatabilityaveY10mm150mm300mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-040</td>
+                                        <td name="843"></td>
+										<td>Y</td>
+                                        <td name="824" data-delayed-text-before="true">, 10 mm</td>
+                                        <td>150 mm</td>
+                                        <td>300 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM040/TM040measurementaccuracyY10mm90mm300mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-040</td>
+                                        <td name="821"></td>
+										<td>Y</td>
+                                        <td name="824" data-delayed-text-before="true">, 10 mm</td>
+                                        <td>★ 90 mm</td>
+                                        <td>300 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM040/TM040measurementaccuracyY10mm150mm300mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-040</td>
+                                        <td name="821"></td>
+										<td>Y</td>
+                                        <td name="824" data-delayed-text-before="true">, 10 mm</td>
+                                        <td>150 mm</td>
+                                        <td>300 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM040/TM040GapY10mm90mm300mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-040</td>
+                                        <td name="823"></td>
+										<td>Y</td>
+                                        <td></td>
+                                        <td>★ 90 mm</td>
+                                        <td>300 mm</td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM040/TM040GapY10mm150mm300mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-040</td>
+                                        <td name="823"></td>
+										<td>Y</td>
+                                        <td></td>
+                                        <td>150 mm</td>
+                                        <td>300 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM040/TM040repeatabilityY10mm90mm500mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-040</td>
+                                        <td name="819"></td>
+										<td>Y</td>
+                                        <td name="824" data-delayed-text-before="true">, 10 mm</td>
+                                        <td>★ 90 mm</td>
+                                        <td>500 mm</td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM040/TM040repeatabilityY10mm250mm500mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-040</td>
+                                        <td name="819"></td>
+										<td>Y</td>
+                                        <td name="824" data-delayed-text-before="true">, 10 mm</td>
+                                        <td>250 mm</td>
+                                        <td>500 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM040/TM040repeatabilityaveY10mm90mm500mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-040</td>
+                                        <td name="843"></td>
+										<td>Y</td>
+                                        <td name="824" data-delayed-text-before="true">, 10 mm</td>
+                                        <td>★ 90 mm</td>
+                                        <td>500 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM040/TM040repeatabilityaveY10mm250mm500mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-040</td>
+                                        <td name="843"></td>
+										<td>Y</td>
+                                        <td name="824" data-delayed-text-before="true">, 10 mm</td>
+                                        <td>250 mm</td>
+                                        <td>500 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM040/TM040measurementaccuracyY10mm90mm500mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-040</td>
+                                        <td name="821"></td>
+										<td>Y</td>
+                                        <td name="824" data-delayed-text-before="true">, 10 mm</td>
+                                        <td>★ 90 mm</td>
+                                        <td>500 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM040/TM040measurementaccuracyY10mm250mm500mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-040</td>
+                                        <td name="821"></td>
+										<td>Y</td>
+                                        <td name="824" data-delayed-text-before="true">, 10 mm</td>
+                                        <td>250 mm</td>
+                                        <td>500 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM040/TM040GapY10mm90mm500mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-040</td>
+                                        <td name="823"></td>
+										<td>Y</td>
+                                        <td></td>
+                                        <td>★ 90 mm</td>
+                                        <td>500 mm</td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM040/TM040GapY10mm250mm500mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-040</td>
+                                        <td name="823"></td>
+										<td>Y</td>
+                                        <td></td>
+                                        <td>250 mm</td>
+                                        <td>500 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM065/TM065repeatabilityX20mm160mm270mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-065</td>
+                                        <td name="819"></td>
+										<td>X</td>
+                                        <td name="824" data-delayed-text-before="true">, 20 mm</td>
+                                        <td>★ 160 mm</td>
+                                        <td>★ 270 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM065/TM065repeatabilityY20mm160mm270mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-065</td>
+                                        <td name="819"></td>
+										<td>Y</td>
+                                        <td name="824" data-delayed-text-before="true">, 20 mm</td>
+                                        <td>★ 160 mm</td>
+                                        <td>★ 270 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM065/TM065repeatabilityTRY20mm160mm270mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-065</td>
+                                        <td name="819"></td>
+										<td>X</td>
+                                        <td name="824" data-delayed-text-before="true">, 20 mm</td>
+                                        <td>110, 130, 140, 150, 155, 160, 165, 170, 180, 190, 210 mm</td>
+                                        <td>★ 270 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM065/TM065repeatabilityaveX20mm160mm270mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-065</td>
+                                        <td name="843"></td>
+										<td>X</td>
+                                        <td name="824" data-delayed-text-before="true">, 20 mm</td>
+                                        <td>★ 160 mm</td>
+                                        <td>★ 270 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM065/TM065repeatabilityaveY20mm160mm270mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-065</td>
+                                        <td name="843"></td>
+										<td>Y</td>
+                                        <td name="824" data-delayed-text-before="true">, 20 mm</td>
+                                        <td>★ 160 mm</td>
+                                        <td>★ 270 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM065/TM065measurementaccuracyX20mm160mm270mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-065</td>
+                                        <td name="821"></td>
+										<td>X</td>
+                                        <td name="824" data-delayed-text-before="true">, 20 mm</td>
+                                        <td>★ 160 mm</td>
+                                        <td>★ 270 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM065/TM065measurementaccuracyY20mm160mm270mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-065</td>
+                                        <td name="821"></td>
+										<td>Y</td>
+                                        <td name="824" data-delayed-text-before="true">, 20 mm</td>
+                                        <td>★ 160 mm</td>
+                                        <td>★ 270 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM065/TM065measurementaccuracyY20mm20mm270mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-065</td>
+                                        <td name="821"></td>
+										<td>Y</td>
+                                        <td name="824" data-delayed-text-before="true">, 20 mm</td>
+                                        <td>110, 130, 140, 150, 155, 160, 165, 170, 180, 190, 210 mm</td>
+                                        <td>★ 270 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM065/TM065measurementaccuracyTRY20mm160mm270mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-065</td>
+                                        <td name="822"></td>
+										<td>Y</td>
+                                        <td name="824" data-delayed-text-before="true">, 20 mm</td>
+                                        <td></td>
+                                        <td>★ 270 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM065/TM065GapY20mm160mm270mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-065</td>
+                                        <td name="823"></td>
+										<td>Y</td>
+                                        <td></td>
+                                        <td>★ 160 mm</td>
+                                        <td>★ 270 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM065/TM065LinearityX20mm160mm270mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-065</td>
+                                        <td name="820"></td>
+										<td>X</td>
+                                        <td name="824" data-delayed-text-before="true">, 20 mm</td>
+                                        <td>★ 160 mm</td>
+                                        <td>★ 270 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM065/TM065repeatabilityY20mm160mm600mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-065</td>
+                                        <td name="819"></td>
+										<td>Y</td>
+                                        <td name="824" data-delayed-text-before="true">, 20 mm</td>
+                                        <td>★ 160 mm</td>
+                                        <td>600 mm</td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM065/TM065repeatabilityY20mm300mm600mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-065</td>
+                                        <td name="819"></td>
+										<td>Y</td>
+                                        <td name="824" data-delayed-text-before="true">, 20 mm</td>
+                                        <td>300 mm</td>
+                                        <td>600 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM065/TM065repeatabilityaveY20mm160mm600mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-065</td>
+                                        <td name="843"></td>
+										<td>Y</td>
+                                        <td name="824" data-delayed-text-before="true">, 20 mm</td>
+                                        <td>★ 160 mm</td>
+                                        <td>600 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM065/TM065repeatabilityaveY20mm300mm600mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-065</td>
+                                        <td name="843"></td>
+										<td>Y</td>
+                                        <td name="824" data-delayed-text-before="true">, 20 mm</td>
+                                        <td>300 mm</td>
+                                        <td>600 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM065/TM065measurementaccuracyY20mm160mm600mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-065</td>
+                                        <td name="821"></td>
+										<td>Y</td>
+                                        <td name="824" data-delayed-text-before="true">, 20 mm</td>
+                                        <td>★ 160 mm</td>
+                                        <td>600 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM065/TM065measurementaccuracyY20mm300mm600mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-065</td>
+                                        <td name="821"></td>
+										<td>Y</td>
+                                        <td name="824" data-delayed-text-before="true">, 20 mm</td>
+                                        <td>300 mm</td>
+                                        <td>600 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM065/TM065GapY20mm160mm600mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-065</td>
+                                        <td name="823"></td>
+										<td>Y</td>
+                                        <td></td>
+                                        <td>★ 160 mm</td>
+                                        <td>600 mm</td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM065/TM065GapY20mm300mm600mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-065</td>
+                                        <td name="823"></td>
+										<td>Y</td>
+                                        <td></td>
+                                        <td>300 mm</td>
+                                        <td>600 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM065/TM065repeatabilityY20mm160mm1000mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-065</td>
+                                        <td name="819"></td>
+										<td>Y</td>
+                                        <td name="824" data-delayed-text-before="true">, 20 mm</td>
+                                        <td>★ 160 mm</td>
+                                        <td>1000 mm</td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM065/TM065repeatabilityY20mm500mm1000mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-065</td>
+                                        <td name="819"></td>
+										<td>Y</td>
+                                        <td name="824" data-delayed-text-before="true">, 20 mm</td>
+                                        <td>500 mm</td>
+                                        <td>1000 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM065/TM065repeatabilityaveY20mm160mm1000mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-065</td>
+                                        <td name="843"></td>
+										<td>Y</td>
+                                        <td name="824" data-delayed-text-before="true">, 20 mm</td>
+                                        <td>★ 160 mm</td>
+                                        <td>1000 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM065/TM065repeatabilityaveY20mm500mm1000mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-065</td>
+                                        <td name="843"></td>
+										<td>Y</td>
+                                        <td name="824" data-delayed-text-before="true">, 20 mm</td>
+                                        <td>500 mm</td>
+                                        <td>1000 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM065/TM065measurementaccuracyY20mm160mm1000mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-065</td>
+                                        <td name="821"></td>
+										<td>Y</td>
+                                        <td name="824" data-delayed-text-before="true">, 20 mm</td>
+                                        <td>★ 160 mm</td>
+                                        <td>1000 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM065/TM065measurementaccuracyY20mm500mm1000mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-065</td>
+                                        <td name="821"></td>
+										<td>Y</td>
+                                        <td name="824" data-delayed-text-before="true">, 20 mm</td>
+                                        <td>500 mm</td>
+                                        <td>1000 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM065/TM065GapY20mm160mm1000mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-065</td>
+                                        <td name="823"></td>
+										<td>Y</td>
+                                        <td></td>
+                                        <td>★ 160 mm</td>
+                                        <td>1000 mm</td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-3/TM065/TM065GapY20mm500mm1000mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-065</td>
+                                        <td name="823"></td>
+										<td>Y</td>
+                                        <td></td>
+                                        <td>500 mm</td>
+                                        <td>1000 mm</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

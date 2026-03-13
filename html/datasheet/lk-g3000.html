@@ -1,0 +1,990 @@
+<!doctype html>
+<html lang="en">
+  <head id="htmlHeader" data-doclevel="1">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>HPM Guide</title>
+    <script src="../../js/jquery.min.js"></script>
+    <script src="../../js/papaparse.js"></script>
+    <script src="../../js/bootstrap.bundle.min.js"></script>
+    <script src="../../js/cardCreator.js"></script>
+    <script src="../../js/headerLoader.js"></script>
+  </head>
+  <body class="overflow-auto">
+    <!--Keyence Header-->
+    <div class="row mt-2 position-relative" id="frame">
+      <!--Menu-->
+      <div class="d-flex col my-auto lowFormat justify-content-start ms-2">
+        <div class="row" id="menu">
+          <!--Return Home-->
+          <div class="col-sm-auto justify-content-center lowFormat" style="padding-left: 0.5em;">
+            <nav style="--bs-breadcrumb-divider: '>';" aria-label="breadcrumb">
+              <ol class="breadcrumb lowFormat">
+                <li class="breadcrumb-item lowFormat"><a href="../index.html" class="" name="003"></a></li>
+                <li class="breadcrumb-item lowFormat"><a href="../datasheets.html" class="" name="024"></a></li>
+                <li class="breadcrumb-item active lowFormat" aria-current="page" name="030"></li>
+              </ol>
+            </nav>
+          </div>
+        </div>
+      </div>
+      <!--Title & Logo -->
+      <div id="titleLogo" data-title="030"></div>
+    </div>
+    <!--Sidebar-->
+    <div id="sideBarWrapper"></div>
+    <!--Content-->
+    <div id="mainBody" style="opacity: 0">
+      <!--Row 1-->
+      <div class="row mx-2">
+        <div class="col-12">
+            <div class="card text-center card-wrapper ">
+                <div class="card-body">
+                    <div class="container text-center">
+
+                        <div class="table-responsive">
+                            <table class="table table-hover align-middle text-center table-fit" style="table-layout: auto;">
+                                <thead class="align-middle" style="width: auto;">
+                                    <tr>
+                                      <td><input class="form-control" id="filter-1" onkeyup="filter3();" type="text" name="795" placeholder="Filter table"></td>
+                                      <td><input class="form-control" id="filter-2" onkeyup="filter3();" type="text" name="796" placeholder="Filter table"></td>
+                                      <td><input class="form-control" id="filter-3" onkeyup="filter3();" type="text" name="797" placeholder="Filter table"></td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="col" colspan="1" name="795"></th>
+                                        <th scope="col" colspan="1" name="796"></th>
+                                        <th scope="col" colspan="1" name="797"></th>
+                                    </tr>
+                                </thead>
+                                <tbody style="width: auto;" id="filterTable">
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G10/LK-G10Scanning_resolutionWhite_ceramic','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G10</td>
+                                        <td name="798"></td>
+                                        <td name="802"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G10/LK-G10Scanning_resolutionBlack_rubber','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G10</td>
+                                        <td name="798"></td>
+                                        <td name="803"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G10/LK-G10Scanning_resolutionBrushed_metal','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G10</td>
+                                        <td name="798"></td>
+                                        <td name="804"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G10/LK-G10Scanning_resolutionMirror','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G10</td>
+                                        <td name="798"></td>
+                                        <td name="806"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G10/LK-G10Scanning_resolutionGlass','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G10</td>
+                                        <td name="798"></td>
+                                        <td name="807"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G10/LK-G10Angle_characteristicsAll','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G10</td>
+                                        <td name="800"></td>
+                                        <td></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G10/LK-G10LinearityWhite_ceramic','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G10</td>
+                                        <td name="799"></td>
+                                        <td name="802"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G10/LK-G10LinearityMirror','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G10</td>
+                                        <td name="799"></td>
+                                        <td name="806"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G10/LK-G10LinearityGlass','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G10</td>
+                                        <td name="799"></td>
+                                        <td name="807"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G15/LK-G15Scanning_resolutionWhite_ceramic','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G15</td>
+                                        <td name="798"></td>
+                                        <td name="802"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G15/LK-G15Scanning_resolutionBlack_rubber','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G15</td>
+                                        <td name="798"></td>
+                                        <td name="803"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G15/LK-G15Scanning_resolutionBrushed_metal','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G15</td>
+                                        <td name="798"></td>
+                                        <td name="804"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G15/LK-G15Scanning_resolutionMirror','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G15</td>
+                                        <td name="798"></td>
+                                        <td name="806"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G15/LK-G15Scanning_resolutionGlass','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G15</td>
+                                        <td name="798"></td>
+                                        <td name="807"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G15/LK-G15Angle_characteristicsAll','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G15</td>
+                                        <td name="800"></td>
+                                        <td></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G15/LK-G15LinearityWhite_ceramic','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G15</td>
+                                        <td name="799"></td>
+                                        <td name="802"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G15/LK-G15LinearityMirror','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G15</td>
+                                        <td name="799"></td>
+                                        <td name="806"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G15/LK-G15LinearityGlass','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G15</td>
+                                        <td name="799"></td>
+                                        <td name="807"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G30/LK-G30Scanning_resolutionWhite_ceramic','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G30</td>
+                                        <td name="798"></td>
+                                        <td name="802"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G30/LK-G30Scanning_resolutionBlack_rubber','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G30</td>
+                                        <td name="798"></td>
+                                        <td name="803"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G30/LK-G30Scanning_resolutionBrushed_metal','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G30</td>
+                                        <td name="798"></td>
+                                        <td name="804"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G30/LK-G30Scanning_resolutionMirror','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G30</td>
+                                        <td name="798"></td>
+                                        <td name="806"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G30/LK-G30Scanning_resolutionGlass','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G30</td>
+                                        <td name="798"></td>
+                                        <td name="807"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G30/LK-G30Angle_characteristicsAll','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G30</td>
+                                        <td name="800"></td>
+                                        <td></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G30/LK-G30LinearityWhite_ceramic','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G30</td>
+                                        <td name="799"></td>
+                                        <td name="802"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G30/LK-G30LinearityBlack_rubber','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G30</td>
+                                        <td name="799"></td>
+                                        <td name="803"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G30/LK-G30LinearityBrushed_metal','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G30</td>
+                                        <td name="799"></td>
+                                        <td name="804"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G30/LK-G30LinearityMirror','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G30</td>
+                                        <td name="799"></td>
+                                        <td name="806"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G30/LK-G30LinearityGlass','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G30</td>
+                                        <td name="799"></td>
+                                        <td name="807"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G30/LK-G30Scanning_resolutionWhite_ceramic','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G32(=30)</td>
+                                        <td name="798"></td>
+                                        <td name="802"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G30/LK-G30Scanning_resolutionBlack_rubber','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G32(=30)</td>
+                                        <td name="798"></td>
+                                        <td name="803"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G30/LK-G30Scanning_resolutionBrushed_metal','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G32(=30)</td>
+                                        <td name="798"></td>
+                                        <td name="804"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G30/LK-G30Scanning_resolutionMirror','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G32(=30)</td>
+                                        <td name="798"></td>
+                                        <td name="806"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G30/LK-G30Scanning_resolutionGlass','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G32(=30)</td>
+                                        <td name="798"></td>
+                                        <td name="807"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G30/LK-G30LinearityWhite_ceramic','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G32(=30)</td>
+                                        <td name="799"></td>
+                                        <td name="802"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G30/LK-G30LinearityBlack_rubber','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G32(=30)</td>
+                                        <td name="799"></td>
+                                        <td name="803"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G30/LK-G30LinearityBrushed_metal','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G32(=30)</td>
+                                        <td name="799"></td>
+                                        <td name="804"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G30/LK-G30LinearityMirror','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G32(=30)</td>
+                                        <td name="799"></td>
+                                        <td name="806"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G30/LK-G30LinearityGlass','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G32(=30)</td>
+                                        <td name="799"></td>
+                                        <td name="807"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G35/LK-G35Scanning_resolutionWhite_ceramic','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G35</td>
+                                        <td name="798"></td>
+                                        <td name="802"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G35/LK-G35Scanning_resolutionBlack_rubber','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G35</td>
+                                        <td name="798"></td>
+                                        <td name="803"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G35/LK-G35Scanning_resolutionBrushed_metal','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G35</td>
+                                        <td name="798"></td>
+                                        <td name="804"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G35/LK-G35Scanning_resolutionMirror','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G35</td>
+                                        <td name="798"></td>
+                                        <td name="806"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G35/LK-G35Scanning_resolutionGlass','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G35</td>
+                                        <td name="798"></td>
+                                        <td name="807"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G35/LK-G35Angle_characteristicsAll','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G35</td>
+                                        <td name="800"></td>
+                                        <td></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G35/LK-G35LinearityWhite_ceramic','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G35</td>
+                                        <td name="799"></td>
+                                        <td name="802"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G35/LK-G35LinearityBlack_rubber','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G35</td>
+                                        <td name="799"></td>
+                                        <td name="803"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G35/LK-G35LinearityBrushed_metal','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G35</td>
+                                        <td name="799"></td>
+                                        <td name="804"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G35/LK-G35LinearityMirror','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G35</td>
+                                        <td name="799"></td>
+                                        <td name="806"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G35/LK-G35LinearityGlass','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G35</td>
+                                        <td name="799"></td>
+                                        <td name="807"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G35/LK-G35Scanning_resolutionWhite_ceramic','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G37(=35)</td>
+                                        <td name="798"></td>
+                                        <td name="802"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G35/LK-G35Scanning_resolutionBlack_rubber','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G37(=35)</td>
+                                        <td name="798"></td>
+                                        <td name="803"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G35/LK-G35Scanning_resolutionBrushed_metal','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G37(=35)</td>
+                                        <td name="798"></td>
+                                        <td name="804"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G35/LK-G35Scanning_resolutionMirror','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G37(=35)</td>
+                                        <td name="798"></td>
+                                        <td name="806"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G35/LK-G35Scanning_resolutionGlass','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G37(=35)</td>
+                                        <td name="798"></td>
+                                        <td name="807"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G35/LK-G35LinearityWhite_ceramic','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G37(=35)</td>
+                                        <td name="799"></td>
+                                        <td name="802"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G35/LK-G35LinearityBlack_rubber','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G37(=35)</td>
+                                        <td name="799"></td>
+                                        <td name="803"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G35/LK-G35LinearityBrushed_metal','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G37(=35)</td>
+                                        <td name="799"></td>
+                                        <td name="804"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G35/LK-G35LinearityMirror','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G37(=35)</td>
+                                        <td name="799"></td>
+                                        <td name="806"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G35/LK-G35LinearityGlass','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G37(=35)</td>
+                                        <td name="799"></td>
+                                        <td name="807"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G80/LK-G80Scanning_resolutionWhite_ceramic','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G80</td>
+                                        <td name="798"></td>
+                                        <td name="802"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G80/LK-G80Scanning_resolutionBlack_rubber','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G80</td>
+                                        <td name="798"></td>
+                                        <td name="803"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G80/LK-G80Scanning_resolutionBrushed_metal','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G80</td>
+                                        <td name="798"></td>
+                                        <td name="804"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G80/LK-G80Scanning_resolutionMirror','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G80</td>
+                                        <td name="798"></td>
+                                        <td name="806"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G80/LK-G80Scanning_resolutionGlass','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G80</td>
+                                        <td name="798"></td>
+                                        <td name="807"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G80/LK-G80Angle_characteristicsAll','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G80</td>
+                                        <td name="800"></td>
+                                        <td></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G80/LK-G80LinearityWhite_ceramic','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G80</td>
+                                        <td name="799"></td>
+                                        <td name="802"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G80/LK-G80LinearityBlack_rubber','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G80</td>
+                                        <td name="799"></td>
+                                        <td name="803"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G80/LK-G80LinearityBrushed_metal','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G80</td>
+                                        <td name="799"></td>
+                                        <td name="804"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G80/LK-G80Scanning_resolutionWhite_ceramic','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G82(=80)</td>
+                                        <td name="798"></td>
+                                        <td name="802"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G80/LK-G80Scanning_resolutionBlack_rubber','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G82(=80)</td>
+                                        <td name="798"></td>
+                                        <td name="803"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G80/LK-G80Scanning_resolutionBrushed_metal','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G82(=80)</td>
+                                        <td name="798"></td>
+                                        <td name="804"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G80/LK-G80Scanning_resolutionMirror','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G82(=80)</td>
+                                        <td name="798"></td>
+                                        <td name="806"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G80/LK-G80Scanning_resolutionGlass','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G82(=80)</td>
+                                        <td name="798"></td>
+                                        <td name="807"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G80/LK-G80LinearityWhite_ceramic','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G82(=80)</td>
+                                        <td name="799"></td>
+                                        <td name="802"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G80/LK-G80LinearityBlack_rubber','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G82(=80)</td>
+                                        <td name="799"></td>
+                                        <td name="803"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G80/LK-G80LinearityBrushed_metal','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G82(=80)</td>
+                                        <td name="799"></td>
+                                        <td name="804"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G85/LK-G85Scanning_resolutionWhite_ceramic','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G85</td>
+                                        <td name="798"></td>
+                                        <td name="802"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G85/LK-G85Scanning_resolutionBlack_rubber','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G85</td>
+                                        <td name="798"></td>
+                                        <td name="803"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G85/LK-G85Scanning_resolutionBrushed_metal','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G85</td>
+                                        <td name="798"></td>
+                                        <td name="804"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G85/LK-G85Scanning_resolutionMirror','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G85</td>
+                                        <td name="798"></td>
+                                        <td name="806"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G85/LK-G85Scanning_resolutionGlass','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G85</td>
+                                        <td name="798"></td>
+                                        <td name="807"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G85/LK-G85Angle_characteristicsAll','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G85</td>
+                                        <td name="800"></td>
+                                        <td></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G85/LK-G85LinearityWhite_ceramic','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G85</td>
+                                        <td name="799"></td>
+                                        <td name="802"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G85/LK-G85LinearityBlack_rubber','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G85</td>
+                                        <td name="799"></td>
+                                        <td name="803"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G85/LK-G85LinearityBrushed_metal','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G85</td>
+                                        <td name="799"></td>
+                                        <td name="804"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G85/LK-G85Scanning_resolutionWhite_ceramic','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G87(=85)</td>
+                                        <td name="798"></td>
+                                        <td name="802"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G85/LK-G85Scanning_resolutionBlack_rubber','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G87(=85)</td>
+                                        <td name="798"></td>
+                                        <td name="803"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G85/LK-G85Scanning_resolutionBrushed_metal','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G87(=85)</td>
+                                        <td name="798"></td>
+                                        <td name="804"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G85/LK-G85Scanning_resolutionMirror','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G87(=85)</td>
+                                        <td name="798"></td>
+                                        <td name="806"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G85/LK-G85Scanning_resolutionGlass','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G87(=85)</td>
+                                        <td name="798"></td>
+                                        <td name="807"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G85/LK-G85LinearityWhite_ceramic','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G87(=85)</td>
+                                        <td name="799"></td>
+                                        <td name="802"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G85/LK-G85LinearityBlack_rubber','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G87(=85)</td>
+                                        <td name="799"></td>
+                                        <td name="803"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G85/LK-G85LinearityBrushed_metal','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G87(=85)</td>
+                                        <td name="799"></td>
+                                        <td name="804"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G150/LK-G150Scanning_resolutionWhite_ceramic','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G150</td>
+                                        <td name="798"></td>
+                                        <td name="802"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G150/LK-G150Scanning_resolutionBlack_rubber','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G150</td>
+                                        <td name="798"></td>
+                                        <td name="803"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G150/LK-G150Scanning_resolutionBrushed_metal','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G150</td>
+                                        <td name="798"></td>
+                                        <td name="804"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G150/LK-G150Scanning_resolutionMirror','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G150</td>
+                                        <td name="798"></td>
+                                        <td name="806"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G150/LK-G150Scanning_resolutionGlass','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G150</td>
+                                        <td name="798"></td>
+                                        <td name="807"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G150/LK-G150Angle_characteristicsAll','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G150</td>
+                                        <td name="800"></td>
+                                        <td></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G150/LK-G150LinearityWhite_ceramic','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G150</td>
+                                        <td name="799"></td>
+                                        <td name="802"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G150/LK-G150LinearityBlack_rubber','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G150</td>
+                                        <td name="799"></td>
+                                        <td name="803"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G150/LK-G150LinearityBrushed_metal','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G150</td>
+                                        <td name="799"></td>
+                                        <td name="804"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G150/LK-G150Scanning_resolutionWhite_ceramic','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G152(=150)</td>
+                                        <td name="798"></td>
+                                        <td name="802"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G150/LK-G150Scanning_resolutionBlack_rubber','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G152(=150)</td>
+                                        <td name="798"></td>
+                                        <td name="803"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G150/LK-G150Scanning_resolutionBrushed_metal','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G152(=150)</td>
+                                        <td name="798"></td>
+                                        <td name="804"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G150/LK-G150Scanning_resolutionMirror','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G152(=150)</td>
+                                        <td name="798"></td>
+                                        <td name="806"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G150/LK-G150Scanning_resolutionGlass','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G152(=150)</td>
+                                        <td name="798"></td>
+                                        <td name="807"></td>
+                                      </tr> 
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G150/LK-G150LinearityWhite_ceramic','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G152(=150)</td>
+                                        <td name="799"></td>
+                                        <td name="802"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G150/LK-G150LinearityBlack_rubber','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G152(=150)</td>
+                                        <td name="799"></td>
+                                        <td name="803"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G150/LK-G150LinearityBrushed_metal','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G152(=150)</td>
+                                        <td name="799"></td>
+                                        <td name="804"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G155/LK-G155Scanning_resolutionWhite_ceramic','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G155</td>
+                                        <td name="798"></td>
+                                        <td name="802"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G155/LK-G155Scanning_resolutionBlack_rubber','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G155</td>
+                                        <td name="798"></td>
+                                        <td name="803"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G155/LK-G155Scanning_resolutionBrushed_metal','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G155</td>
+                                        <td name="798"></td>
+                                        <td name="804"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G155/LK-G155Scanning_resolutionMirror','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G155</td>
+                                        <td name="798"></td>
+                                        <td name="806"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G155/LK-G155Scanning_resolutionGlass','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G155</td>
+                                        <td name="798"></td>
+                                        <td name="807"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G155/LK-G155Angle_characteristicsAll','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G155</td>
+                                        <td name="800"></td>
+                                        <td></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G155/LK-G155LinearityWhite_ceramic','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G155</td>
+                                        <td name="799"></td>
+                                        <td name="802"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G155/LK-G155LinearityBlack_rubber','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G155</td>
+                                        <td name="799"></td>
+                                        <td name="803"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G155/LK-G155LinearityBrushed_metal','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G155</td>
+                                        <td name="799"></td>
+                                        <td name="804"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G155/LK-G155Scanning_resolutionWhite_ceramic','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G157(=155)</td>
+                                        <td name="798"></td>
+                                        <td name="802"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G155/LK-G155Scanning_resolutionBlack_rubber','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G157(=155)</td>
+                                        <td name="798"></td>
+                                        <td name="803"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G155/LK-G155Scanning_resolutionBrushed_metal','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G157(=155)</td>
+                                        <td name="798"></td>
+                                        <td name="804"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G155/LK-G155Scanning_resolutionMirror','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G157(=155)</td>
+                                        <td name="798"></td>
+                                        <td name="806"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G155/LK-G155Scanning_resolutionGlass','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G157(=155)</td>
+                                        <td name="798"></td>
+                                        <td name="807"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G155/LK-G155LinearityWhite_ceramic','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G157(=155)</td>
+                                        <td name="799"></td>
+                                        <td name="802"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G155/LK-G155LinearityBlack_rubber','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G157(=155)</td>
+                                        <td name="799"></td>
+                                        <td name="803"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G155/LK-G155LinearityBrushed_metal','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G157(=155)</td>
+                                        <td name="799"></td>
+                                        <td name="804"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G400/LK-G400Scanning_resolutionWhite_ceramic','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G400</td>
+                                        <td name="798"></td>
+                                        <td name="802"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G400/LK-G400Scanning_resolutionBlack_rubber','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G400</td>
+                                        <td name="798"></td>
+                                        <td name="803"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G400/LK-G400Scanning_resolutionBrushed_metal','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G400</td>
+                                        <td name="798"></td>
+                                        <td name="804"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G400/LK-G400Scanning_resolutionMirror','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G400</td>
+                                        <td name="798"></td>
+                                        <td name="806"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G400/LK-G400Scanning_resolutionGlass','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G400</td>
+                                        <td name="798"></td>
+                                        <td name="807"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G400/LK-G400Angle_characteristicsAll','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G400</td>
+                                        <td name="800"></td>
+                                        <td></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G402/LK-G402LinearityWhite_ceramic','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G400=(402)</td>
+                                        <td name="799"></td>
+                                        <td name="802"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G402/LK-G402LinearityBrushed_metal','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G400=(402)</td>
+                                        <td name="799"></td>
+                                        <td name="804"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G400/LK-G400Scanning_resolutionWhite_ceramic','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G402(=400)</td>
+                                        <td name="798"></td>
+                                        <td name="802"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G400/LK-G400Scanning_resolutionBlack_rubber','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G402(=400)</td>
+                                        <td name="798"></td>
+                                        <td name="803"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G400/LK-G400Scanning_resolutionBrushed_metal','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G402(=400)</td>
+                                        <td name="798"></td>
+                                        <td name="804"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G400/LK-G400Scanning_resolutionMirror','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G402(=400)</td>
+                                        <td name="798"></td>
+                                        <td name="806"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G400/LK-G400Scanning_resolutionGlass','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G402(=400)</td>
+                                        <td name="798"></td>
+                                        <td name="807"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G402/LK-G402LinearityWhite_ceramic','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G402</td>
+                                        <td name="799"></td>
+                                        <td name="802"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G402/LK-G402LinearityBrushed_metal','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G402</td>
+                                        <td name="799"></td>
+                                        <td name="804"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G405/LK-G405Scanning_resolutionWhite_ceramic','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G405</td>
+                                        <td name="798"></td>
+                                        <td name="802"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G405/LK-G405Scanning_resolutionBlack_rubber','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G405</td>
+                                        <td name="798"></td>
+                                        <td name="803"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G405/LK-G405Scanning_resolutionBrushed_metal','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G405</td>
+                                        <td name="798"></td>
+                                        <td name="804"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G405/LK-G405Scanning_resolutionMirror','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G405</td>
+                                        <td name="798"></td>
+                                        <td name="806"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G405/LK-G405Scanning_resolutionGlass','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G405</td>
+                                        <td name="798"></td>
+                                        <td name="807"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G405/LK-G405Angle_characteristicsAll','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G405</td>
+                                        <td name="800"></td>
+                                        <td></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G405/LK-G405LinearityWhite_ceramic','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G405</td>
+                                        <td name="799"></td>
+                                        <td name="802"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G405/LK-G405LinearityBrushed_metal','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G405</td>
+                                        <td name="799"></td>
+                                        <td name="804"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G405/LK-G405Scanning_resolutionWhite_ceramic','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G407(=405)</td>
+                                        <td name="798"></td>
+                                        <td name="802"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G405/LK-G405Scanning_resolutionBlack_rubber','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G407(=405)</td>
+                                        <td name="798"></td>
+                                        <td name="803"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G405/LK-G405Scanning_resolutionBrushed_metal','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G407(=405)</td>
+                                        <td name="798"></td>
+                                        <td name="804"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G405/LK-G405Scanning_resolutionMirror','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G407(=405)</td>
+                                        <td name="798"></td>
+                                        <td name="806"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G405/LK-G405Scanning_resolutionGlass','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G407(=405)</td>
+                                        <td name="798"></td>
+                                        <td name="807"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G405/LK-G405LinearityWhite_ceramic','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G407(=405)</td>
+                                        <td name="799"></td>
+                                        <td name="802"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G405/LK-G405LinearityBrushed_metal','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G407(=405)</td>
+                                        <td name="799"></td>
+                                        <td name="804"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G500/LK-G500Scanning_resolutionWhite_ceramic','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G500</td>
+                                        <td name="798"></td>
+                                        <td name="802"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G500/LK-G500Scanning_resolutionBlack_rubber','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G500</td>
+                                        <td name="798"></td>
+                                        <td name="803"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G500/LK-G500Scanning_resolutionBrushed_metal','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G500</td>
+                                        <td name="798"></td>
+                                        <td name="804"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G500/LK-G500Scanning_resolutionMirror','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G500</td>
+                                        <td name="798"></td>
+                                        <td name="806"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G500/LK-G500Scanning_resolutionGlass','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G500</td>
+                                        <td name="798"></td>
+                                        <td name="807"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G500/LK-G500Angle_characteristicsAll','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G500</td>
+                                        <td name="800"></td>
+                                        <td></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G502/LK-G502LinearityWhite_ceramic','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G500(=502)</td>
+                                        <td name="799"></td>
+                                        <td name="802"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G500/LK-G500Scanning_resolutionWhite_ceramic','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G502(=500)</td>
+                                        <td name="798"></td>
+                                        <td name="802"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G500/LK-G500Scanning_resolutionBlack_rubber','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G502(=500)</td>
+                                        <td name="798"></td>
+                                        <td name="803"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G500/LK-G500Scanning_resolutionBrushed_metal','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G502(=500)</td>
+                                        <td name="798"></td>
+                                        <td name="804"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G500/LK-G500Scanning_resolutionMirror','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G502(=500)</td>
+                                        <td name="798"></td>
+                                        <td name="806"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G500/LK-G500Scanning_resolutionGlass','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G502(=500)</td>
+                                        <td name="798"></td>
+                                        <td name="807"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G502/LK-G502LinearityWhite_ceramic','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G502</td>
+                                        <td name="799"></td>
+                                        <td name="802"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G505/LK-G505Scanning_resolutionWhite_ceramic','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G505</td>
+                                        <td name="798"></td>
+                                        <td name="802"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G505/LK-G505Scanning_resolutionBlack_rubber','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G505</td>
+                                        <td name="798"></td>
+                                        <td name="803"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G505/LK-G505Scanning_resolutionBrushed_metal','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G505</td>
+                                        <td name="798"></td>
+                                        <td name="804"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G505/LK-G505Scanning_resolutionMirror','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G505</td>
+                                        <td name="798"></td>
+                                        <td name="806"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G505/LK-G505Scanning_resolutionGlass','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G505</td>
+                                        <td name="798"></td>
+                                        <td name="807"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G505/LK-G505Angle_characteristicsAll','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G505</td>
+                                        <td name="800"></td>
+                                        <td></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G505/LK-G505LinearityWhite_ceramic','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G505</td>
+                                        <td name="799"></td>
+                                        <td name="802"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G505/LK-G505Scanning_resolutionWhite_ceramic','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G507(=505)</td>
+                                        <td name="798"></td>
+                                        <td name="802"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G505/LK-G505Scanning_resolutionBlack_rubber','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G507(=505)</td>
+                                        <td name="798"></td>
+                                        <td name="803"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G505/LK-G505Scanning_resolutionBrushed_metal','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G507(=505)</td>
+                                        <td name="798"></td>
+                                        <td name="804"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G505/LK-G505Scanning_resolutionMirror','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G507(=505)</td>
+                                        <td name="798"></td>
+                                        <td name="806"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G505/LK-G505Scanning_resolutionGlass','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G507(=505)</td>
+                                        <td name="798"></td>
+                                        <td name="807"></td>
+                                      </tr>
+                                      <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lk-g3/LK-G505/LK-G505LinearityWhite_ceramic','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LK-G507(=505)</td>
+                                        <td name="799"></td>
+                                        <td name="802"></td>
+                                      </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

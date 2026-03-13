@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head id="htmlHeader" data-doclevel="1">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>HPM Guide</title>
+    <script src="../../js/jquery.min.js"></script>
+    <script src="../../js/papaparse.js"></script>
+    <script src="../../js/bootstrap.bundle.min.js"></script>
+    <script src="../../js/cardCreator.js"></script>
+    <script src="../../js/headerLoader.js"></script>
+  </head>
+  <body class="overflow-auto">
+    <!--Keyence Header-->
+    <div class="row mt-2 position-relative" id="frame">
+      <!--Menu-->
+      <div class="d-flex col my-auto lowFormat justify-content-start ms-2">
+        <div class="row" id="menu">
+          <!--Return Home-->
+          <div class="col-sm-auto justify-content-center lowFormat" style="padding-left: 0.5em;">
+            <nav style="--bs-breadcrumb-divider: '>';" aria-label="breadcrumb">
+              <ol class="breadcrumb lowFormat">
+                <li class="breadcrumb-item lowFormat"><a href="../index.html" class="" name="003"></a></li>
+                <li class="breadcrumb-item lowFormat"><a href="../comparison.html" class="" name="013"></a></li>
+                <li class="breadcrumb-item active lowFormat" aria-current="page" name="085"></li>
+              </ol>
+            </nav>
+          </div>
+        </div>
+      </div>
+      <!--Title & Logo -->
+      <div id="titleLogo" data-title="085"></div>
+    </div>
+    <!--Sidebar-->
+    <div id="sideBarWrapper"></div>
+    <!--Content-->
+    <div id="mainBody" style="opacity: 0">
+      <!--Row 1-->
+      <div class="row mx-2">
+        <script>createCard("Double Head Thickness",4,"","cards/applicationPPT/ThickCLx2.jpg","M","...","088","DROPDOWN","","","","",1);</script>
+            <script>createCard("Contact Sensor",4,"","../ppt/comparison/Thickness_Contact-US/Slide1.svg","M","...","093","PPT","comparison","Thickness_Contact-US",8,"",1);</script>
+            <script>createCard("Confocal Sensor",4,"","../ppt/comparison/Thickness_Confocal-US/Slide1.svg","M","...","094","PPT","comparison","Thickness_Confocal-US",10,"",1);</script>
+            <script>createCard("1D Laser Sensor",4,"","../ppt/comparison/Thickness_Triangulation-US/Slide1.svg","M","...","095","PPT","comparison","Thickness_Triangulation-US",8,"",1);</script>
+            <script>createCard("Capacitance Sensor",4,"","../ppt/comparison/Thickness_Capacitance type-US/Slide1.svg","M","...","096","PPT","comparison","Thickness_Capacitance type-US",8,"",1);</script>
+            <script>createCard("X-ray",4,"","../ppt/comparison/Thickness_X-ray-US/Slide1.svg","M","...","097","PPT","comparison","Thickness_X-ray-US",8,"",1);</script>
+            <script>createCard("CL Thickness Error Calculation",4,"","cards/thickness error simulation by angle.png","M","...","235","XLSX","product/cl-3/thickness error simulation by angle","","","",1);</script>
+        <script>finishDropdown();</script>
+        <script>createCard("Glass Thickness",4,"","cards/applicationPPT/ThickCL.jpg","M","...","089","DROPDOWN","","","","",1);</script>
+            <script>createCard("Contact Sensor",6,"","../ppt/comparison/Glass_Contact type-US/Slide1.svg","M","...","093","PPT","comparison","Glass_Contact type-US",6,"",1);</script>
+            <script>createCard("1D Laser Sensor",6,"","../ppt/comparison/Glass_Triangulation-US/Slide1.svg","M","...","095","PPT","comparison","Glass_Triangulation-US",10,"",1);</script>
+        <script>finishDropdown();</script>
+        <script>createCard("3D Profile",4,"","cards/applicationPPT/ProfileLJ3D.jpg","M","...","090","DROPDOWN","","","","",1);</script>
+            <script>createCard("Camera/Vision",6,"","../ppt/comparison/3D(Camera)-US/Slide1.svg","M","...","098","PPT","comparison","3D(Camera)-US",9,"",1);</script>
+            <script>createCard("Operator",6,"","../ppt/comparison/3D(Operator)-US/Slide1.svg","M","...","099","PPT","comparison","3D(Operator)-US",6,"",1);</script>
+        <script>finishDropdown();</script>
+        <script>createCard("Dispensing",4,"","cards/applicationPPT/DispensingLJ.jpg","M","...","091","DROPDOWN","","","","",1);</script>
+            <script>createCard("Camera/Vision",4,"","../ppt/comparison/Dispensing_Camera-US/Slide1.svg","M","...","098","PPT","comparison","Dispensing_Camera-US",6,"",1);</script>
+            <script>createCard("1D Laser Sensor",4,"","../ppt/comparison/Dispensing_1DLaser-US/Slide1.svg","M","...","095","PPT","comparison","Dispensing_1DLaser-US",7,"",1);</script>
+            <script>createCard("Weight Check",4,"","../ppt/comparison/Dispensing_Weight-US/Slide1.svg","M","...","100","PPT","comparison","Dispensing_Weight-US",4,"",1);</script>
+        <script>finishDropdown();</script>
+        <script>createCard("Welding",4,"","cards/applicationPPT/WeldingLJ.jpg","M","...","092","DROPDOWN","","","","",1);</script>
+            <script>createCard("Camera/Vision",6,"","../ppt/comparison/Welding_Camera-US/Slide1.svg","M","...","098","PPT","comparison","Welding_Camera-US",10,"",1);</script>
+            <script>createCard("1D Laser Sensor",6,"","../ppt/comparison/Welding_1DLaser-US/Slide1.svg","M","...","095","PPT","comparison","Welding_1DLaser-US",8,"",1);</script>
+        <script>finishDropdown();</script>
+        <script>createCard("CL NoHeat",4,"","products/cl-3/CL_noheat.mp4","M","...","103","VID","","","","",0);</script>
+      </div>
+    </div>
+  </body>
+</html>

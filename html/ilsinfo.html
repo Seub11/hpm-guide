@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head id="htmlHeader" data-doclevel="0">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>HPM Guide</title>
+    <script src="../js/jquery.min.js"></script>
+    <script src="../js/papaparse.js"></script>
+    <script src="../js/bootstrap.bundle.min.js"></script>
+    <script src="../js/cardCreator.js"></script>
+    <script src="../js/headerLoader.js"></script>
+  </head>
+  <body class="overflow-auto">
+    <!--Keyence Header-->
+    <div class="row mt-2 position-relative" id="frame">
+      <!--Menu-->
+      <div class="d-flex col my-auto lowFormat justify-content-start ms-2">
+        <div class="row" id="menu">
+          <!--Return Home-->
+          <div class="col-sm-auto justify-content-center lowFormat" style="padding-left: 0.5em;">
+            <nav style="--bs-breadcrumb-divider: '>';" aria-label="breadcrumb">
+              <ol class="breadcrumb lowFormat">
+                <li class="breadcrumb-item lowFormat"><a href="index.html" class="" name="003"></a></li>
+                <li class="breadcrumb-item active lowFormat" aria-current="page" name="023"></li>
+              </ol>
+            </nav>
+          </div>
+        </div>
+      </div>
+      <!--Title & Logo -->
+      <div id="titleLogo" data-title="023"></div>
+    </div>
+    <!--Sidebar-->
+    <div id="sideBarWrapper"></div>
+    <!--Content-->
+    <div id="mainBody" style="opacity: 0">
+      <!--Row 1-->
+      <div class="row mx-2">
+        <script>createCard("CV",3,"","covers/ils/CV_PRODUCT_PRESENTATION_EN.svg","M","...","745","PDF","ils","CV_PRODUCT_PRESENTATION_","","",0);</script>
+        <script>createCard("FDX",3,"","covers/ils/FDX_PRODUCT_PRESENTATION_EN.svg","M","...","746","PDF","ils","FDX_PRODUCT_PRESENTATION_","","",0);</script>
+        <script>createCard("GS",3,"","covers/ils/GS_PRODUCT_PRESENTATION_EN.svg","M","...","747","PDF","ils","GS_PRODUCT_PRESENTATION_","","",0);</script>
+        <script>createCard("IM",3,"","covers/ils/IM_PRODUCT_PRESENTATION_EN.svg","M","...","748","PDF","ils","IM_PRODUCT_PRESENTATION_","","",0);</script>
+        <script>createCard("IV2",3,"","covers/ils/IV2_PRODUCT_PRESENTATION_EN.svg","M","...","749","PDF","ils","IV2_PRODUCT_PRESENTATION_","","",0);</script>
+        <script>createCard("IX",3,"","covers/ils/IX_PRODUCT_PRESENTATION_EN.svg","M","...","750","PDF","ils","IX_PRODUCT_PRESENTATION_","","",0);</script>
+        <script>createCard("LineScan",3,"","covers/ils/Linescan_PRODUCT_PRESENTATION_EN.svg","M","...","751","PDF","ils","Linescan_PRODUCT_PRESENTATION_","","",0);</script>
+        <script>createCard("MKG",3,"","covers/ils/MKG_PRODUCT_PRESENTATION_EN.svg","M","...","752","PDF","ils","MKG_PRODUCT_PRESENTATION_","","",0);</script>
+        <script>createCard("SR-2000",3,"","covers/ils/SR2000_PRODUCT_PRESENTATION_EN.svg","M","...","753","PDF","ils","SR2000_PRODUCT_PRESENTATION_","","",0);</script>
+        <script>createCard("SR-G100",3,"","covers/ils/SR-G100_PRODUCT_PRESENTATION_EN.svg","M","...","754","PDF","ils","SR-G100_PRODUCT_PRESENTATION_","","",0);</script>
+        <script>createCard("VH-X7000",3,"","covers/ils/VHX7000_Application_Invest_EN.svg","M","...","755","PDF","ils","VHX7000_Application_Invest_","","",0);</script>
+        <script>createCard("VK-X1100",3,"","covers/ils/VKX1100_Applications_Invest_EN.svg","M","...","756","PDF","ils","VKX1100_Applications_Invest_","","",0);</script>
+        <script>createCard("CL-3000",3,"","covers/ils/VM_Line_CL-3000_PRODUCT_PRESENTATION_EN.svg","M","...","757","PDF","ils","VM_Line_CL-3000_PRODUCT_PRESENTATION_","","",0);</script>
+        <script>createCard("LJ-V7000",3,"","covers/ils/VM_Line_LJ-V7000_PRODUCT_PRESENTATION_EN.svg","M","...","758","PDF","ils","VM_Line_LJ-V7000_PRODUCT_PRESENTATION_","","",0);</script>
+        <script>createCard("VR-5000",3,"","covers/ils/VR5000_A_Application_Invest_EN.svg","M","...","759","PDF","ils","VR5000_A_Application_Invest_","","",0);</script>
+      </div>
+    </div>
+  </body>
+</html>

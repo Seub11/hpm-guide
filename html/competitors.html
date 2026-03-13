@@ -1,0 +1,492 @@
+<!doctype html>
+<html lang="en">
+  <head id="htmlHeader" data-doclevel="0">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>HPM Guide</title>
+    <script src="../js/jquery.min.js"></script>
+    <script src="../js/papaparse.js"></script>
+    <script src="../js/bootstrap.bundle.min.js"></script>
+    <script src="../js/cardCreator.js"></script>
+    <script src="../js/headerLoader.js"></script>
+  </head>
+  <body class="overflow-auto">
+    <!--Keyence Header-->
+    <div class="row mt-2 position-relative" id="frame">
+      <!--Menu-->
+      <div class="d-flex col my-auto lowFormat justify-content-start ms-2">
+        <div class="row" id="menu">
+          <!--Return Home-->
+          <div class="col-sm-auto justify-content-center lowFormat" style="padding-left: 0.5em;">
+            <nav style="--bs-breadcrumb-divider: '>';" aria-label="breadcrumb">
+              <ol class="breadcrumb lowFormat">
+                <li class="breadcrumb-item lowFormat"><a href="index.html" class="" name="003"></a></li>
+                <li class="breadcrumb-item active lowFormat" aria-current="page" name="017"></li>
+              </ol>
+            </nav>
+          </div>
+        </div>
+      </div>
+      <!--Title & Logo -->
+      <div id="titleLogo" data-title="017"></div>
+    </div>
+    <!--Sidebar-->
+    <div id="sideBarWrapper"></div>
+    <!--Content-->
+    <div id="mainBody" style="opacity: 0">
+      <!--Row 1-->
+      <div class="row mx-2">
+        <!--LMI-->
+        <div class="col-12">
+            <div class="card text-center card-wrapper ">
+                <div class="card-body">
+                    <div class="container text-center">
+                        <div class="table-responsive">
+                            <table class="table table-hover align-middle text-center table-fit" style="table-layout: auto;">
+                                <thead class="align-middle" style="width: auto;">
+                                    <tr>
+                                        <th colspan="9">
+                                            <img src="../lib/img/covers/competitor/lmi.png" class="img-fluid competitorImg" alt="lmi logo">
+                                        </th>
+                                    </tr>
+                                    <tr>
+                                      <th scope="col" colspan="1" name="450"></th>
+                                      <th scope="col" colspan="1" name="451"></th>
+                                      <th scope="col" colspan="1" name="452"></th>
+                                      <th scope="col" colspan="1" name="818"></th>
+                                      <th scope="col" colspan="1" name="008"></th>
+                                      <th scope="col" colspan="1" name="453"></th>
+                                      <th scope="col" colspan="1" name="013"></th>
+                                      <th scope="col" colspan="1" name="454"></th>
+                                      <th scope="col" colspan="1" name="455"></th>
+                                    </tr>
+                                </thead>
+                                <tbody style="width: auto;">
+                                    <tr>
+                                        <td>2100</td>
+                                        <td>640</td>
+                                        <td>5 kHz</td>
+                                        <td name="460"></td>
+                                        <td class="textPrimary" name="456" style="cursor: pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/competitor/lmi/Gocator_2100','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td rowspan="5" style="cursor: pointer;">
+                                            <script>
+                                                aElement = `<a class="textPrimary" href="ms-excel:ofe|u|`+localStorage.getItem("rootFolderLocation")+`/lib/xlsx/competitor/Speclist.xlsx" name="456"></a>`;
+                                                document.currentScript.insertAdjacentHTML("afterend",aElement);
+                                            </script>
+                                        </td>
+                                        <td rowspan="5" style="cursor: pointer;">
+                                            <script>
+                                                aElement = `<a class="textPrimary" href="ms-excel:ofe|u|`+localStorage.getItem("rootFolderLocation")+`/lib/xlsx/competitor/Comparison.xlsx" name="456"></a>`;
+                                                document.currentScript.insertAdjacentHTML("afterend",aElement);
+                                            </script>
+                                        </td>
+                                        <td>-</td>
+                                        <td>-</td>
+                                    </tr>
+                                    <tr>
+                                        <td>2300</td>
+                                        <td>1280</td>
+                                        <td>5 kHz</td>
+                                        <td name="461"></td>
+                                        <td class="textPrimary" name="456" style="cursor: pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/competitor/lmi/Gocator_2300','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td class="textPrimary" name="456" style="cursor: pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');generateSlides(localStorage.getItem('parentString')+`lib/ppt/competitor/lmi`,`Gocator_2300`,6);" data-bs-toggle="modal" data-bs-target="#modalPpt"></td>
+                                        <td>
+                                            <a class="textPrimary" href="https://keyence.sharepoint.com/sites/Measurement_GLB/Competitor/Forms/AllItems.aspx?useFiltersInViewXml=1&FilterField1=laut&FilterValue1=LMI&FilterType1=Text&FilterOp1=In&FilterFields2=%5Fx0061%5Fl48&FilterValues2=Gocator2330%3B%23Gocator2320%3B%23Gocator2300&FilterTypes2=Text&viewid=887f1f90%2D7a79%2D4445%2D814b%2D413e84e29bbb&id=%2Fsites%2FMeasurement%5FGLB%2FCompetitor%2FLJ">G-Net</a>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>2400</td>
+                                        <td>1940</td>
+                                        <td>5 kHz</td>
+                                        <td name="462"></td>
+                                        <td class="textPrimary" name="456" style="cursor: pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/competitor/lmi/Gocator_2400','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td class="textPrimary" name="456" style="cursor: pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');generateSlides(localStorage.getItem('parentString')+`lib/ppt/competitor/lmi`,`Gocator_2400`,6);" data-bs-toggle="modal" data-bs-target="#modalPpt"></td>
+                                        <td>
+                                            <a class="textPrimary" href="https://keyence.sharepoint.com/sites/Measurement_GLB/Competitor/Forms/AllItems.aspx?useFiltersInViewXml=1&id=%2Fsites%2FMeasurement%5FGLB%2FCompetitor%2FLJ&FilterField1=laut&FilterValue1=LMI&FilterType1=Text&FilterOp1=In&FilterFields2=%5Fx0061%5Fl48&FilterValues2=Gocator2400%3B%23Gocator2410%3B%23Gocator2450%3B%23Gocator2490&FilterTypes2=Text&viewid=887f1f90%2D7a79%2D4445%2D814b%2D413e84e29bbb">G-Net</a>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>2500</td>
+                                        <td>1920</td>
+                                        <td>10 kHz</td>
+                                        <td name="463"></td>
+                                        <td class="textPrimary" name="456" style="cursor: pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/competitor/lmi/Gocator_2500','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td class="textPrimary" name="456" style="cursor: pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');generateSlides(localStorage.getItem('parentString')+`lib/ppt/competitor/lmi`,`Gocator_2500`,5);" data-bs-toggle="modal" data-bs-target="#modalPpt"></td>
+                                        <td>
+                                            <a class="textPrimary" href="https://keyence.sharepoint.com/sites/Measurement_GLB/Competitor/Forms/AllItems.aspx?useFiltersInViewXml=1&id=%2Fsites%2FMeasurement%5FGLB%2FCompetitor%2FLJ&FilterField1=laut&FilterValue1=LMI&FilterType1=Text&FilterFields2=%5Fx0061%5Fl48&FilterValues2=Gocator2500%3B%23Gocator2512%3B%23Gocator2522%3B%23Gocator2530&FilterTypes2=Text&viewid=887f1f90%2D7a79%2D4445%2D814b%2D413e84e29bbb">G-Net</a>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>2800</td>
+                                        <td>1280</td>
+                                        <td>2.5 kHz</td>
+                                        <td name="464"></td>
+                                        <td class="textPrimary" name="456" style="cursor: pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/competitor/lmi/Gocator_2880','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td>-</td>
+                                        <td>-</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--Cognex-->
+        <div class="col-12">
+            <div class="card text-center card-wrapper ">
+                <div class="card-body">
+                    <div class="container text-center">
+                        <div class="table-responsive">
+                            <table class="table table-hover align-middle text-center table-fit" style="table-layout: auto;">
+                                <thead class="align-middle" style="width: auto;">
+                                    <tr>
+                                        <th scope="col" colspan="9">
+                                            <img src="../lib/img/covers/competitor/cognex.png" class="img-fluid competitorImg" alt="cognex logo">
+                                        </th>
+                                    </tr>
+                                    <tr>
+                                      <th scope="col" colspan="1" name="450"></th>
+                                      <th scope="col" colspan="1" name="451"></th>
+                                      <th scope="col" colspan="1" name="452"></th>
+                                      <th scope="col" colspan="1" name="818"></th>
+                                      <th scope="col" colspan="1" name="008"></th>
+                                      <th scope="col" colspan="1" name="453"></th>
+                                      <th scope="col" colspan="1" name="013"></th>
+                                      <th scope="col" colspan="1" name="454"></th>
+                                      <th scope="col" colspan="1" name="455"></th>
+                                    </tr>
+                                </thead>
+                                <tbody style="width: auto;">
+                                    <tr>
+                                        <td>DS1000</td>
+                                        <td>(1000)</td>
+                                        <td>10 kHz</td>
+                                        <td name="465"></td>
+                                        <td class="textPrimary" name="456" style="cursor: pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/competitor/cognex/DS1000','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td rowspan="5" style="cursor: pointer;">
+                                            <script>
+                                                aElement = `<a class="textPrimary" href="ms-excel:ofe|u|`+localStorage.getItem("rootFolderLocation")+`/lib/xlsx/competitor/Speclist.xlsx" name="456"></a>`;
+                                                document.currentScript.insertAdjacentHTML("afterend",aElement);
+                                            </script>
+                                        </td>
+                                        <td rowspan="5" style="cursor: pointer;">
+                                            <script>
+                                                aElement = `<a class="textPrimary" href="ms-excel:ofe|u|`+localStorage.getItem("rootFolderLocation")+`/lib/xlsx/competitor/Comparison.xlsx" name="456"></a>`;
+                                                document.currentScript.insertAdjacentHTML("afterend",aElement);
+                                            </script>
+                                        </td>
+                                        <td class="textPrimary" name="456" style="cursor: pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');generateSlides(localStorage.getItem('parentString')+`lib/ppt/competitor/cognex`,`DS1000`,4);" data-bs-toggle="modal" data-bs-target="#modalPpt"></td>
+                                        <td>
+                                            <a class="textPrimary" href="https://keyence.sharepoint.com/sites/Measurement_GLB/Competitor/Forms/AllItems.aspx?useFiltersInViewXml=1&id=%2Fsites%2FMeasurement%5FGLB%2FCompetitor%2FLJ&FilterField1=laut&FilterValue1=Cognex&FilterType1=Text&FilterField2=%5Fx0061%5Fl48&FilterValue2=DS&FilterType2=Text&viewid=887f1f90%2D7a79%2D4445%2D814b%2D413e84e29bbb">G-Net</a>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>DS900</td>
+                                        <td>1280</td>
+                                        <td>1.2 kHz</td>
+                                        <td name="466"></td>
+                                        <td class="textPrimary" name="456" style="cursor: pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/competitor/cognex/DS900','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td class="textPrimary" name="456" style="cursor: pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');generateSlides(localStorage.getItem('parentString')+`lib/ppt/competitor/cognex`,`DS900`,6);" data-bs-toggle="modal" data-bs-target="#modalPpt"></td>
+                                        <td>
+                                            <a class="textPrimary" href="https://keyence.sharepoint.com/sites/Measurement_GLB/Competitor/Forms/AllItems.aspx?useFiltersInViewXml=1&id=%2Fsites%2FMeasurement%5FGLB%2FCompetitor%2FLJ&FilterField1=laut&FilterValue1=Cognex&FilterType1=Text&FilterField2=%5Fx0061%5Fl48&FilterValue2=DS&FilterType2=Text&viewid=887f1f90%2D7a79%2D4445%2D814b%2D413e84e29bbb">G-Net</a>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>DSMax</td>
+                                        <td>2000</td>
+                                        <td>20 kHz</td>
+                                        <td name="467"></td>
+                                        <td class="textPrimary" name="456" style="cursor: pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/competitor/cognex/DSMax','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td class="textPrimary" name="456" style="cursor: pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');generateSlides(localStorage.getItem('parentString')+`lib/ppt/competitor/cognex`,`DSMax`,4);" data-bs-toggle="modal" data-bs-target="#modalPpt"></td>
+                                        <td>-</td>
+                                    </tr>
+                                    <tr>
+                                        <td>IS3D-L4000</td>
+                                        <td>1920</td>
+                                        <td>4 kHz</td>
+                                        <td name="468"></td>
+                                        <td class="textPrimary" name="456" style="cursor: pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/competitor/cognex/In-Sight3DL4000','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td class="textPrimary" name="456" style="cursor: pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');generateSlides(localStorage.getItem('parentString')+`lib/ppt/competitor/cognex`,`IS3D-L4000`,37);" data-bs-toggle="modal" data-bs-target="#modalPpt"></td>
+                                        <td>
+                                            <a class="textPrimary" href="https://keyence.sharepoint.com/sites/Measurement_GLB/Competitor/Forms/AllItems.aspx?useFiltersInViewXml=1&id=%2Fsites%2FMeasurement%5FGLB%2FCompetitor%2FLJ&FilterField1=laut&FilterValue1=Cognex&FilterType1=Text&FilterField2=%5Fx0061%5Fl48&FilterValue2=IS3D%2DL4000&FilterType2=Text&viewid=887f1f90%2D7a79%2D4445%2D814b%2D413e84e29bbb">G-Net</a>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--Micro-Epsilon-->
+        <div class="col-12">
+            <div class="card text-center card-wrapper ">
+                <div class="card-body">
+                    <div class="container text-center">
+                        <div class="table-responsive">
+                            <table class="table table-hover align-middle text-center table-fit" style="table-layout: auto;">
+                                <thead class="align-middle" style="width: auto;">
+                                    <tr>
+                                        <th scope="col" colspan="9">
+                                            <img src="../lib/img/covers/competitor/microepsilon.png" class="img-fluid competitorImg" alt="micro-epsilon logo">
+                                        </th>
+                                    </tr>
+                                    <tr>
+                                      <th scope="col" colspan="1" name="450"></th>
+                                      <th scope="col" colspan="1" name="451"></th>
+                                      <th scope="col" colspan="1" name="452"></th>
+                                      <th scope="col" colspan="1" name="818"></th>
+                                      <th scope="col" colspan="1" name="008"></th>
+                                      <th scope="col" colspan="1" name="453"></th>
+                                      <th scope="col" colspan="1" name="013"></th>
+                                      <th scope="col" colspan="1" name="454"></th>
+                                      <th scope="col" colspan="1" name="455"></th>
+                                    </tr>
+                                </thead>
+                                <tbody style="width: auto;">
+                                    <tr>
+                                        <td>2500</td>
+                                        <td>640</td>
+                                        <td>300 Hz</td>
+                                        <td name="460"></td>
+                                        <td class="textPrimary" name="456" style="cursor: pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/competitor/microepsilon/all line up','11');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td rowspan="5" style="cursor: pointer;">
+                                            <script>
+                                                aElement = `<a class="textPrimary" href="ms-excel:ofe|u|`+localStorage.getItem("rootFolderLocation")+`/lib/xlsx/competitor/Speclist.xlsx" name="456"></a>`;
+                                                document.currentScript.insertAdjacentHTML("afterend",aElement);
+                                            </script>
+                                        </td>
+                                        <td rowspan="5" style="cursor: pointer;">
+                                            <script>
+                                                aElement = `<a class="textPrimary" href="ms-excel:ofe|u|`+localStorage.getItem("rootFolderLocation")+`/lib/xlsx/competitor/Comparison.xlsx" name="456"></a>`;
+                                                document.currentScript.insertAdjacentHTML("afterend",aElement);
+                                            </script>
+                                        </td>
+                                        <td class="textPrimary" name="456" style="cursor: pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');generateSlides(localStorage.getItem('parentString')+`lib/ppt/competitor/microepsilon`,`2500`,7);" data-bs-toggle="modal" data-bs-target="#modalPpt"></td>
+                                        <td>-</td>
+                                    </tr>
+                                    <tr>
+                                        <td>2600</td>
+                                        <td>640</td>
+                                        <td>300 Hz, 4 kHz</td>
+                                        <td name="469"></td>
+                                        <td class="textPrimary" name="456" style="cursor: pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/competitor/microepsilon/all line up','13');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td class="textPrimary" name="456" style="cursor: pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');generateSlides(localStorage.getItem('parentString')+`lib/ppt/competitor/microepsilon`,`2600`,6);" data-bs-toggle="modal" data-bs-target="#modalPpt"></td>
+                                        <td>-</td>
+                                    </tr>
+                                    <tr>
+                                        <td>2900</td>
+                                        <td>1280</td>
+                                        <td>300 Hz, 2 kHz</td>
+                                        <td name="470"></td>
+                                        <td class="textPrimary" name="456" style="cursor: pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/competitor/microepsilon/all line up','15');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td class="textPrimary" name="456" style="cursor: pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');generateSlides(localStorage.getItem('parentString')+`lib/ppt/competitor/microepsilon`,`2900`,6);" data-bs-toggle="modal" data-bs-target="#modalPpt"></td>
+                                        <td>
+                                            <a class="textPrimary" href="https://keyence.sharepoint.com/sites/Measurement_GLB/Competitor/Forms/AllItems.aspx?useFiltersInViewXml=1&id=%2Fsites%2FMeasurement%5FGLB%2FCompetitor%2FLJ&viewid=887f1f90%2D7a79%2D4445%2D814b%2D413e84e29bbb&FilterField1=laut&FilterValue1=Micro%20Epsilon&FilterType1=Text&FilterOp1=In">G-Net</a>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>3000</td>
+                                        <td>2048</td>
+                                        <td>300 Hz, 10 kHz</td>
+                                        <td name="471"></td>
+                                        <td class="textPrimary" name="456" style="cursor: pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/competitor/microepsilon/all line up','21');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td class="textPrimary" name="456" style="cursor: pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');generateSlides(localStorage.getItem('parentString')+`lib/ppt/competitor/microepsilon`,`3000`,6);" data-bs-toggle="modal" data-bs-target="#modalPpt"></td>
+                                        <td>-</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--Wenglor-->
+        <div class="col-12">
+            <div class="card text-center card-wrapper ">
+                <div class="card-body">
+                    <div class="container text-center">
+                        <div class="table-responsive">
+                            <table class="table table-hover align-middle text-center table-fit" style="table-layout: auto;">
+                                <thead class="align-middle" style="width: auto;">
+                                    <tr>
+                                        <th scope="col" colspan="9">
+                                            <img src="../lib/img/covers/competitor/wenglor.png" class="img-fluid competitorImg" alt="wenglor logo">
+                                        </th>
+                                    </tr>
+                                    <tr>
+                                      <th scope="col" colspan="1" name="450"></th>
+                                      <th scope="col" colspan="1" name="451"></th>
+                                      <th scope="col" colspan="1" name="452"></th>
+                                      <th scope="col" colspan="1" name="818"></th>
+                                      <th scope="col" colspan="1" name="008"></th>
+                                      <th scope="col" colspan="1" name="453"></th>
+                                      <th scope="col" colspan="1" name="013"></th>
+                                      <th scope="col" colspan="1" name="454"></th>
+                                      <th scope="col" colspan="1" name="455"></th>
+                                    </tr>
+                                </thead>
+                                <tbody style="width: auto;">
+                                    <tr>
+                                        <td>MLSL1xx</td>
+                                        <td>1200</td>
+                                        <td>4 kHz</td>
+                                        <td name="472"></td>
+                                        <td class="textPrimary" name="456" style="cursor: pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/competitor/wenglor/MLSL1xx','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td rowspan="5" style="cursor: pointer;">
+                                            <script>
+                                                aElement = `<a class="textPrimary" href="ms-excel:ofe|u|`+localStorage.getItem("rootFolderLocation")+`/lib/xlsx/competitor/Speclist.xlsx" name="456"></a>`;
+                                                document.currentScript.insertAdjacentHTML("afterend",aElement);
+                                            </script>
+                                        </td>
+                                        <td rowspan="5" style="cursor: pointer;">
+                                            <script>
+                                                aElement = `<a class="textPrimary" href="ms-excel:ofe|u|`+localStorage.getItem("rootFolderLocation")+`/lib/xlsx/competitor/Comparison.xlsx" name="456"></a>`;
+                                                document.currentScript.insertAdjacentHTML("afterend",aElement);
+                                            </script>
+                                        </td>
+                                        <td class="textPrimary" name="456" style="cursor: pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');generateSlides(localStorage.getItem('parentString')+`lib/ppt/competitor/wenglor`,`MLSL1xx`,5);" data-bs-toggle="modal" data-bs-target="#modalPpt"></td>
+                                        <td>-</td>
+                                    </tr>
+                                    <tr>
+                                        <td>MLSL2xx</td>
+                                        <td>1200</td>
+                                        <td>4 kHz</td>
+                                        <td name="473"></td>
+                                        <td class="textPrimary" name="456" style="cursor: pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/competitor/wenglor/MLSL2xx','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td class="textPrimary" name="456" style="cursor: pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');generateSlides(localStorage.getItem('parentString')+`lib/ppt/competitor/wenglor`,`MLSL2xx`,5);" data-bs-toggle="modal" data-bs-target="#modalPpt"></td>
+                                        <td>-</td>
+                                    </tr>
+                                    <tr>
+                                        <td>MLWL1xx</td>
+                                        <td>2000</td>
+                                        <td>6 kHz</td>
+                                        <td name="474"></td>
+                                        <td class="textPrimary" name="456" style="cursor: pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/competitor/wenglor/MLWL1xx','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td class="textPrimary" name="456" style="cursor: pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');generateSlides(localStorage.getItem('parentString')+`lib/ppt/competitor/wenglor`,`MLWL1xx`,5);" data-bs-toggle="modal" data-bs-target="#modalPpt"></td>
+                                        <td>
+                                            <a class="textPrimary" href="https://keyence.sharepoint.com/sites/Measurement_GLB/Competitor/Forms/AllItems.aspx?id=%2Fsites%2FMeasurement%5FGLB%2FCompetitor%2FLJ&FilterField1=laut&FilterValue1=Wenglor&FilterType1=Text&viewid=887f1f90%2D7a79%2D4445%2D814b%2D413e84e29bbb">G-Net</a>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>MLWL2xx</td>
+                                        <td>2000</td>
+                                        <td>6 kHz</td>
+                                        <td name="475"></td>
+                                        <td class="textPrimary" name="456" style="cursor: pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/competitor/wenglor/MLWL2xx','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td class="textPrimary" name="456" style="cursor: pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');generateSlides(localStorage.getItem('parentString')+`lib/ppt/competitor/wenglor`,`MLWL2xx`,5);" data-bs-toggle="modal" data-bs-target="#modalPpt"></td>
+                                        <td>-</td>
+                                    </tr>
+                                    <tr>
+                                        <td>OPT3013</td>
+                                        <td>2000</td>
+                                        <td>6 kHz</td>
+                                        <td name="476"></td>
+                                        <td class="textPrimary" name="456" style="cursor: pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/competitor/wenglor/OPT3013','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td>-</td>
+                                        <td>-</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--Sick-->
+        <div class="col-12">
+            <div class="card text-center card-wrapper ">
+                <div class="card-body">
+                    <div class="container text-center">
+                        <div class="table-responsive">
+                            <table class="table table-hover align-middle text-center table-fit" style="table-layout: auto;">
+                                <thead class="align-middle" style="width: auto;">
+                                    <tr>
+                                        <th scope="col" colspan="9">
+                                            <img src="../lib/img/covers/competitor/sick.png" class="img-fluid competitorImg" alt="sick logo">
+                                        </th>
+                                    </tr>
+                                    <tr>
+                                      <th scope="col" colspan="1" name="450"></th>
+                                      <th scope="col" colspan="1" name="451"></th>
+                                      <th scope="col" colspan="1" name="452"></th>
+                                      <th scope="col" colspan="1" name="818"></th>
+                                      <th scope="col" colspan="1" name="008"></th>
+                                      <th scope="col" colspan="1" name="453"></th>
+                                      <th scope="col" colspan="1" name="013"></th>
+                                      <th scope="col" colspan="1" name="454"></th>
+                                      <th scope="col" colspan="1" name="455"></th>
+                                    </tr>
+                                </thead>
+                                <tbody style="width: auto;">
+                                    <tr>
+                                        <td>Ranger</td>
+                                        <td>1536</td>
+                                        <td>35 kHz</td>
+                                        <td name="477"></td>
+                                        <td class="textPrimary" name="456" style="cursor: pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/competitor/sick/Ranger','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td rowspan="5" style="cursor: pointer;">
+                                            <script>
+                                                aElement = `<a class="textPrimary" href="ms-excel:ofe|u|`+localStorage.getItem("rootFolderLocation")+`/lib/xlsx/competitor/Speclist.xlsx" name="456"></a>`;
+                                                document.currentScript.insertAdjacentHTML("afterend",aElement);
+                                            </script>
+                                        </td>
+                                        <td rowspan="5" style="cursor: pointer;">
+                                            <script>
+                                                aElement = `<a class="textPrimary" href="ms-excel:ofe|u|`+localStorage.getItem("rootFolderLocation")+`/lib/xlsx/competitor/Comparison.xlsx" name="456"></a>`;
+                                                document.currentScript.insertAdjacentHTML("afterend",aElement);
+                                            </script>
+                                        </td>
+                                        <td class="textPrimary" name="456" style="cursor: pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');generateSlides(localStorage.getItem('parentString')+`lib/ppt/competitor/sick`,`Ranger`,4);" data-bs-toggle="modal" data-bs-target="#modalPpt"></td>
+                                        <td>
+                                            <a class="textPrimary" href="https://keyence.sharepoint.com/sites/Measurement_GLB/Competitor/Forms/AllItems.aspx?id=%2Fsites%2FMeasurement%5FGLB%2FCompetitor%2FLJ&viewid=887f1f90%2D7a79%2D4445%2D814b%2D413e84e29bbb&useFiltersInViewXml=1&FilterField1=laut&FilterValue1=SICK&FilterType1=Text&FilterOp1=In">G-Net</a>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>IVC-3D</td>
+                                        <td>2048</td>
+                                        <td>5 kHz</td>
+                                        <td name="478"></td>
+                                        <td class="textPrimary" name="456" style="cursor: pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/competitor/sick/IVC-3D','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td class="textPrimary" name="456" style="cursor: pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');generateSlides(localStorage.getItem('parentString')+`lib/ppt/competitor/sick`,`IVC-3D`,4);" data-bs-toggle="modal" data-bs-target="#modalPpt"></td>
+                                        <td>-</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Ruler</td>
+                                        <td>1536</td>
+                                        <td>35 kHz</td>
+                                        <td name="479"></td>
+                                        <td class="textPrimary" name="456" style="cursor: pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/competitor/sick/Ruler','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td class="textPrimary" name="456" style="cursor: pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');generateSlides(localStorage.getItem('parentString')+`lib/ppt/competitor/sick`,`Ruler`,4);" data-bs-toggle="modal" data-bs-target="#modalPpt"></td>
+                                        <td>-</td>
+                                    </tr>
+                                    <tr>
+                                        <td>TriSpector</td>
+                                        <td>2500</td>
+                                        <td>5 kHz</td>
+                                        <td name="480"></td>
+                                        <td class="textPrimary" name="456" style="cursor: pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/competitor/sick/TriSpector','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td class="textPrimary" name="456" style="cursor: pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');generateSlides(localStorage.getItem('parentString')+`lib/ppt/competitor/sick`,`TriSpector`,3);" data-bs-toggle="modal" data-bs-target="#modalPpt"></td>
+                                        <td>-</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Ranger3</td>
+                                        <td>2560</td>
+                                        <td>46 kHz</td>
+                                        <td name="481"></td>
+                                        <td class="textPrimary" name="456" style="cursor: pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/competitor/sick/Ranger3','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td class="textPrimary" name="456" style="cursor: pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');generateSlides(localStorage.getItem('parentString')+`lib/ppt/competitor/sick`,`Ranger3`,4);" data-bs-toggle="modal" data-bs-target="#modalPpt"></td>
+                                        <td>-</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

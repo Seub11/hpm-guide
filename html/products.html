@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head id="htmlHeader" data-doclevel="0">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>HPM Guide</title>
+    <script src="../js/jquery.min.js"></script>
+    <script src="../js/papaparse.js"></script>
+    <script src="../js/bootstrap.bundle.min.js"></script>
+    <script src="../js/cardCreator.js"></script>
+    <script src="../js/headerLoader.js"></script>
+  </head>
+  <body class="overflow-auto">
+    <!--Keyence Header-->
+    <div class="row mt-2 position-relative" id="frame">
+      <!--Menu-->
+      <div class="d-flex col my-auto lowFormat justify-content-start ms-2">
+        <div class="row" id="menu">
+          <!--Return Home-->
+          <div class="col-sm-auto justify-content-center lowFormat" style="padding-left: 1.0em;">
+            <nav style="--bs-breadcrumb-divider: '>';" aria-label="breadcrumb">
+              <ol class="breadcrumb lowFormat">
+                <li class="breadcrumb-item lowFormat"><a href="index.html" class="" name="003"></a></li>
+                <li class="breadcrumb-item active lowFormat" aria-current="page" name="006"></li>
+              </ol>
+            </nav>
+          </div>
+        </div>
+      </div>
+      <!--Title & Logo -->
+      <div id="titleLogo" data-title="006"></div>
+    </div>
+    <!--Sidebar-->
+    <div id="sideBarWrapper"></div>
+    <!--Content-->
+    <div id="mainBody" style="opacity: 0">
+      <!--Row 1-->
+      <div class="row mx-2">
+
+        <script>createCard("LK Links",3,"","products/lk-g5000.jpg","M","...","182","DROPDOWN","","","","",1);</script>
+          <script>createCard("LK-G5000",6,"","products/lk-g5000.jpg","M","...","031","LINK","product/lk-g5000.html","","","",1);</script>
+          <script>createCard("LK-G3000",6,"","products/lk-g3000.png","M","...","030","LINK","product/lk-g3000.html","","","",1);</script>
+        <script>finishDropdown();</script>
+        <script>createCard("TM Links",3,"","products/tm-x5000.jpg","M","...","186","DROPDOWN","","","","",1);</script>
+          <script>createCard("TM-X5000",6,"","products/tm-x5000.jpg","M","...","038","LINK","product/tm-x5000.html","","","",1);</script>
+          <script>createCard("TM-3000",6,"","products/tm-3000.png","M","...","037","LINK","product/tm-3000.html","","","",1);</script>
+        <script>finishDropdown();</script>
+        <script>createCard("LS-9000",3,"","products/ls-9000.jpg","M","...","036","LINK","product/ls-9000.html","","","",0);</script>
+        <script>createCard("CL-3000",3,"","products/cl-3000.jpg","M","...","034","LINK","product/cl-3000.html","","","",0);</script>
+        <script>createCard("LJ Links",3,"","products/lj-x8000.jpg","M","...","185","DROPDOWN","","","","",1);</script>
+          <script>createCard("LJ-V7000",6,"","products/lj-v7000.png","M","...","032","LINK","product/lj-v7000.html","","","",1);</script>
+          <script>createCard("LJ-X8000",6,"","products/lj-x8000.jpg","M","...","033","LINK","product/lj-x8000.html","","","",1);</script>
+		<script>createCard("LJ-X8000A",6,"","products/lj-x8000.jpg","M","...","039","LINK","product/lj-x8000a.html","","","",1);</script>
+        <script>finishDropdown();</script>
+	
+	<script>createCard("LJ-S Links",3,"","products/lj-x8000.jpg","M","...","040","DROPDOWN","","","","",1);</script>
+          <script>createCard("LJ-S8000",6,"","products/lj-s8000.jpg","M","...","040","LINK","product/lj-s8000.html","","","",1);</script>
+          <script>createCard("LJ-S8000 Base PC",6,"","products/lj-x8000.jpg","M","...","196","LINK","product/lj-s8000 basePC.html","","","",1);</script>
+		   <script>finishDropdown();</script>
+        <!--<script>createCard("TM-X5000",3,"disabled","products/tm-x5000.jpg","M","...","038","LINK","product/tm-x5000.html","","","",0);</script>-->
+      </div>
+    </div>
+  </body>
+</html>

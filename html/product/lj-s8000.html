@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head id="htmlHeader" data-doclevel="1">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>HPM Guide</title>
+    <script src="../../js/jquery.min.js"></script>
+    <script src="../../js/papaparse.js"></script>
+    <script src="../../js/bootstrap.bundle.min.js"></script>
+    <script src="../../js/cardCreator.js"></script>
+    <script src="../../js/headerLoader.js"></script>
+  </head>
+  <body class="overflow-auto">
+    <!--Keyence Header-->
+    <div class="row mt-2 position-relative" id="frame">
+      <!--Menu-->
+      <div class="d-flex col my-auto lowFormat justify-content-start ms-2">
+        <div class="row" id="menu">
+          <!--Return Home-->
+          <div class="col-sm-auto justify-content-center lowFormat" style="padding-left: 0.5em;">
+            <nav style="--bs-breadcrumb-divider: '>';" aria-label="breadcrumb">
+              <ol class="breadcrumb lowFormat">
+                <li class="breadcrumb-item lowFormat"><a href="../index.html" class="" name="003"></a></li>
+                <li class="breadcrumb-item lowFormat"><a href="../products.html" class="" name="006"></a></li>
+                <li class="breadcrumb-item active lowFormat" aria-current="page" name="040"></li>
+              </ol>
+            </nav>
+          </div>
+        </div>
+      </div>
+      <!--Title & Logo -->
+      <div id="titleLogo" data-title="040"></div>
+    </div>
+
+    <!--Sidebar-->
+    <div id="sideBarWrapper"></div>
+
+    <!--Content-->
+    <div id="mainBody" style="opacity: 0">
+
+      <!--Row 1 : Vidéos-->
+      <div class="row mx-2">
+        <script>createCard("LJS Full Range",4,"","products/lj-s/LJ-S8000_017_FR.mp4","L","...","949","VID","","","","",0);</script>
+        <script>createCard("LJS Video Robot Control",4,"","products/lj-s/LJ-S8000_002_FR.mp4","L","...","945","VID","","","","",0);</script>
+        <script>createCard("LJS Ambiant light",4,"","products/lj-s/LJ-S8000_003_FR.mp4","L","...","946","VID","","","","",0);</script>
+        <script>createCard("LJS Measure + control",4,"","products/lj-s/LJ-S8000_004_FR.mp4","L","...","947","VID","","","","",0);</script>
+        <script>createCard("LJS Stable whatever the surface",4,"","products/lj-s/LJ-S8000_005_FR.mp4","L","...","948","VID","","","","",0);</script>
+        <script>createCard("LJS at the line",4,"","products/lj-s/LJ-S8000_018_FR.mp4","L","...","950","VID","","","","",0);</script>
+        <script>createCard("LJS at the line",4,"","products/lj-s/LJ-S8000_019_FR.mp4","L","...","951","VID","","","","",0);</script>
+      </div>
+
+      <!--Section : Choix de configuration-->
+      <div class="row mx-2 mt-4">
+        <h4 class="mb-3">Choix de configuration</h4>
+		<script>createCard("Datasheets",3,"","covers/product/lj-x8/lj-x8-datasheets.png","M","...","024","LINK","../datasheet/lj-s8000.html","","","",0);</script>
+        <script>createCard("Tableau comparatif",3,"","covers/product/lj-x8/lj-comparatif.png","M","...","Tableau de comparaison des spéc","XLSX","product/lj/Tableau LJ 2","","","",0);</script>
+        <script>createCard("Head mounting guide",3,"","covers/product/lj-s8/lj-head mounting.png","M","...","216","LINK","https://www.keyence.fr/support/user/measure/lj-s8000/installation/","","","",0);</script>
+		
+		<!--Section : Aller jusqu'à 30m-->
+	<div class="row mx-2 mt-4">
+	  <h4 class="mb-3">Comment avoir plus de 10m en LJ-S8000 ?</h4>
+	  <p><strong>&gt; Aller jusqu'à 20m</strong></p>
+	  <p> - <span style="background-color: yellow;">Cable Ethernet</span> : utiliser l'OP-88838 (OP de vision de 20m) </p>
+	  <p> - <span style="background-color: yellow;">Cable d'E/S</span> : OP-88851 (câble de 10m) + conseiller un câble d'extension M12/M12 (type A) de 10m : 
+		<a href="https://www.harting.com/en-DE/p/M12-Cable-Assembly-A-cod-st-st-f-m-100m-21348485C78100" target="_blank">Lien vers câble M12/m12 (type A) de 10m</a>
+	  </p>
+	  <p><strong>&gt; Aller jusqu'à 30m</strong></p>
+	  <p> - <span style="background-color: yellow;">Cable Ethernet</span> : utiliser l'OP-88838 (OP de vision de 20m) + câble d'extension M12/M12 (type X) de 10m : 
+		<a href="https://www.phoenixcontact.com/en-pc/products/network-cable-nbc-m12msx-100-94f-m12fsx-1080745" target="_blank">Lien vers câble M12/M12 (type X) de 10m</a>
+	  </p>
+	  <p> - <span style="background-color: yellow;">Cable d'E/S</span> : OP-88851 (câble de 10m) + conseiller un câble d'extension M12/M12 (type A) de 20m : 
+		<a href="https://www.harting.com/en-DE/p/M12-Cable-Assembly-A-cod-st-st-f-m-200m-21348485C78200" target="_blank">Lien vers câble M12/M12 (Type A) de 20m)</a>
+	  </p>
+	</div>
+
+      <!--Section : Document pour mise en service-->
+      <div class="row mx-2 mt-4">
+        <h4 class="mb-3">Documents pour mise en service</h4>
+        <script>createCard("Easy setup",3,"","covers/product/lj-s8/setup lj.png","M","...","282","PDFbyPage","product/lj-s8/LJ-S8000 - Easy Setup",1,"","",0);</script>
+        <script>createCard("Procédure de câblage",3,"","covers/product/lj-s8/cablage ljs.png","M","...","283","PDFbyPage","product/lj-s8/[LJ-S8000] Procédure_Câblage du système",1,"","",0);</script>
+				<script>createCard("Communication réseau",3,"","covers/product/lj-s8/com lj.png","M","...","281","LINK","https://www.keyence.fr/support/user/measure/lj-s8000/communication/","","","",0);</script>
+        <script>createCard("Code d'activation",3,"","covers/product/lj-s8/activation ljs.png","M","...","284","LINK","https://www.keyence.fr/support/software-activation/lj-x8000/","","","",0);</script>
+      </div>
+
+      <!--Section : Fiches techniques-->
+      <div class="row mx-2 mt-4">
+        
+      </div>
+
+    </div>
+  </body>
+</html>
+

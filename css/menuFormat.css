@@ -1,0 +1,278 @@
+/* LINKS */
+
+a:link {
+  color: hsl(353, 100%, 44%);
+  text-decoration: none;
+}
+
+/* visited link */
+a:visited {
+  color: hsl(353, 100%, 44%);
+  text-decoration: none;
+}
+
+/* mouse over link */
+a:hover {
+  color: hsl(353, 100%, 50%);
+  text-decoration: none;
+}
+
+/* selected link */
+a:active {
+  color: hsl(353, 100%, 40%);
+  text-decoration: none;
+}
+
+/* TABLES */
+
+.adaptive-font-small {
+  font-size: 1.0vh;
+}
+
+.adaptive-font-medium {
+  font-size: 1.7vh;
+}
+
+.adaptive-font-large {
+  font-size: 2.5vh;
+}
+
+
+td {
+  font-size: 1.7vh;
+}
+
+th {
+  font-size: 1.8vh;
+}
+
+/* CARDS */
+
+.card {
+    position: relative;
+    height: 100%;
+}
+
+.card-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(255,255,255,0.66);
+}
+
+.card-title {
+  font-size: 2vh;
+}
+
+.card-wrapper {
+  position: relative;
+}
+
+.cardImgS {
+  height:calc(25vh - 130px);
+  object-fit:contain;
+}
+
+.cardImgM {
+height:calc(33vh - 130px);
+object-fit:contain;
+}
+
+.cardImgL {
+height:calc(49.5vh - 130px);
+object-fit: contain;
+}
+
+.cardVidM {
+  padding-top:1vh;
+  height:calc(33vh - 130px);
+  object-fit: contain;
+}
+
+.cardVidL {
+padding-top:1vh;
+height:calc(49.5vh - 130px);
+object-fit: contain;
+}
+
+.competitorImg {
+  max-height:4em;
+  max-width:10em;
+}
+
+.mainAction { /*of a card*/
+  position: absolute;
+  top: 0; right: 0;
+  bottom: 0; left: 0;
+}
+
+/* SLIDESHOW */
+
+.carousel {
+  position: relative;
+}
+
+.carousel-dark .carousel-indicators [data-bs-target]{
+  background-color:rgb(224, 0, 26);
+}
+
+.carousel-indicators {
+  position: absolute;
+  bottom: 0;
+  margin: 0;
+  left: 0;
+  right: 0;
+  width: auto;
+}
+
+.carouselSlide {
+  margin: auto;
+  max-width: 90vw;
+  max-height: 90vh;
+}
+
+/* COLUMNS */
+
+.col-1 {
+  padding-bottom: 1.0em;
+}
+
+.col-2 {
+  padding-bottom: 1.0em;
+}
+
+.col-3 {
+  padding-bottom: 1.0em;
+  min-width: 198px
+}
+
+.col-4 {
+  padding-bottom: 1.0em;
+  min-width: 198px
+}
+
+.col-5 {
+  padding-bottom: 1.0em;
+  min-width: 198px
+}
+
+.col-6 {
+  padding-bottom: 1.0em;
+  min-width: 198px
+}
+
+.col-7 {
+  padding-bottom: 1.0em;
+}
+
+.col-8 {
+  padding-bottom: 1.0em;
+}
+
+.col-9 {
+  padding-bottom: 1.0em;
+}
+
+.col-10 {
+  padding-bottom: 1.0em;
+}
+
+.col-11 {
+  padding-bottom: 1.0em;
+}
+
+.col-12 {
+  padding-bottom: 1.0em;
+}
+
+/* MISC */
+
+.compareFormat{
+  padding-top: 0em;
+  padding-bottom: 0em;
+  padding-left: 0em;
+  padding-right: 0em;
+  margin-top: 0em;
+  margin-bottom: 0em;
+  margin-left: 0em;
+  margin-right: 0em;
+  width:50%;
+}
+
+.disabled-text {
+  color: rgba(128,128,128,0.66);
+}
+
+.dropdown-menu {
+  width: 33vw;
+  min-width: 414px
+}
+
+#menu {
+  max-width:33vw;
+}
+
+.editIcon {
+  position:absolute;
+  left:0px;
+  top:0px;
+  height:100%;
+  width:100%;
+}
+
+.editVF {
+  position:absolute;
+  left:calc(100% - 2rem);
+  top:calc(0% + 0.5rem);
+  padding: 0.5rem;
+  width: 1.5rem;
+  height: 1.5rem;
+  background-color: rgb(224, 0, 26);
+  opacity: 100%;
+}
+
+.editVFColumn {
+  padding-bottom:1em;
+}
+
+.icon{
+  object-fit:cover;
+  height: 1.5em;
+  width: 1.5em;
+}
+
+.input{
+  position: relative; z-index: 100;
+}
+
+.lowFormat{
+  padding-top: auto;
+  padding-bottom: auto;
+  padding-left: 0em;
+  padding-right: 0em;
+  margin-top: auto;
+  margin-bottom: auto;
+  margin-left: 0em;
+  margin-right: 0em;
+}
+
+.pdfClose {
+  position:absolute;
+  left:calc(100vw - 5rem);
+  top:calc(0vh + 4rem);
+  padding: 0.5rem;
+  background-color: rgb(224, 0, 26);
+  opacity: 100%;
+}
+
+.textPrimary {
+  color:#e2001a !important;
+}
+
+/* VIDEO CONTROLS */
+
+video::-webkit-media-controls-panel {
+  background-image: linear-gradient(transparent, transparent) !important;
+}

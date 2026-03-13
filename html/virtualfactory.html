@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+  <head id="htmlHeader" data-doclevel="0">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>HPM Guide</title>
+    <script src="../js/jquery.min.js"></script>
+    <script src="../js/jquery.form.js"></script>
+    <script src="../js/papaparse.js"></script>
+    <script src="../js/bootstrap.bundle.min.js"></script>
+    <script src="../js/cardCreator.js"></script>
+    <script src="../js/virtualFactoryTargeter.js"></script>
+    <script src="../js/headerLoader.js"></script>
+  </head>
+  <body class="overflow-auto">
+    <!--Keyence Header-->
+    <div class="row mt-2 position-relative" id="frame">
+      <!--Menu-->
+      <div class="d-flex col my-auto lowFormat justify-content-start ms-2">
+        <div class="row" id="menu">
+          <!--Tech/Sales View-->
+          <div class="col-sm-auto lowFormat" style="padding-left: 0.5em;">
+            <button id="currentView" type="button" class="btn btn-primary dropdown-toggle" style="padding-left: 0.8em; padding-top: 0.22em; padding-bottom: 0.22em; border: hidden;" data-bs-toggle="dropdown" aria-expanded="false" data-viewtype="Sales View">
+            </button>
+            <ul class="dropdown-menu">
+              <li><a id="Tech View" class="dropdown-item" href="#" onclick="updateViewType('Tech View');"></a></li>
+              <li><a id="Sales View" class="dropdown-item" href="#" onclick="updateViewType('Sales View');"></a></li>
+            </ul>
+          </div>
+          <!--Return Home-->
+          <div class="col-sm-auto justify-content-center lowFormat" style="padding-left: 0.5em;">
+            <nav style="--bs-breadcrumb-divider: '>';" aria-label="breadcrumb">
+              <ol class="breadcrumb lowFormat">
+                <li class="breadcrumb-item lowFormat"><a href="index.html" class="" name="003"></a></li>
+                <li class="breadcrumb-item active lowFormat" aria-current="page" name="019"></li>
+              </ol>
+            </nav>
+          </div>
+        </div>
+      </div>
+      <!--Title & Logo -->
+      <div id="titleLogo" data-title="019"></div>
+    </div>
+    <!--Sidebar-->
+    <div id="sideBarWrapper"></div>
+    <!--Content-->
+    <div id="mainBody" style="opacity: 0">
+      <!--Row 1-->
+      <div class="row mx-2"> 
+        <!--script: load all VF-s here-->
+        <script id="existingVF">
+          if(!!localStorage.getItem('VFnum') && parseInt(localStorage.getItem('VFnum'))!=0){
+            var VFlocs = localStorage.getItem('VFlocs').split(';');
+            var VFnames = localStorage.getItem('VFnames').split(';');
+            var VFnum = parseInt(localStorage.getItem('VFnum'));
+            var viewType = 1; //show edit by default
+            if(localStorage.getItem("view")=="Sales View"){
+                viewType = 0; //hide edit if Sales View
+            }
+            for (let i = 0; i < VFnum; i++){
+              var cardHtml = createCard(VFnames[i],4,"",VFlocs[i]+'/movie/card.mp4',"L","...",VFnames[i],"VF",VFlocs[i],i,viewType,"",1);
+              document.getElementById('existingVF').insertAdjacentHTML("beforebegin",cardHtml);
+            }
+          }
+        </script>
+        <!--Instructions for Use-->
+        <div class="col-4" id="usageInstructions">
+          <script>
+            if(!!localStorage.getItem('VFnum') && parseInt(localStorage.getItem('VFnum'))!=0){
+                document.getElementById("usageInstructions").setAttribute("hidden","hidden");
+            }
+            else if(!!document.getElementById("usageInstructions").getAttribute("hidden")){
+              document.getElementById("usageInstructions").removeAttribute("hidden");
+            }
+          </script>
+          <div class="card text-center">
+            <video muted="" class="cardVidL" onmouseover="dataset.over=true;controls=true" onmouseout="delete dataset.over;controls=false;" poster="../lib/vid/cards/virtual-factory-instructions.png">
+              <source src="../lib/vid/cards/virtual-factory-instructions.mp4" type="video/mp4">
+            </video>
+            <div class="card-body">
+              <h5 class="card-title" name="434"></h5>
+            </div>
+          </div>
+        </div>
+        <!--Add New VF Card-->
+        <div class="flip-card col-2" id="addVFcard">
+          <script>
+            if(localStorage.getItem("view")=="Sales View"){
+                document.getElementById("addVFcard").setAttribute("hidden","hidden");
+            }
+            else if(!!document.getElementById("addVFcard").getAttribute("hidden")){
+              document.getElementById("addVFcard").removeAttribute("hidden");
+            }
+          </script>
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <div class="col-12">
+                <div class="card text-center card-wrapper">
+                  <img src="../lib/img/icons/plus-square-o.svg" class="img-fluid mt-2 cardImgS" alt="...">
+                  <div class="card-body">
+                      <h5 class="card-title" name="425"></h5>
+                      <div class="container text-center">
+                      </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="flip-card-back">
+              <div class="col-12">
+                <div class="card text-center card-wrapper">
+                  <div class="card-body">
+                    <h5 class="card-title" name=""></h5>
+                    <div class="container text-center">
+                      <input id="VF-input-location" class="form-control" type="text" name="426" placeholder="x">
+                      <div style="height:1em"></div>
+                      <a class="btn btn-primary" onclick="registerVF();" name="427"></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!--End Add New VF Card-->
+      </div>
+    </div>
+  </body>
+</html>

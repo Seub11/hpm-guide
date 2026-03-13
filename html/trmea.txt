@@ -1,0 +1,850 @@
+<!doctype html>
+<html lang="en">
+  <head id="htmlHeader" data-doclevel="0">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>HPM Guide - LJ Success Stories</title>
+    <script src="../js/jquery.min.js"></script>
+    <script src="../js/papaparse.js"></script>
+    <script src="../js/bootstrap.bundle.min.js"></script>
+    <script src="../js/cardCreator.js"></script>
+    <script src="../js/headerLoader.js"></script>
+	
+    <style>
+      /* Styles pour les cartes PDF avec image */
+      .pdf-card {
+        border: 2px solid #E60012;
+        border-radius: 12px;
+        overflow: hidden;
+        background-color: #fff;
+        transition: all 0.3s ease;
+        cursor: pointer;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+      }
+      
+      .pdf-card:hover {
+        box-shadow: 0 8px 20px rgba(230, 0, 18, 0.4);
+        transform: translateY(-5px);
+      }
+      
+      /* Image de couverture */
+      .pdf-card-image {
+        width: 100%;
+        height: 220px;
+        object-fit: cover;
+        background-color: #f5f5f5;
+        border-bottom: 2px solid #E60012;
+      }
+      
+      /* Corps de la carte */
+      .pdf-card-body {
+        padding: 15px;
+        flex-grow: 1;
+        display: flex;
+        flex-direction: column;
+      }
+      
+      .pdf-title {
+        color: #E60012;
+        font-weight: bold;
+        font-size: 0.95rem;
+        margin-bottom: 12px;
+        line-height: 1.3;
+        flex-grow: 1;
+      }
+      
+      .pdf-info {
+        margin-bottom: 8px;
+        font-size: 0.85rem;
+      }
+      
+      .pdf-label {
+        font-weight: bold;
+        color: #333;
+        display: inline-block;
+        min-width: 90px;
+      }
+      
+      .pdf-value {
+        color: #666;
+        background-color: #f5f5f5;
+        padding: 2px 8px;
+        border-radius: 4px;
+        font-size: 0.8rem;
+      }
+      
+      /* Filtres */
+      .filter-container {
+        text-align: center;
+        margin: 30px auto;
+        padding: 20px;
+        background-color: #f8f8f8;
+        border-radius: 10px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        max-width: 95%;
+      }
+      
+      .filter-title {
+        font-size: 1.2rem;
+        font-weight: bold;
+        color: #000;
+        margin-bottom: 15px;
+      }
+      
+      .filter-section {
+        margin-bottom: 25px;
+        text-align: left;
+        padding: 15px;
+        background-color: white;
+        border-radius: 8px;
+      }
+      
+      .filter-label {
+        font-weight: bold;
+        color: #E60012;
+        margin-bottom: 10px;
+        font-size: 1rem;
+        display: block;
+      }
+      
+      .filter-buttons {
+        display: flex;
+        justify-content: flex-start;
+        gap: 10px;
+        flex-wrap: wrap;
+      }
+      
+      .filter-btn {
+        padding: 8px 20px;
+        border: 2px solid #E60012;
+        background-color: white;
+        color: #E60012;
+        font-weight: 600;
+        border-radius: 20px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        font-size: 0.9rem;
+      }
+      
+      .filter-btn:hover {
+        background-color: #E60012;
+        color: white;
+        transform: translateY(-2px);
+        box-shadow: 0 4px 10px rgba(230, 0, 18, 0.3);
+      }
+      
+      .filter-btn.active {
+        background-color: #E60012;
+        color: white;
+        box-shadow: 0 4px 10px rgba(230, 0, 18, 0.3);
+      }
+      
+      .reset-section {
+        text-align: center;
+        margin-top: 20px;
+      }
+      
+      .btn-reset {
+        padding: 12px 40px;
+        border: 2px solid #000;
+        background-color: white;
+        color: #000;
+        font-weight: 700;
+        border-radius: 25px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        font-size: 1.1rem;
+      }
+      
+      .btn-reset:hover {
+        background-color: #000;
+        color: white;
+        transform: translateY(-2px);
+      }
+      
+      .result-count {
+        text-align: center;
+        color: #666;
+        font-size: 1.1rem;
+        margin: 20px 0;
+        font-weight: 600;
+      }
+      
+      .hidden-card {
+        display: none !important;
+      }
+      
+      .section-title {
+        text-align: center;
+        color: #000;
+        font-weight: bold;
+        margin: 30px 0 20px 0;
+        font-size: 1.8rem;
+      }
+    </style>
+  </head>
+  
+  <body class="overflow-auto">
+  
+    <!--Keyence Header-->
+    <div class="row mt-2 position-relative" id="frame" style="width: 100%; --bs-gutter-x:0;">
+      <div class="d-flex col my-auto lowFormat justify-content-start">
+        <div class="row" id="menu">
+          <div class="col-sm-auto justify-content-center lowFormat" style="padding-left: 0.5em;">
+            <nav style="--bs-breadcrumb-divider: '>';" aria-label="breadcrumb">
+              <ol class="breadcrumb lowFormat">
+                <li class="breadcrumb-item lowFormat"><a href="index.html">Accueil</a></li>
+                <li class="breadcrumb-item active lowFormat" aria-current="page">LJ Success Stories</li>
+              </ol>
+            </nav>
+          </div>
+        </div>
+      </div>
+      <div id="titleLogo" data-title="LJ Success Stories"></div>
+    </div>
+
+    <div id="sideBarWrapper"></div>
+    
+    <div id="mainBody" style="width: 100%; padding: 20px;">
+      <div class="container-fluid">
+        
+        <h2 class="section-title">Base de données : Success Stories LJ-S</h2>
+        <p style="text-align: center; color: #666; margin-bottom: 30px;">
+          Recherchez et consultez les success stories par : industrie, type de contrôle et type de pièce
+        </p>
+
+        <!-- Filtres -->
+        <div class="filter-container">
+          <div class="filter-title">🔍 Filtres de recherche</div>
+          
+          <!--<div class="filter-section"> 
+            <div class="filter-label">Affiliate :</div>
+            <div class="filter-buttons" id="affiliateFilters"></div>
+          </div>-->
+          
+          <div class="filter-section">
+            <div class="filter-label">Industrie :</div>
+            <div class="filter-buttons" id="industryFilters"></div>
+          </div>
+          
+          <div class="filter-section">
+            <div class="filter-label">Type de contrôle :</div>
+            <div class="filter-buttons" id="controlTypeFilters"></div>
+          </div>
+          
+          <div class="filter-section">
+            <div class="filter-label">Type de pièce :</div>
+            <div class="filter-buttons" id="partTypeFilters"></div>
+          </div>
+          
+          <div class="reset-section">
+            <button class="btn-reset" onclick="resetAllFilters()">🔄 Réinitialiser tous les filtres</button>
+          </div>
+        </div>
+
+        <div class="result-count" id="resultCount"></div>
+        <div class="row" id="pdfGrid"></div>
+
+      </div>
+    </div>
+
+    <script>
+      // ⬇️⬇️⬇️ REMPLACEZ TOUTES LES DONNÉES PAR LE CONTENU DE pdf_metadata.json ⬇️⬇️⬇️
+      const pdfData = [
+  {
+    "filename": "Post LJ-S KF n°1 [Automotive][Height][Plastic box].pdf",
+    "HPM_Affiliate": "KF",
+    "HPM_Industry": "Automotive",
+    "HPM_ControlType": "Height",
+    "HPM_PartType": "Plastic box",
+    "HPM_Industry_Category": "Automotive",
+    "HPM_ControlType_Category": "Height",
+    "HPM_PartType_Category": "Plastic Parts",
+    "cover_image": "covers/SuccessStoryLJ/Post_LJ-S_KF_n_1__Automotive__Height__Plastic_box_.png"
+  },
+  {
+    "filename": "Post LJ-S KF n°1 [Battery] [Measurement] [electronics].pdf",
+    "HPM_Affiliate": "KF",
+    "HPM_Industry": "Battery",
+    "HPM_ControlType": "Measurement",
+    "HPM_PartType": "electronics",
+    "HPM_Industry_Category": "Electronics",
+    "HPM_ControlType_Category": "Measurement",
+    "HPM_PartType_Category": "Electronics",
+    "cover_image": "covers/SuccessStoryLJ/Post_LJ-S_KF_n_1__Battery___Measurement___electronics_.png"
+  },
+  {
+    "filename": "Post LJ-S KF n°2 [Automotive][Geometrical][Anti-vibration bushing].pdf",
+    "HPM_Affiliate": "KF",
+    "HPM_Industry": "Automotive",
+    "HPM_ControlType": "Geometrical",
+    "HPM_PartType": "Anti-vibration bushing",
+    "HPM_Industry_Category": "Automotive",
+    "HPM_ControlType_Category": "Geometrical",
+    "HPM_PartType_Category": "Metal Parts",
+    "cover_image": "covers/SuccessStoryLJ/Post_LJ-S_KF_n_2__Automotive__Geometrical__Anti-vibration_bushing_.png"
+  },
+  {
+    "filename": "Post LJ-S KF n°2 [Automotive][Geometrical][Plastic-metal insert].pdf",
+    "HPM_Affiliate": "KF",
+    "HPM_Industry": "Automotive",
+    "HPM_ControlType": "Geometrical",
+    "HPM_PartType": "Plastic-metal insert",
+    "HPM_Industry_Category": "Automotive",
+    "HPM_ControlType_Category": "Geometrical",
+    "HPM_PartType_Category": "Plastic Parts",
+    "cover_image": "covers/SuccessStoryLJ/Post_LJ-S_KF_n_2__Automotive__Geometrical__Plastic-metal_insert_.png"
+  },
+  {
+    "filename": "Post LJ-S KF n°2 [Automotive][Height][Connector].pdf",
+    "HPM_Affiliate": "KF",
+    "HPM_Industry": "Automotive",
+    "HPM_ControlType": "Height",
+    "HPM_PartType": "Connector",
+    "HPM_Industry_Category": "Automotive",
+    "HPM_ControlType_Category": "Height",
+    "HPM_PartType_Category": "Automotive Parts",
+    "cover_image": "covers/SuccessStoryLJ/Post_LJ-S_KF_n_2__Automotive__Height__Connector_.png"
+  },
+  {
+    "filename": "Post LJ-S KF n°2 [Automotive][Quality][Connector].pdf",
+    "HPM_Affiliate": "KF",
+    "HPM_Industry": "Automotive",
+    "HPM_ControlType": "Quality",
+    "HPM_PartType": "Connector",
+    "HPM_Industry_Category": "Automotive",
+    "HPM_ControlType_Category": "Quality",
+    "HPM_PartType_Category": "Automotive Parts",
+    "cover_image": "covers/SuccessStoryLJ/Post_LJ-S_KF_n_2__Automotive__Quality__Connector_.png"
+  },
+  {
+    "filename": "Post LJ-S KF n°2 [Electronic] [Height] [Circuitbreaker].pdf",
+    "HPM_Affiliate": "KF",
+    "HPM_Industry": "Electronic",
+    "HPM_ControlType": "Height",
+    "HPM_PartType": "Circuitbreaker",
+    "HPM_Industry_Category": "Electronics",
+    "HPM_ControlType_Category": "Height",
+    "HPM_PartType_Category": "Electronics",
+    "cover_image": "covers/SuccessStoryLJ/Post_LJ-S_KF_n_2__Electronic___Height___Circuitbreaker_.png"
+  },
+  {
+    "filename": "Post LJ-S KF n°2 [Electronic] [Height] [Microcomponent].pdf",
+    "HPM_Affiliate": "KF",
+    "HPM_Industry": "Electronic",
+    "HPM_ControlType": "Height",
+    "HPM_PartType": "Microcomponent",
+    "HPM_Industry_Category": "Electronics",
+    "HPM_ControlType_Category": "Height",
+    "HPM_PartType_Category": "Electronics",
+    "cover_image": "covers/SuccessStoryLJ/Post_LJ-S_KF_n_2__Electronic___Height___Microcomponent_.png"
+  },
+  {
+    "filename": "Post LJ-S KF n°2 [Electronic] [Measurement] [electronics].pdf",
+    "HPM_Affiliate": "KF",
+    "HPM_Industry": "Electronic",
+    "HPM_ControlType": "Measurement",
+    "HPM_PartType": "electronics",
+    "HPM_Industry_Category": "Electronics",
+    "HPM_ControlType_Category": "Measurement",
+    "HPM_PartType_Category": "Electronics",
+    "cover_image": "covers/SuccessStoryLJ/Post_LJ-S_KF_n_2__Electronic___Measurement___electronics_.png"
+  },
+  {
+    "filename": "Post LJ-S KF n°2 [Sound] [Roundness] [Soundpart].pdf",
+    "HPM_Affiliate": "KF",
+    "HPM_Industry": "Sound",
+    "HPM_ControlType": "Roundness",
+    "HPM_PartType": "Soundpart",
+    "HPM_Industry_Category": "Sound",
+    "HPM_ControlType_Category": "Roundness",
+    "HPM_PartType_Category": "Components",
+    "cover_image": "covers/SuccessStoryLJ/Post_LJ-S_KF_n_2__Sound___Roundness___Soundpart_.png"
+  },
+  {
+    "filename": "Post LJ-S KF n°3 [Medical] [3D Measurment] [medical sponge].pdf",
+    "HPM_Affiliate": "KF",
+    "HPM_Industry": "Medical",
+    "HPM_ControlType": "3D Measurment",
+    "HPM_PartType": "medical sponge",
+    "HPM_Industry_Category": "Medical",
+    "HPM_ControlType_Category": "3D",
+    "HPM_PartType_Category": "Medical",
+    "cover_image": "covers/SuccessStoryLJ/Post_LJ-S_KF_n_3__medical___3D_Measurment___medical_sponge_.png"
+  },
+  {
+    "filename": "Post LJ-S KF n°3 [Plastic] [Height] [electronics].pdf",
+    "HPM_Affiliate": "KF",
+    "HPM_Industry": "Plastic",
+    "HPM_ControlType": "Height",
+    "HPM_PartType": "electronics",
+    "HPM_Industry_Category": "Plastic",
+    "HPM_ControlType_Category": "Height",
+    "HPM_PartType_Category": "Electronics",
+    "cover_image": "covers/SuccessStoryLJ/Post_LJ-S_KF_n_3__Plastic___Height___electronics_.png"
+  },
+  {
+    "filename": "Post LJ-S KF n°3 [Plastic] [Height] [Plastic clips].pdf",
+    "HPM_Affiliate": "KF",
+    "HPM_Industry": "Plastic",
+    "HPM_ControlType": "Height",
+    "HPM_PartType": "Plastic clips",
+    "HPM_Industry_Category": "Plastic",
+    "HPM_ControlType_Category": "Height",
+    "HPM_PartType_Category": "Plastic Parts",
+    "cover_image": "covers/SuccessStoryLJ/Post_LJ-S_KF_n_3__Plastic___Height___Plastic_clips_.png"
+  },
+  {
+    "filename": "Post LJ-S KF n°4 [Automotive] [Distance] [electronics].pdf",
+    "HPM_Affiliate": "KF",
+    "HPM_Industry": "Automotive",
+    "HPM_ControlType": "Distance",
+    "HPM_PartType": "electronics",
+    "HPM_Industry_Category": "Automotive",
+    "HPM_ControlType_Category": "Distance",
+    "HPM_PartType_Category": "Electronics",
+    "cover_image": "covers/SuccessStoryLJ/Post_LJ-S_KF_n_4__Automotive___Distance___electronics_.png"
+  },
+  {
+    "filename": "Post LJ-S KF n°4 [Automotive] [Measurement] [Autopart].pdf",
+    "HPM_Affiliate": "KF",
+    "HPM_Industry": "Automotive",
+    "HPM_ControlType": "Measurement",
+    "HPM_PartType": "Autopart",
+    "HPM_Industry_Category": "Automotive",
+    "HPM_ControlType_Category": "Measurement",
+    "HPM_PartType_Category": "Automotive Parts",
+    "cover_image": "covers/SuccessStoryLJ/Post_LJ-S_KF_n_4__Automotive___Measurement___Autopart_.png"
+  },
+  {
+    "filename": "Post LJ-S KF n°4 [Battery] [Measurement] [electronics].pdf",
+    "HPM_Affiliate": "KF",
+    "HPM_Industry": "Battery",
+    "HPM_ControlType": "Measurement",
+    "HPM_PartType": "electronics",
+    "HPM_Industry_Category": "Electronics",
+    "HPM_ControlType_Category": "Measurement",
+    "HPM_PartType_Category": "Electronics",
+    "cover_image": "covers/SuccessStoryLJ/Post_LJ-S_KF_n_4__Battery___Measurement___electronics_.png"
+  },
+  {
+    "filename": "Post LJ-S KF n°6 [Automotive] [measurement] [electronics].pdf",
+    "HPM_Affiliate": "KF",
+    "HPM_Industry": "Automotive",
+    "HPM_ControlType": "measurement",
+    "HPM_PartType": "electronics",
+    "HPM_Industry_Category": "Automotive",
+    "HPM_ControlType_Category": "Measurement",
+    "HPM_PartType_Category": "Electronics",
+    "cover_image": "covers/SuccessStoryLJ/Post_LJ-S_KF_n_6__Automotive___measurement___electronics_.png"
+  },
+  {
+    "filename": "Post LJ-S KF n°6 [Automotive] [measurement] [plastics].pdf",
+    "HPM_Affiliate": "KF",
+    "HPM_Industry": "Automotive",
+    "HPM_ControlType": "measurement",
+    "HPM_PartType": "plastics",
+    "HPM_Industry_Category": "Automotive",
+    "HPM_ControlType_Category": "Measurement",
+    "HPM_PartType_Category": "Plastic Parts",
+    "cover_image": "covers/SuccessStoryLJ/Post_LJ-S_KF_n_6__Automotive___measurement___plastics_.png"
+  },
+  {
+    "filename": "Post LJ-S KF n°6 [Stamping] [3D] [printing roller].pdf",
+    "HPM_Affiliate": "KF",
+    "HPM_Industry": "Stamping",
+    "HPM_ControlType": "3D",
+    "HPM_PartType": "printing roller",
+    "HPM_Industry_Category": "Stamping",
+    "HPM_ControlType_Category": "3D",
+    "HPM_PartType_Category": "Metal Parts",
+    "cover_image": "covers/SuccessStoryLJ/Post_LJ-S_KF_n_6__stamping___3D___printing_roller_.png"
+  },
+  {
+    "filename": "Post LJ-S KF n°7 [Engine] [3D] [automotive].pdf",
+    "HPM_Affiliate": "KF",
+    "HPM_Industry": "Engine",
+    "HPM_ControlType": "3D",
+    "HPM_PartType": "automotive",
+    "HPM_Industry_Category": "Automotive",
+    "HPM_ControlType_Category": "3D",
+    "HPM_PartType_Category": "Automotive Parts",
+    "cover_image": "covers/SuccessStoryLJ/Post_LJ-S_KF_n_7__engine___3D___automotive_.png"
+  },
+  {
+    "filename": "Post LJ-S KF n°7 [Steelpart] [3D] [heat exchanger].pdf",
+    "HPM_Affiliate": "KF",
+    "HPM_Industry": "Steelpart",
+    "HPM_ControlType": "3D",
+    "HPM_PartType": "heat exchanger",
+    "HPM_Industry_Category": "Steel",
+    "HPM_ControlType_Category": "3D",
+    "HPM_PartType_Category": "Metal Parts",
+    "cover_image": "covers/SuccessStoryLJ/Post_LJ-S_KF_n_7__steelpart___3D___heat_exchanger_.png"
+  },
+  {
+    "filename": "Post LJ-S KF n°8 [Automotive] [3D] [Cable].pdf",
+    "HPM_Affiliate": "KF",
+    "HPM_Industry": "Automotive",
+    "HPM_ControlType": "3D",
+    "HPM_PartType": "Cable",
+    "HPM_Industry_Category": "Automotive",
+    "HPM_ControlType_Category": "3D",
+    "HPM_PartType_Category": "Automotive Parts",
+    "cover_image": null
+  },
+  {
+    "filename": "Post LJ-S KF n°8 [Automotive] [profile] [support].pdf",
+    "HPM_Affiliate": "KF",
+    "HPM_Industry": "Automotive",
+    "HPM_ControlType": "profile",
+    "HPM_PartType": "support",
+    "HPM_Industry_Category": "Automotive",
+    "HPM_ControlType_Category": "Profile",
+    "HPM_PartType_Category": "Components",
+    "cover_image": "covers/SuccessStoryLJ/Post_LJ-S_KF_n_8__Automotive___profile___support_.png"
+  },
+  {
+    "filename": "Post LJ-S KF n°8 [Industry] [profile] [support].pdf",
+    "HPM_Affiliate": "KF",
+    "HPM_Industry": "Industry",
+    "HPM_ControlType": "profile",
+    "HPM_PartType": "support",
+    "HPM_Industry_Category": "Industry",
+    "HPM_ControlType_Category": "Profile",
+    "HPM_PartType_Category": "Components",
+    "cover_image": "covers/SuccessStoryLJ/Post_LJ-S_KF_n_8__industry___profile___support_.png"
+  },
+  {
+    "filename": "Post LJ-S KI n°1 [Automotive][Width][Steering wheel].pdf",
+    "HPM_Affiliate": "KI",
+    "HPM_Industry": "Automotive",
+    "HPM_ControlType": "Width",
+    "HPM_PartType": "Steering wheel",
+    "HPM_Industry_Category": "Automotive",
+    "HPM_ControlType_Category": "Width",
+    "HPM_PartType_Category": "Automotive Parts",
+    "cover_image": "covers/SuccessStoryLJ/Post_LJ-S_KI_n_1__Automotive__Width__Steering_wheel_.png"
+  },
+  {
+    "filename": "Post LJ-S KI n°3 [Automotive][Height-Position][Connector].pdf",
+    "HPM_Affiliate": "KI",
+    "HPM_Industry": "Automotive",
+    "HPM_ControlType": "Height-Position",
+    "HPM_PartType": "Connector",
+    "HPM_Industry_Category": "Automotive",
+    "HPM_ControlType_Category": "Height",
+    "HPM_PartType_Category": "Automotive Parts",
+    "cover_image": "covers/SuccessStoryLJ/Post_LJ-S_KI_n_3__Automotive__Height-Position__Connector_.png"
+  },
+  {
+    "filename": "Post LJ-S KI n°3 [Automotive][Presence-Flatness][Gearbox].pdf",
+    "HPM_Affiliate": "KI",
+    "HPM_Industry": "Automotive",
+    "HPM_ControlType": "Presence-Flatness",
+    "HPM_PartType": "Gearbox",
+    "HPM_Industry_Category": "Automotive",
+    "HPM_ControlType_Category": "Presence",
+    "HPM_PartType_Category": "Automotive Parts",
+    "cover_image": "covers/SuccessStoryLJ/Post_LJ-S_KI_n_3__Automotive__Presence-Flatness__Gearbox_.png"
+  },
+  {
+    "filename": "Post LJ-S KI n°3 [Automotive][Quality][Connector].pdf",
+    "HPM_Affiliate": "KI",
+    "HPM_Industry": "Automotive",
+    "HPM_ControlType": "Quality",
+    "HPM_PartType": "Connector",
+    "HPM_Industry_Category": "Automotive",
+    "HPM_ControlType_Category": "Quality",
+    "HPM_PartType_Category": "Automotive Parts",
+    "cover_image": "covers/SuccessStoryLJ/Post_LJ-S_KI_n_3__Automotive__Quality__Connector_.png"
+  },
+  {
+    "filename": "Post LJ-S KI n°3 [Cosmetic][Quality][Plastic lid].pdf",
+    "HPM_Affiliate": "KI",
+    "HPM_Industry": "Cosmetic",
+    "HPM_ControlType": "Quality",
+    "HPM_PartType": "Plastic lid",
+    "HPM_Industry_Category": "Cosmetic",
+    "HPM_ControlType_Category": "Quality",
+    "HPM_PartType_Category": "Plastic Parts",
+    "cover_image": "covers/SuccessStoryLJ/Post_LJ-S_KI_n_3__Cosmetic__Quality__Plastic_lid_.png"
+  },
+  {
+    "filename": "Post LJ-S KI n°4 [Automotive][Quality][Battery case].pdf",
+    "HPM_Affiliate": "KI",
+    "HPM_Industry": "Automotive",
+    "HPM_ControlType": "Quality",
+    "HPM_PartType": "Battery case",
+    "HPM_Industry_Category": "Automotive",
+    "HPM_ControlType_Category": "Quality",
+    "HPM_PartType_Category": "Automotive Parts",
+    "cover_image": "covers/SuccessStoryLJ/Post_LJ-S_KI_n_4__Automotive__Quality__Battery_case_.png"
+  },
+  {
+    "filename": "Post LJ-S KI n°4 [Automotive][Welding][Chassis].pdf",
+    "HPM_Affiliate": "KI",
+    "HPM_Industry": "Automotive",
+    "HPM_ControlType": "Welding",
+    "HPM_PartType": "Chassis",
+    "HPM_Industry_Category": "Automotive",
+    "HPM_ControlType_Category": "Welding",
+    "HPM_PartType_Category": "Automotive Parts",
+    "cover_image": "covers/SuccessStoryLJ/Post_LJ-S_KI_n_4__Automotive__Welding__Chassis_.png"
+  },
+  {
+    "filename": "Post LJ-S KI n°4 [Tapware industry][Quality][Showerhead nozzles].pdf",
+    "HPM_Affiliate": "KI",
+    "HPM_Industry": "Tapware industry",
+    "HPM_ControlType": "Quality",
+    "HPM_PartType": "Showerhead nozzles",
+    "HPM_Industry_Category": "Tapware",
+    "HPM_ControlType_Category": "Quality",
+    "HPM_PartType_Category": "Components",
+    "cover_image": "covers/SuccessStoryLJ/Post_LJ-S_KI_n_4__Tapware_industry__Quality__Showerhead_nozzles_.png"
+  },
+  {
+    "filename": "Post LJ-S KI n°5 [Automotive][QualityDimension][Connector].pdf",
+    "HPM_Affiliate": "KI",
+    "HPM_Industry": "Automotive",
+    "HPM_ControlType": "QualityDimension",
+    "HPM_PartType": "Connector",
+    "HPM_Industry_Category": "Automotive",
+    "HPM_ControlType_Category": "Quality",
+    "HPM_PartType_Category": "Automotive Parts",
+    "cover_image": "covers/SuccessStoryLJ/Post_LJ-S_KI_n_5__Automotive__QualityDimension__Connector_.png"
+  },
+  {
+    "filename": "Post LJ-S KI n°5 [Automotive][Quality][Riveted component].pdf",
+    "HPM_Affiliate": "KI",
+    "HPM_Industry": "Automotive",
+    "HPM_ControlType": "Quality",
+    "HPM_PartType": "Riveted component",
+    "HPM_Industry_Category": "Automotive",
+    "HPM_ControlType_Category": "Quality",
+    "HPM_PartType_Category": "Metal Parts",
+    "cover_image": "covers/SuccessStoryLJ/Post_LJ-S_KI_n_5__Automotive__Quality__Riveted_component_.png"
+  },
+  {
+    "filename": "Post LJ-S KI n°5 [Automotive][Sealant application inspection][Gearbox housing].pdf",
+    "HPM_Affiliate": "KI",
+    "HPM_Industry": "Automotive",
+    "HPM_ControlType": "Sealant application inspection",
+    "HPM_PartType": "Gearbox housing",
+    "HPM_Industry_Category": "Automotive",
+    "HPM_ControlType_Category": "Sealant",
+    "HPM_PartType_Category": "Components",
+    "cover_image": "covers/SuccessStoryLJ/Post_LJ-S_KI_n_5__Automotive__Sealant_application_inspection__Gearbox_housing_.png"
+  },
+  {
+    "filename": "Post LJ-S KI n°7 [Automotive][Quality control][Battery pack].pdf",
+    "HPM_Affiliate": "KI",
+    "HPM_Industry": "Automotive",
+    "HPM_ControlType": "Quality control",
+    "HPM_PartType": "Battery pack",
+    "HPM_Industry_Category": "Automotive",
+    "HPM_ControlType_Category": "Quality",
+    "HPM_PartType_Category": "Automotive Parts",
+    "cover_image": "covers/SuccessStoryLJ/Post_LJ-S_KI_n_7__Automotive__Quality_control__Battery_pack_.png"
+  },
+  {
+    "filename": "Post LJ-S KI n°7 [Automotive][Quality control][PCB].pdf",
+    "HPM_Affiliate": "KI",
+    "HPM_Industry": "Automotive",
+    "HPM_ControlType": "Quality control",
+    "HPM_PartType": "PCB",
+    "HPM_Industry_Category": "Automotive",
+    "HPM_ControlType_Category": "Quality",
+    "HPM_PartType_Category": "Electronics",
+    "cover_image": "covers/SuccessStoryLJ/Post_LJ-S_KI_n_7__Automotive__Quality_control__PCB_.png"
+  },
+  {
+    "filename": "Post LJ-S KI n°7 [EV][Quality][Hairpin].pdf",
+    "HPM_Affiliate": "KI",
+    "HPM_Industry": "EV",
+    "HPM_ControlType": "Quality",
+    "HPM_PartType": "Hairpin",
+    "HPM_Industry_Category": "Automotive",
+    "HPM_ControlType_Category": "Quality",
+    "HPM_PartType_Category": "Metal Parts",
+    "cover_image": "covers/SuccessStoryLJ/Post_LJ-S_KI_n_7__EV__Quality__Hairpin_.png"
+  }
+
+  // ... AJOUTEZ TOUTES VOS AUTRES ENTRÉES DU JSON ICI
+      ];
+
+     let activeFilters = {
+		  HPM_Industry: [],
+		  HPM_ControlType: [],
+		  HPM_PartType: []
+		};
+
+      function normalizeString(str) {
+        return str.trim().toLowerCase();
+      }
+
+	  function getUniqueValues(category) {
+	  const valuesMap = new Map();
+	  pdfData.forEach(pdf => {
+		// Utiliser la catégorie au lieu de la valeur exacte
+		const categoryField = category + '_Category';
+		const value = pdf[categoryField] || pdf[category]; // Fallback sur valeur exacte
+		const key = normalizeString(value);
+		if (!valuesMap.has(key)) {
+		  valuesMap.set(key, value);
+		}
+	  });
+	  return Array.from(valuesMap.values()).sort();
+	}
+
+      function createFilterButtons() {
+	  const industries = getUniqueValues('HPM_Industry');
+	  const controlTypes = getUniqueValues('HPM_ControlType');
+	  const partTypes = getUniqueValues('HPM_PartType');
+
+	  createButtons('industryFilters', industries, 'HPM_Industry');
+	  createButtons('controlTypeFilters', controlTypes, 'HPM_ControlType');
+	  createButtons('partTypeFilters', partTypes, 'HPM_PartType');
+	}
+
+      function createButtons(containerId, values, filterType) {
+        const container = document.getElementById(containerId);
+        container.innerHTML = '';
+
+        values.forEach(value => {
+          const button = document.createElement('button');
+          button.className = 'filter-btn';
+          button.textContent = value;
+          button.onclick = function() {
+            toggleFilter(filterType, value, this);
+          };
+          container.appendChild(button);
+        });
+      }
+
+      function toggleFilter(filterType, value, button) {
+        const index = activeFilters[filterType].indexOf(value);
+        
+        if (index > -1) {
+          activeFilters[filterType].splice(index, 1);
+          button.classList.remove('active');
+        } else {
+          activeFilters[filterType].push(value);
+          button.classList.add('active');
+        }
+        
+        filterAndDisplayPDFs();
+      }
+
+		function resetAllFilters() {
+		  activeFilters = {
+			HPM_Industry: [],
+			HPM_ControlType: [],
+			HPM_PartType: []
+		  };
+		  
+		  document.querySelectorAll('.filter-btn').forEach(btn => {
+			btn.classList.remove('active');
+		  });
+		  
+		  filterAndDisplayPDFs();
+		}
+
+	   function filterAndDisplayPDFs() {
+	  const cards = document.querySelectorAll('.pdf-card-wrapper');
+	  let visibleCount = 0;
+
+	  cards.forEach(card => {
+		const industry = card.getAttribute('data-industry-category');
+		const controlType = card.getAttribute('data-controltype-category');
+		const partType = card.getAttribute('data-parttype-category');
+
+		const matchIndustry = activeFilters.HPM_Industry.length === 0 || 
+							 activeFilters.HPM_Industry.some(f => normalizeString(f) === normalizeString(industry));
+		const matchControlType = activeFilters.HPM_ControlType.length === 0 || 
+								activeFilters.HPM_ControlType.some(f => normalizeString(f) === normalizeString(controlType));
+		const matchPartType = activeFilters.HPM_PartType.length === 0 || 
+							 activeFilters.HPM_PartType.some(f => normalizeString(f) === normalizeString(partType));
+
+		if (matchIndustry && matchControlType && matchPartType) {
+		  card.classList.remove('hidden-card');
+		  visibleCount++;
+		} else {
+		  card.classList.add('hidden-card');
+		}
+	  });
+
+	  document.getElementById('resultCount').innerHTML = 
+		`Affichage de <strong>${visibleCount}</strong> success stor${visibleCount > 1 ? 'ies' : 'y'}`;
+	}
+
+      function createPDFCards() {
+        const grid = document.getElementById('pdfGrid');
+        grid.innerHTML = '';
+
+        pdfData.forEach(pdf => {
+          const displayName = pdf.filename.replace('.pdf', '');
+          
+          const cardWrapper = document.createElement('div');
+          cardWrapper.className = 'col-md-6 col-lg-4 col-xl-3 mb-4 pdf-card-wrapper';
+		cardWrapper.setAttribute('data-industry-category', pdf.HPM_Industry_Category);
+		cardWrapper.setAttribute('data-controltype-category', pdf.HPM_ControlType_Category);
+		cardWrapper.setAttribute('data-parttype-category', pdf.HPM_PartType_Category);
+
+          // Chemin de l'image (ou placeholder SVG si pas d'image)
+          const imagePath = pdf.cover_image 
+            ? `../lib/img/${pdf.cover_image}` 
+            : 'data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22800%22 height=%22600%22%3E%3Crect width=%22800%22 height=%22600%22 fill=%22%23E60012%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 font-family=%22Arial%22 font-size=%2240%22 fill=%22white%22%3ESuccess Story%0ALJ-S%3C/text%3E%3C/svg%3E';
+
+          cardWrapper.innerHTML = `
+            <div class="pdf-card" onclick="openPDF('${pdf.filename}')">
+              <img src="${imagePath}" 
+                   class="pdf-card-image" 
+                   alt="${displayName}"
+                   onerror="this.onerror=null; this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22800%22 height=%22600%22%3E%3Crect width=%22800%22 height=%22600%22 fill=%22%23E60012%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 font-family=%22Arial%22 font-size=%2240%22 fill=%22white%22%3ESuccess Story%0ALJ-S%3C/text%3E%3C/svg%3E';">
+              <div class="pdf-card-body">
+                <div class="pdf-title">${displayName}</div>
+                <div class="pdf-info">
+                  <span class="pdf-label">Affiliate:</span>
+                  <span class="pdf-value">${pdf.HPM_Affiliate}</span>
+                </div>
+                <div class="pdf-info">
+                  <span class="pdf-label">Industrie:</span>
+                  <span class="pdf-value">${pdf.HPM_Industry}</span>
+                </div>
+                <div class="pdf-info">
+                  <span class="pdf-label">Contrôle:</span>
+                  <span class="pdf-value">${pdf.HPM_ControlType}</span>
+                </div>
+                <div class="pdf-info">
+                  <span class="pdf-label">Pièce:</span>
+                  <span class="pdf-value">${pdf.HPM_PartType}</span>
+                </div>
+              </div>
+            </div>
+          `;
+
+          grid.appendChild(cardWrapper);
+        });
+
+        document.getElementById('resultCount').innerHTML = 
+          `Affichage de <strong>${pdfData.length}</strong> success stories`;
+      }
+
+      function openPDF(filename) {
+        const pdfPath = `../lib/pdf/lj success story/${filename}`;
+        window.open(pdfPath, '_blank');
+      }
+
+      window.addEventListener('load', function() {
+        console.log('✅ Page chargée');
+        console.log('📊 Nombre de PDFs:', pdfData.length);
+        createFilterButtons();
+        createPDFCards();
+      });
+    </script>
+
+  </body>
+</html>

@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head id="htmlHeader" data-doclevel="0">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>HPM Guide</title>
+    <script src="../js/jquery.min.js"></script>
+    <script src="../js/papaparse.js"></script>
+    <script src="../js/bootstrap.bundle.min.js"></script>
+    <script src="../js/cardCreator.js"></script>
+    <script src="../js/headerLoader.js"></script>
+  </head>
+  <body class="overflow-auto">
+    <!--Keyence Header-->
+    <div class="row mt-2 position-relative" id="frame">
+      <!--Menu-->
+      <div class="d-flex col my-auto lowFormat justify-content-start ms-2">
+        <div class="row" id="menu">
+          <!--Return Home-->
+          <div class="col-sm-auto justify-content-center lowFormat" style="padding-left: 0.5em;">
+            <nav style="--bs-breadcrumb-divider: '>';" aria-label="breadcrumb">
+              <ol class="breadcrumb lowFormat">
+                <li class="breadcrumb-item lowFormat"><a href="index.html" class="" name="003"></a></li>
+                <li class="breadcrumb-item active lowFormat" aria-current="page" name="024"></li>
+              </ol>
+            </nav>
+          </div>
+        </div>
+      </div>
+      <!--Title & Logo -->
+      <div id="titleLogo" data-title="024"></div>
+    </div>
+    <!--Sidebar-->
+    <div id="sideBarWrapper"></div>
+    <!--Content-->
+    <div id="mainBody" style="opacity: 0">
+      <!--Row 1-->
+      <div class="row mx-2">
+        <script>createCard("LJ-S8000",3,"","products/lj-s8000.jpg","M","...","040","LINK","datasheet/lj-s8000.html","","","",0);</script>
+        <script>createCard("LJ-X8000",3,"","products/lj-x8000.jpg","M","...","033","LINK","datasheet/lj-x8000.html","","","",0);</script>
+        <script>createCard("LJ-V7000",3,"","products/lj-v7000.png","M","...","032","LINK","datasheet/lj-v7000.html","","","",0);</script>
+        <script>createCard("TM-X5000",3,"","products/tm-x5000.jpg","M","...","038","DROPDOWN","","","","",1);</script>
+          <script>
+            var txt = `
+
+                          <div class="container text-center">
+                              <div class="table-responsive">
+                                  <table class="table table-hover align-middle text-center table-fit" style="table-layout: auto;">
+                                      <thead class="align-middle" style="width: auto;">
+                                          <tr>
+                                              <th scope="col" colspan="1" name="038"></th>
+                                          </tr>
+                                      </thead>
+                                      <tbody style="width: auto;" id="filterTable">
+                                          <tr>
+                                              <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-x5/5006','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-X5006</td>
+                                          </tr>
+                                          <tr>
+                                              <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-x5/5040','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-X5040</td>
+                                          </tr>
+                                          <tr>
+                                              <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-x5/5065','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-X5065</td>
+                                          </tr>
+                                          <tr>
+                                              <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/tm-x5/5120','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">TM-X5120</td>
+                                          </tr>
+                                      </tbody>
+                                  </table>
+                              </div>
+                          </div>`
+            var newDOMObjectHTML = localStorage.getItem("newDOMObjectHTML");
+            newDOMObjectHTML=newDOMObjectHTML+txt;
+            localStorage.setItem("newDOMObjectHTML",newDOMObjectHTML);
+          </script>
+        <script>finishDropdown();</script>
+        <script>createCard("TM-3000",3,"","products/tm-3000.png","M","...","037","LINK","datasheet/tm-3000.html","","","",0);</script>
+        <script>createCard("LS-9000",3,"","products/ls-9000.jpg","M","...","036","LINK","datasheet/ls-9000.html","","","",0);</script>
+        <script>createCard("LS-7000",3,"","products/ls-7000.jpg","M","...","035","LINK","datasheet/ls-7000.html","","","",0);</script>
+        <script>createCard("CL-3000",3,"","products/cl-3000.jpg","M","...","034","LINK","datasheet/cl-3000.html","","","",0);</script>
+	<script>createCard("LK-G5000",3,"","products/lk-g5000.jpg","M","...","031","LINK","datasheet/lk-g5000.html","","","",0);</script>
+        <script>createCard("LK-G3000",3,"","products/lk-g3000.png","M","...","030","LINK","datasheet/lk-g3000.html","","","",0);</script>
+
+      </div>
+    </div>
+  </body>
+</html>

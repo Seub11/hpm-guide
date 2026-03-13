@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+  <head id="htmlHeader" data-doclevel="1">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>HPM Guide</title>
+    <script src="../../js/jquery.min.js"></script>
+    <script src="../../js/papaparse.js"></script>
+    <script src="../../js/bootstrap.bundle.min.js"></script>
+    <script src="../../js/cardCreator.js"></script>
+    <script src="../../js/headerLoader.js"></script>
+  </head>
+  <body class="overflow-auto">
+    <!--Keyence Header-->
+    <div class="row mt-2 position-relative" id="frame">
+      <!--Menu-->
+      <div class="d-flex col my-auto lowFormat justify-content-start ms-2">
+        <div class="row" id="menu">
+          <!--Return Home-->
+          <div class="col-sm-auto justify-content-center lowFormat" style="padding-left: 0.5em;">
+            <nav style="--bs-breadcrumb-divider: '>';" aria-label="breadcrumb">
+              <ol class="breadcrumb lowFormat">
+                <li class="breadcrumb-item lowFormat"><a href="../index.html" class="" name="003"></a></li>
+                <li class="breadcrumb-item lowFormat"><a href="../datasheets.html" class="" name="024"></a></li>
+                <li class="breadcrumb-item active lowFormat" aria-current="page" name="040"></li>
+              </ol>
+            </nav>
+          </div>
+        </div>
+      </div>
+      <!--Title & Logo -->
+      <div id="titleLogo" data-title="040"></div>
+    </div>
+    <!--Sidebar-->
+    <div id="sideBarWrapper"></div>
+    <!--Content-->
+    <div id="mainBody" style="opacity: 0">
+      <!--Row 1-->
+      <div class="row mx-2">
+        <div class="col-12">
+            <div class="card text-center card-wrapper ">
+                <div class="card-body">
+                    <div class="container text-center">
+                        <div class="table-responsive">
+                            <table class="table table-hover align-middle text-center table-fit" style="table-layout: auto;">
+                                <thead class="align-middle" style="width: auto;">
+                                    <tr>
+                                      <td><input class="form-control" id="filter-1" onkeyup="filter4();" type="text" name="795" placeholder="Filter table"></td>
+                                      <td><input class="form-control" id="filter-2" onkeyup="filter4();" type="text" name="796" placeholder="Filter table"></td>
+                                      <td><input class="form-control" id="filter-3" onkeyup="filter4();" type="text" name="818" placeholder="Filter table"></td>
+                                      <td><input class="form-control" id="filter-4" onkeyup="filter4();" type="text" name="797" placeholder="Filter table"></td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="col" colspan="1" name="795"></th>
+                                        <th scope="col" colspan="1" name="796"></th>
+                                        <th scope="col" colspan="1" name="818"></th>
+                                        <th scope="col" colspan="1" name="797"></th>
+                                    </tr>
+                                </thead>
+                                <tbody style="width: auto;" id="filterTable">
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lj-s8/001_LJ-S015-Profile flatness(White Alumite)','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LJ-S015</td>
+                                        <td name="872"></td>
+										<td></td>
+                                        <td name="839"></td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lj-s8/002_LJ-S015-Plane flatness(White Alumite)','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LJ-S015</td>
+                                        <td name="873"></td>
+										<td></td>
+                                        <td name="839"></td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lj-s8/009_LJ-S015-Profile flatness at each distance(White Alumite)','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LJ-S015</td>
+                                        <td name="872"></td>
+										<td name="874"></td>
+                                        <td name="839"></td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lj-s8/013_LJ-S015-Plane flatness(White Ceramic)','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LJ-S015</td>
+                                        <td name="873"></td>
+										<td></td>
+                                        <td name="802"></td>
+
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lj-s8/003_LJ-S025-Profile flatness(White Alumite)','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LJ-S025</td>
+                                        <td name="872"></td>
+										<td></td>
+                                        <td name="839"></td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lj-s8/004_LJ-S025-Plane flatness(White Alumite)','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LJ-S025</td>
+                                        <td name="873"></td>
+										<td></td>
+                                        <td name="839"></td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lj-s8/010_LJ-S025-Profile flatness at each distance(White Alumite)','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LJ-S025</td>
+                                        <td name="872"></td>
+										<td name="874"></td>
+                                        <td name="839"></td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lj-s8/014_LJ-S025-Plane flatness(White Ceramic)','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LJ-S025</td>
+                                        <td name="873"></td>
+										<td></td>
+                                        <td name="802"></td>
+
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lj-s8/005_LJ-S040-Profile flatness(White Alumite)','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LJ-S040</td>
+                                        <td name="872"></td>
+										<td></td>
+                                        <td name="839"></td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lj-s8/006_LJ-S040-Plane flatness(White Alumite)','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LJ-S040</td>
+                                        <td name="873"></td>
+										<td></td>
+                                        <td name="839"></td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lj-s8/011_LJ-S040-Profile flatness at each distance(White Alumite)','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LJ-S040</td>
+                                        <td name="872"></td>
+										<td name="874"></td>
+                                        <td name="839"></td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lj-s8/015_LJ-S040-Plane flatness(White Ceramic)','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LJ-S040</td>
+                                        <td name="873"></td>
+										<td></td>
+                                        <td name="802"></td>
+
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lj-s8/007_LJ-S080-Profile flatness(White Alumite)','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LJ-S080</td>
+                                        <td name="872"></td>
+										<td></td>
+                                        <td name="839"></td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lj-s8/008_LJ-S080-Plane flatness(White Alumite)','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LJ-S080</td>
+                                        <td name="873"></td>
+										<td></td>
+                                        <td name="839"></td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lj-s8/012_LJ-S080-Profile flatness at each distance(White Alumite)','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LJ-S080</td>
+                                        <td name="872"></td>
+										<td name="874"></td>
+                                        <td name="839"></td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/lj-s8/016_LJ-S080-Plane flatness(White Ceramic)','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LJ-S080</td>
+                                        <td name="873"></td>
+										<td></td>
+                                        <td name="802"></td>
+
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

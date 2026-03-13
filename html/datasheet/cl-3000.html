@@ -1,0 +1,1659 @@
+<!doctype html>
+<html lang="en">
+  <head id="htmlHeader" data-doclevel="1">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>HPM Guide</title>
+    <script src="../../js/jquery.min.js"></script>
+    <script src="../../js/papaparse.js"></script>
+    <script src="../../js/bootstrap.bundle.min.js"></script>
+    <script src="../../js/cardCreator.js"></script>
+    <script src="../../js/headerLoader.js"></script>
+  </head>
+  <body class="overflow-auto">
+    <!--Keyence Header-->
+    <div class="row mt-2 position-relative" id="frame">
+      <!--Menu-->
+      <div class="d-flex col my-auto lowFormat justify-content-start ms-2">
+        <div class="row" id="menu">
+          <!--Return Home-->
+          <div class="col-sm-auto justify-content-center lowFormat" style="padding-left: 0.5em;">
+            <nav style="--bs-breadcrumb-divider: '>';" aria-label="breadcrumb">
+              <ol class="breadcrumb lowFormat">
+                <li class="breadcrumb-item lowFormat"><a href="../index.html" class="" name="003"></a></li>
+                <li class="breadcrumb-item lowFormat"><a href="../datasheets.html" class="" name="024"></a></li>
+                <li class="breadcrumb-item active lowFormat" aria-current="page" name="034"></li>
+              </ol>
+            </nav>
+          </div>
+        </div>
+      </div>
+      <!--Title & Logo -->
+      <div id="titleLogo" data-title="034"></div>
+    </div>
+    <!--Sidebar-->
+    <div id="sideBarWrapper"></div>
+    <!--Content-->
+    <div id="mainBody" style="opacity: 0">
+      <!--Row 1-->
+      <div class="row mx-2">
+        <div class="col-12">
+            <div class="card text-center card-wrapper ">
+                <div class="card-body">
+                    <div class="container text-center">
+                        <div class="table-responsive">
+                            <table class="table table-hover align-middle text-center table-fit" style="table-layout: auto;">
+                                <thead class="align-middle" style="width: auto;">
+                                    <tr>
+                                      <td><input class="form-control" id="filter-1" onkeyup="filter6();" type="text" name="808" placeholder="Filter table"></td>
+                                      <td><input class="form-control" id="filter-2" onkeyup="filter6();" type="text" name="795" placeholder="Filter table"></td>
+                                      <td><input class="form-control" id="filter-3" onkeyup="filter6();" type="text" name="811" placeholder="Filter table"></td>
+                                      <td><input class="form-control" id="filter-4" onkeyup="filter6();" type="text" name="796" placeholder="Filter table"></td>
+                                      <td><input class="form-control" id="filter-5" onkeyup="filter6();" type="text" name="797" placeholder="Filter table"></td>
+                                      <td><input class="form-control" id="filter-6" onkeyup="filter6();" type="text" name="814" placeholder="Filter table"></td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="col" colspan="1" name="808"></th>
+                                        <th scope="col" colspan="1" name="795"></th>
+                                        <th scope="col" colspan="1" name="811"></th>
+                                        <th scope="col" colspan="1" name="796"></th>
+                                        <th scope="col" colspan="1" name="797"></th>
+                                        <th scope="col" colspan="1" name="814"></th>
+                                    </tr>
+                                </thead>
+                                <tbody style="width: auto;" id="filterTable">
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL007N/SWC','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L007 / CL-L007N</td>
+                                        <td name="812"></td>
+                                        <td name="798"></td>
+                                        <td name="802"></td>
+                                        <td>7 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL007N/SWP','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L007 / CL-L007N</td>
+                                        <td name="812"></td>
+                                        <td name="798"></td>
+                                        <td name="801"></td>
+                                        <td>7 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL007N/SB','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L007 / CL-L007N</td>
+                                        <td name="812"></td>
+                                        <td name="798"></td>
+                                        <td name="803"></td>
+                                        <td>7 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL007N/SBM','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L007 / CL-L007N</td>
+                                        <td name="812"></td>
+                                        <td name="798"></td>
+                                        <td name="804"></td>
+                                        <td>7 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL007N/SFM','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L007 / CL-L007N</td>
+                                        <td name="812"></td>
+                                        <td name="798"></td>
+                                        <td name="805"></td>
+                                        <td>7 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL007N/SMR','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L007 / CL-L007N</td>
+                                        <td name="812"></td>
+                                        <td name="798"></td>
+                                        <td name="806"></td>
+                                        <td>7 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL007N/SG','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L007 / CL-L007N</td>
+                                        <td name="812"></td>
+                                        <td name="798"></td>
+                                        <td name="807"></td>
+                                        <td>7 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL007N/LWC','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L007 / CL-L007N</td>
+                                        <td name="812"></td>
+                                        <td name="799"></td>
+                                        <td name="802"></td>
+                                        <td>7 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL007N/LWP','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L007 / CL-L007N</td>
+                                        <td name="812"></td>
+                                        <td name="799"></td>
+                                        <td name="801"></td>
+                                        <td>7 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL007N/LB','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L007 / CL-L007N</td>
+                                        <td name="812"></td>
+                                        <td name="799"></td>
+                                        <td name="803"></td>
+                                        <td>7 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL007N/LMR','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L007 / CL-L007N</td>
+                                        <td name="812"></td>
+                                        <td name="799"></td>
+                                        <td name="806"></td>
+                                        <td>7 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL015N/SWC','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L015 / CL-L015N</td>
+                                        <td name="812"></td>
+                                        <td name="798"></td>
+                                        <td name="802"></td>
+                                        <td>15 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL015N/SWP','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L015 / CL-L015N</td>
+                                        <td name="812"></td>
+                                        <td name="798"></td>
+                                        <td name="801"></td>
+                                        <td>15 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL015N/SB','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L015 / CL-L015N</td>
+                                        <td name="812"></td>
+                                        <td name="798"></td>
+                                        <td name="803"></td>
+                                        <td>15 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL015N/SBM','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L015 / CL-L015N</td>
+                                        <td name="812"></td>
+                                        <td name="798"></td>
+                                        <td name="804"></td>
+                                        <td>15 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL015N/SFM','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L015 / CL-L015N</td>
+                                        <td name="812"></td>
+                                        <td name="798"></td>
+                                        <td name="805"></td>
+                                        <td>15 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL015N/SMR','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L015 / CL-L015N</td>
+                                        <td name="812"></td>
+                                        <td name="798"></td>
+                                        <td name="806"></td>
+                                        <td>15 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL015N/SG','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L015 / CL-L015N</td>
+                                        <td name="812"></td>
+                                        <td name="798"></td>
+                                        <td name="807"></td>
+                                        <td>15 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL015N/LWC','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L015 / CL-L015N</td>
+                                        <td name="812"></td>
+                                        <td name="799"></td>
+                                        <td name="802"></td>
+                                        <td>15 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL015N/LWP','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L015 / CL-L015N</td>
+                                        <td name="812"></td>
+                                        <td name="799"></td>
+                                        <td name="801"></td>
+                                        <td>15 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL015N/LB','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L015 / CL-L015N</td>
+                                        <td name="812"></td>
+                                        <td name="799"></td>
+                                        <td name="803"></td>
+                                        <td>15 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL015N/LMR','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L015 / CL-L015N</td>
+                                        <td name="812"></td>
+                                        <td name="799"></td>
+                                        <td name="806"></td>
+                                        <td>15 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL030N/SWC','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L030 / CL-L030N</td>
+                                        <td name="812"></td>
+                                        <td name="798"></td>
+                                        <td name="802"></td>
+                                        <td>30 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL030N/SWP','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L030 / CL-L030N</td>
+                                        <td name="812"></td>
+                                        <td name="798"></td>
+                                        <td name="801"></td>
+                                        <td>30 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL030N/SB','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L030 / CL-L030N</td>
+                                        <td name="812"></td>
+                                        <td name="798"></td>
+                                        <td name="803"></td>
+                                        <td>30 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL030N/SBM','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L030 / CL-L030N</td>
+                                        <td name="812"></td>
+                                        <td name="798"></td>
+                                        <td name="804"></td>
+                                        <td>30 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL030N/SFM','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L030 / CL-L030N</td>
+                                        <td name="812"></td>
+                                        <td name="798"></td>
+                                        <td name="805"></td>
+                                        <td>30 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL030N/SMR','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L030 / CL-L030N</td>
+                                        <td name="812"></td>
+                                        <td name="798"></td>
+                                        <td name="806"></td>
+                                        <td>30 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL030N/SG','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L030 / CL-L030N</td>
+                                        <td name="812"></td>
+                                        <td name="798"></td>
+                                        <td name="807"></td>
+                                        <td>30 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL030N/LWC','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L030 / CL-L030N</td>
+                                        <td name="812"></td>
+                                        <td name="799"></td>
+                                        <td name="802"></td>
+                                        <td>30 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL030N/LWP','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L030 / CL-L030N</td>
+                                        <td name="812"></td>
+                                        <td name="799"></td>
+                                        <td name="801"></td>
+                                        <td>30 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL030N/LB','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L030 / CL-L030N</td>
+                                        <td name="812"></td>
+                                        <td name="799"></td>
+                                        <td name="803"></td>
+                                        <td>30 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL030N/LMR','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L030 / CL-L030N</td>
+                                        <td name="812"></td>
+                                        <td name="799"></td>
+                                        <td name="806"></td>
+                                        <td>30 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL070N/SWC','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L070 / CL-L070N</td>
+                                        <td name="812"></td>
+                                        <td name="798"></td>
+                                        <td name="802"></td>
+                                        <td>70 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL070N/SWP','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L070 / CL-L070N</td>
+                                        <td name="812"></td>
+                                        <td name="798"></td>
+                                        <td name="801"></td>
+                                        <td>70 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL070N/SB','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L070 / CL-L070N</td>
+                                        <td name="812"></td>
+                                        <td name="798"></td>
+                                        <td name="803"></td>
+                                        <td>70 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL070N/SBM','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L070 / CL-L070N</td>
+                                        <td name="812"></td>
+                                        <td name="798"></td>
+                                        <td name="804"></td>
+                                        <td>70 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL070N/SFM','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L070 / CL-L070N</td>
+                                        <td name="812"></td>
+                                        <td name="798"></td>
+                                        <td name="805"></td>
+                                        <td>70 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL070N/SMR','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L070 / CL-L070N</td>
+                                        <td name="812"></td>
+                                        <td name="798"></td>
+                                        <td name="806"></td>
+                                        <td>70 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL070N/SG','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L070 / CL-L070N</td>
+                                        <td name="812"></td>
+                                        <td name="798"></td>
+                                        <td name="807"></td>
+                                        <td>70 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL070N/LWC','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L070 / CL-L070N</td>
+                                        <td name="812"></td>
+                                        <td name="799"></td>
+                                        <td name="802"></td>
+                                        <td>70 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL070N/LWP','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L070 / CL-L070N</td>
+                                        <td name="812"></td>
+                                        <td name="799"></td>
+                                        <td name="801"></td>
+                                        <td>70 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL070N/LB','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L070 / CL-L070N</td>
+                                        <td name="812"></td>
+                                        <td name="799"></td>
+                                        <td name="803"></td>
+                                        <td>70 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL070N/LMR','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L070 / CL-L070N</td>
+                                        <td name="812"></td>
+                                        <td name="799"></td>
+                                        <td name="806"></td>
+                                        <td>70 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP007N/SWC','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P007 / CL-P007N</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="802"></td>
+                                        <td>7 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP007N/SWP','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P007 / CL-P007N</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="801"></td>
+                                        <td>7 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP007N/SB','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P007 / CL-P007N</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="803"></td>
+                                        <td>7 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP007N/SBM','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P007 / CL-P007N</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="804"></td>
+                                        <td>7 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP007N/SFM','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P007 / CL-P007N</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="805"></td>
+                                        <td>7 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP007N/SMR','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P007 / CL-P007N</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="806"></td>
+                                        <td>7 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP007N/SG','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P007 / CL-P007N</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="807"></td>
+                                        <td>7 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP007N/LWC','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P007 / CL-P007N</td>
+                                        <td name="813"></td>
+                                        <td name="799"></td>
+                                        <td name="802"></td>
+                                        <td>7 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP007N/LWP','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P007 / CL-P007N</td>
+                                        <td name="813"></td>
+                                        <td name="799"></td>
+                                        <td name="801"></td>
+                                        <td>7 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP007N/LB','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P007 / CL-P007N</td>
+                                        <td name="813"></td>
+                                        <td name="799"></td>
+                                        <td name="803"></td>
+                                        <td>7 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP007N/LMR','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P007 / CL-P007N</td>
+                                        <td name="813"></td>
+                                        <td name="799"></td>
+                                        <td name="806"></td>
+                                        <td>7 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP015N/SWC','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P015 / CL-P015N</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="802"></td>
+                                        <td>15 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP015N/SWP','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P015 / CL-P015N</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="801"></td>
+                                        <td>15 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP015N/SB','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P015 / CL-P015N</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="803"></td>
+                                        <td>15 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP015N/SBM','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P015 / CL-P015N</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="804"></td>
+                                        <td>15 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP015N/SFM','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P015 / CL-P015N</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="805"></td>
+                                        <td>15 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP015N/SMR','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P015 / CL-P015N</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="806"></td>
+                                        <td>15 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP015N/SG','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P015 / CL-P015N</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="807"></td>
+                                        <td>15 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP015N/LWC','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P015 / CL-P015N</td>
+                                        <td name="813"></td>
+                                        <td name="799"></td>
+                                        <td name="802"></td>
+                                        <td>15 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP015N/LWP','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P015 / CL-P015N</td>
+                                        <td name="813"></td>
+                                        <td name="799"></td>
+                                        <td name="801"></td>
+                                        <td>15 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP015N/LB','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P015 / CL-P015N</td>
+                                        <td name="813"></td>
+                                        <td name="799"></td>
+                                        <td name="803"></td>
+                                        <td>15 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP015N/LMR','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P015 / CL-P015N</td>
+                                        <td name="813"></td>
+                                        <td name="799"></td>
+                                        <td name="806"></td>
+                                        <td>15 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP030N/SWC','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P030 / CL-P030N</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="802"></td>
+                                        <td>30 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP030N/SWP','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P030 / CL-P030N</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="801"></td>
+                                        <td>30 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP030N/SB','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P030 / CL-P030N</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="803"></td>
+                                        <td>30 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP030N/SBM','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P030 / CL-P030N</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="804"></td>
+                                        <td>30 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP030N/SFM','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P030 / CL-P030N</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="805"></td>
+                                        <td>30 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP030N/SMR','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P030 / CL-P030N</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="806"></td>
+                                        <td>30 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP030N/SG','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P030 / CL-P030N</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="807"></td>
+                                        <td>30 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP030N/LWC','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P030 / CL-P030N</td>
+                                        <td name="813"></td>
+                                        <td name="799"></td>
+                                        <td name="802"></td>
+                                        <td>30 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP030N/LWP','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P030 / CL-P030N</td>
+                                        <td name="813"></td>
+                                        <td name="799"></td>
+                                        <td name="801"></td>
+                                        <td>30 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP030N/LB','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P030 / CL-P030N</td>
+                                        <td name="813"></td>
+                                        <td name="799"></td>
+                                        <td name="803"></td>
+                                        <td>30 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP030N/LMR','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P030 / CL-P030N</td>
+                                        <td name="813"></td>
+                                        <td name="799"></td>
+                                        <td name="806"></td>
+                                        <td>30 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP070N/SWC','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P070 / CL-P070N</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="802"></td>
+                                        <td>70 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP070N/SWP','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P070 / CL-P070N</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="801"></td>
+                                        <td>70 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP070N/SB','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P070 / CL-P070N</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="803"></td>
+                                        <td>70 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP070N/SBM','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P070 / CL-P070N</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="804"></td>
+                                        <td>70 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP070N/SFM','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P070 / CL-P070N</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="805"></td>
+                                        <td>70 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP070N/SMR','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P070 / CL-P070N</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="806"></td>
+                                        <td>70 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP070N/SG','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P070 / CL-P070N</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="807"></td>
+                                        <td>70 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP070N/LWC','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P070 / CL-P070N</td>
+                                        <td name="813"></td>
+                                        <td name="799"></td>
+                                        <td name="802"></td>
+                                        <td>70 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP070N/LWP','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P070 / CL-P070N</td>
+                                        <td name="813"></td>
+                                        <td name="799"></td>
+                                        <td name="801"></td>
+                                        <td>70 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP070N/LB','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P070 / CL-P070N</td>
+                                        <td name="813"></td>
+                                        <td name="799"></td>
+                                        <td name="803"></td>
+                                        <td>70 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP070N/LMR','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P070 / CL-P070N</td>
+                                        <td name="813"></td>
+                                        <td name="799"></td>
+                                        <td name="806"></td>
+                                        <td>70 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLPT010N/SWC','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-PT010 / CL-PT010N</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="802"></td>
+                                        <td>10 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLPT010N/SWP','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-PT010 / CL-PT010N</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="801"></td>
+                                        <td>10 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLPT010N/SB','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-PT010 / CL-PT010N</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="803"></td>
+                                        <td>10 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLPT010N/SBM','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-PT010 / CL-PT010N</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="804"></td>
+                                        <td>10 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLPT010N/SFM','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-PT010 / CL-PT010N</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="805"></td>
+                                        <td>10 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLPT010N/SMR','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-PT010 / CL-PT010N</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="806"></td>
+                                        <td>10 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLPT010N/SG','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-PT010 / CL-PT010N</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="807"></td>
+                                        <td>10 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLPT010N/LWC','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-PT010 / CL-PT010N</td>
+                                        <td name="813"></td>
+                                        <td name="799"></td>
+                                        <td name="802"></td>
+                                        <td>10 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLPT010N/LWP','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-PT010 / CL-PT010N</td>
+                                        <td name="813"></td>
+                                        <td name="799"></td>
+                                        <td name="801"></td>
+                                        <td>10 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLPT010N/LMR','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-PT010 / CL-PT010N</td>
+                                        <td name="813"></td>
+                                        <td name="799"></td>
+                                        <td name="806"></td>
+                                        <td>10 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="810"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLPT010N/LMR2','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-PT010 / CL-PT010N</td>
+                                        <td name="813"></td>
+                                        <td name="799"></td>
+                                        <td name="815"></td>
+                                        <td>10 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL007G/SWC','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L007 / CL-L007G</td>
+                                        <td name="812"></td>
+                                        <td name="798"></td>
+                                        <td name="802"></td>
+                                        <td>7 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL007G/SWP','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L007 / CL-L007G</td>
+                                        <td name="812"></td>
+                                        <td name="798"></td>
+                                        <td name="801"></td>
+                                        <td>7 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL007G/SB','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L007 / CL-L007G</td>
+                                        <td name="812"></td>
+                                        <td name="798"></td>
+                                        <td name="803"></td>
+                                        <td>7 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL007G/SBM','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L007 / CL-L007G</td>
+                                        <td name="812"></td>
+                                        <td name="798"></td>
+                                        <td name="804"></td>
+                                        <td>7 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL007G/SFM','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L007 / CL-L007G</td>
+                                        <td name="812"></td>
+                                        <td name="798"></td>
+                                        <td name="805"></td>
+                                        <td>7 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL007G/SMR','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L007 / CL-L007G</td>
+                                        <td name="812"></td>
+                                        <td name="798"></td>
+                                        <td name="806"></td>
+                                        <td>7 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL007G/SG','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L007 / CL-L007G</td>
+                                        <td name="812"></td>
+                                        <td name="798"></td>
+                                        <td name="807"></td>
+                                        <td>7 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL007G/LWC','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L007 / CL-L007G</td>
+                                        <td name="812"></td>
+                                        <td name="799"></td>
+                                        <td name="802"></td>
+                                        <td>7 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL007G/LWP','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L007 / CL-L007G</td>
+                                        <td name="812"></td>
+                                        <td name="799"></td>
+                                        <td name="801"></td>
+                                        <td>7 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL007G/LB','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L007 / CL-L007G</td>
+                                        <td name="812"></td>
+                                        <td name="799"></td>
+                                        <td name="803"></td>
+                                        <td>7 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL007G/LMR','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L007 / CL-L007G</td>
+                                        <td name="812"></td>
+                                        <td name="799"></td>
+                                        <td name="806"></td>
+                                        <td>7 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL015G/SWC','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L015 / CL-L015G</td>
+                                        <td name="812"></td>
+                                        <td name="798"></td>
+                                        <td name="802"></td>
+                                        <td>15 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL015G/SWP','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L015 / CL-L015G</td>
+                                        <td name="812"></td>
+                                        <td name="798"></td>
+                                        <td name="801"></td>
+                                        <td>15 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL015G/SB','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L015 / CL-L015G</td>
+                                        <td name="812"></td>
+                                        <td name="798"></td>
+                                        <td name="803"></td>
+                                        <td>15 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL015G/SBM','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L015 / CL-L015G</td>
+                                        <td name="812"></td>
+                                        <td name="798"></td>
+                                        <td name="804"></td>
+                                        <td>15 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL015G/SFM','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L015 / CL-L015G</td>
+                                        <td name="812"></td>
+                                        <td name="798"></td>
+                                        <td name="805"></td>
+                                        <td>15 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL015G/SMR','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L015 / CL-L015G</td>
+                                        <td name="812"></td>
+                                        <td name="798"></td>
+                                        <td name="806"></td>
+                                        <td>15 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL015G/SG','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L015 / CL-L015G</td>
+                                        <td name="812"></td>
+                                        <td name="798"></td>
+                                        <td name="807"></td>
+                                        <td>15 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL015G/LWC','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L015 / CL-L015G</td>
+                                        <td name="812"></td>
+                                        <td name="799"></td>
+                                        <td name="802"></td>
+                                        <td>15 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL015G/LWP','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L015 / CL-L015G</td>
+                                        <td name="812"></td>
+                                        <td name="799"></td>
+                                        <td name="801"></td>
+                                        <td>15 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL015G/LB','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L015 / CL-L015G</td>
+                                        <td name="812"></td>
+                                        <td name="799"></td>
+                                        <td name="803"></td>
+                                        <td>15 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL015G/LMR','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L015 / CL-L015G</td>
+                                        <td name="812"></td>
+                                        <td name="799"></td>
+                                        <td name="806"></td>
+                                        <td>15 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL030G/SWC','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L030 / CL-L030G</td>
+                                        <td name="812"></td>
+                                        <td name="798"></td>
+                                        <td name="802"></td>
+                                        <td>30 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL030G/SWP','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L030 / CL-L030G</td>
+                                        <td name="812"></td>
+                                        <td name="798"></td>
+                                        <td name="801"></td>
+                                        <td>30 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL030G/SB','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L030 / CL-L030G</td>
+                                        <td name="812"></td>
+                                        <td name="798"></td>
+                                        <td name="803"></td>
+                                        <td>30 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL030G/SBM','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L030 / CL-L030G</td>
+                                        <td name="812"></td>
+                                        <td name="798"></td>
+                                        <td name="804"></td>
+                                        <td>30 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL030G/SFM','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L030 / CL-L030G</td>
+                                        <td name="812"></td>
+                                        <td name="798"></td>
+                                        <td name="805"></td>
+                                        <td>30 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL030G/SMR','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L030 / CL-L030G</td>
+                                        <td name="812"></td>
+                                        <td name="798"></td>
+                                        <td name="806"></td>
+                                        <td>30 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL030G/SG','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L030 / CL-L030G</td>
+                                        <td name="812"></td>
+                                        <td name="798"></td>
+                                        <td name="807"></td>
+                                        <td>30 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL030G/LWC','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L030 / CL-L030G</td>
+                                        <td name="812"></td>
+                                        <td name="799"></td>
+                                        <td name="802"></td>
+                                        <td>30 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL030G/LWP','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L030 / CL-L030G</td>
+                                        <td name="812"></td>
+                                        <td name="799"></td>
+                                        <td name="801"></td>
+                                        <td>30 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL030G/LB','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L030 / CL-L030G</td>
+                                        <td name="812"></td>
+                                        <td name="799"></td>
+                                        <td name="803"></td>
+                                        <td>30 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL030G/LMR','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L030 / CL-L030G</td>
+                                        <td name="812"></td>
+                                        <td name="799"></td>
+                                        <td name="806"></td>
+                                        <td>30 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL070G/SWC','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L070 / CL-L070G</td>
+                                        <td name="812"></td>
+                                        <td name="798"></td>
+                                        <td name="802"></td>
+                                        <td>70 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL070G/SWP','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L070 / CL-L070G</td>
+                                        <td name="812"></td>
+                                        <td name="798"></td>
+                                        <td name="801"></td>
+                                        <td>70 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL070G/SB','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L070 / CL-L070G</td>
+                                        <td name="812"></td>
+                                        <td name="798"></td>
+                                        <td name="803"></td>
+                                        <td>70 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL070G/SBM','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L070 / CL-L070G</td>
+                                        <td name="812"></td>
+                                        <td name="798"></td>
+                                        <td name="804"></td>
+                                        <td>70 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL070G/SFM','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L070 / CL-L070G</td>
+                                        <td name="812"></td>
+                                        <td name="798"></td>
+                                        <td name="805"></td>
+                                        <td>70 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL070G/SMR','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L070 / CL-L070G</td>
+                                        <td name="812"></td>
+                                        <td name="798"></td>
+                                        <td name="806"></td>
+                                        <td>70 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL070G/SG','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L070 / CL-L070G</td>
+                                        <td name="812"></td>
+                                        <td name="798"></td>
+                                        <td name="807"></td>
+                                        <td>70 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL070G/LWC','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L070 / CL-L070G</td>
+                                        <td name="812"></td>
+                                        <td name="799"></td>
+                                        <td name="802"></td>
+                                        <td>70 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL070G/LWP','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L070 / CL-L070G</td>
+                                        <td name="812"></td>
+                                        <td name="799"></td>
+                                        <td name="801"></td>
+                                        <td>70 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL070G/LB','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L070 / CL-L070G</td>
+                                        <td name="812"></td>
+                                        <td name="799"></td>
+                                        <td name="803"></td>
+                                        <td>70 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLL070G/LMR','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-L070 / CL-L070G</td>
+                                        <td name="812"></td>
+                                        <td name="799"></td>
+                                        <td name="806"></td>
+                                        <td>70 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP007G/SWC','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P007 / CL-P007G</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="802"></td>
+                                        <td>7 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP007G/SWP','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P007 / CL-P007G</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="801"></td>
+                                        <td>7 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP007G/SB','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P007 / CL-P007G</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="803"></td>
+                                        <td>7 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP007G/SBM','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P007 / CL-P007G</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="804"></td>
+                                        <td>7 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP007G/SFM','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P007 / CL-P007G</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="805"></td>
+                                        <td>7 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP007G/SMR','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P007 / CL-P007G</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="806"></td>
+                                        <td>7 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP007G/SG','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P007 / CL-P007G</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="807"></td>
+                                        <td>7 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP007G/LWC','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P007 / CL-P007G</td>
+                                        <td name="813"></td>
+                                        <td name="799"></td>
+                                        <td name="802"></td>
+                                        <td>7 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP007G/LWP','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P007 / CL-P007G</td>
+                                        <td name="813"></td>
+                                        <td name="799"></td>
+                                        <td name="801"></td>
+                                        <td>7 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP007G/LB','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P007 / CL-P007G</td>
+                                        <td name="813"></td>
+                                        <td name="799"></td>
+                                        <td name="803"></td>
+                                        <td>7 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP007G/LMR','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P007 / CL-P007G</td>
+                                        <td name="813"></td>
+                                        <td name="799"></td>
+                                        <td name="806"></td>
+                                        <td>7 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP015G/SWC','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P015 / CL-P015G</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="802"></td>
+                                        <td>15 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP015G/SWP','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P015 / CL-P015G</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="801"></td>
+                                        <td>15 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP015G/SB','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P015 / CL-P015G</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="803"></td>
+                                        <td>15 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP015G/SBM','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P015 / CL-P015G</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="804"></td>
+                                        <td>15 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP015G/SFM','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P015 / CL-P015G</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="805"></td>
+                                        <td>15 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP015G/SMR','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P015 / CL-P015G</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="806"></td>
+                                        <td>15 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP015G/SG','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P015 / CL-P015G</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="807"></td>
+                                        <td>15 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP015G/LWC','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P015 / CL-P015G</td>
+                                        <td name="813"></td>
+                                        <td name="799"></td>
+                                        <td name="802"></td>
+                                        <td>15 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP015G/LWP','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P015 / CL-P015G</td>
+                                        <td name="813"></td>
+                                        <td name="799"></td>
+                                        <td name="801"></td>
+                                        <td>15 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP015G/LB','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P015 / CL-P015G</td>
+                                        <td name="813"></td>
+                                        <td name="799"></td>
+                                        <td name="803"></td>
+                                        <td>15 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP015G/LMR','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P015 / CL-P015G</td>
+                                        <td name="813"></td>
+                                        <td name="799"></td>
+                                        <td name="806"></td>
+                                        <td>15 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP030G/SWC','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P030 / CL-P030G</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="802"></td>
+                                        <td>30 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP030G/SWP','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P030 / CL-P030G</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="801"></td>
+                                        <td>30 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP030G/SB','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P030 / CL-P030G</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="803"></td>
+                                        <td>30 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP030G/SBM','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P030 / CL-P030G</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="804"></td>
+                                        <td>30 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP030G/SFM','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P030 / CL-P030G</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="805"></td>
+                                        <td>30 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP030G/SMR','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P030 / CL-P030G</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="806"></td>
+                                        <td>30 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP030G/SG','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P030 / CL-P030G</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="807"></td>
+                                        <td>30 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP030G/LWC','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P030 / CL-P030G</td>
+                                        <td name="813"></td>
+                                        <td name="799"></td>
+                                        <td name="802"></td>
+                                        <td>30 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP030G/LWP','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P030 / CL-P030G</td>
+                                        <td name="813"></td>
+                                        <td name="799"></td>
+                                        <td name="801"></td>
+                                        <td>30 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP030G/LB','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P030 / CL-P030G</td>
+                                        <td name="813"></td>
+                                        <td name="799"></td>
+                                        <td name="803"></td>
+                                        <td>30 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP030G/LMR','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P030 / CL-P030G</td>
+                                        <td name="813"></td>
+                                        <td name="799"></td>
+                                        <td name="806"></td>
+                                        <td>30 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP070G/SWC','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P070 / CL-P070G</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="802"></td>
+                                        <td>70 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP070G/SWP','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P070 / CL-P070G</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="801"></td>
+                                        <td>70 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP070G/SB','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P070 / CL-P070G</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="803"></td>
+                                        <td>70 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP070G/SBM','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P070 / CL-P070G</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="804"></td>
+                                        <td>70 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP070G/SFM','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P070 / CL-P070G</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="805"></td>
+                                        <td>70 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP070G/SMR','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P070 / CL-P070G</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="806"></td>
+                                        <td>70 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP070G/SG','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P070 / CL-P070G</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="807"></td>
+                                        <td>70 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP070G/LWC','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P070 / CL-P070G</td>
+                                        <td name="813"></td>
+                                        <td name="799"></td>
+                                        <td name="802"></td>
+                                        <td>70 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP070G/LWP','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P070 / CL-P070G</td>
+                                        <td name="813"></td>
+                                        <td name="799"></td>
+                                        <td name="801"></td>
+                                        <td>70 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP070G/LB','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P070 / CL-P070G</td>
+                                        <td name="813"></td>
+                                        <td name="799"></td>
+                                        <td name="803"></td>
+                                        <td>70 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLP070G/LMR','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-P070 / CL-P070G</td>
+                                        <td name="813"></td>
+                                        <td name="799"></td>
+                                        <td name="806"></td>
+                                        <td>70 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLPT010G/SWC','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-PT010 / CL-PT010G</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="802"></td>
+                                        <td>10 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLPT010G/SWP','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-PT010 / CL-PT010G</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="801"></td>
+                                        <td>10 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLPT010G/SB','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-PT010 / CL-PT010G</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="803"></td>
+                                        <td>10 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLPT010G/SBM','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-PT010 / CL-PT010G</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="804"></td>
+                                        <td>10 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLPT010G/SFM','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-PT010 / CL-PT010G</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="805"></td>
+                                        <td>10 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLPT010G/SMR','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-PT010 / CL-PT010G</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="806"></td>
+                                        <td>10 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLPT010G/SG','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-PT010 / CL-PT010G</td>
+                                        <td name="813"></td>
+                                        <td name="798"></td>
+                                        <td name="807"></td>
+                                        <td>10 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLPT010G/LWC','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-PT010 / CL-PT010G</td>
+                                        <td name="813"></td>
+                                        <td name="799"></td>
+                                        <td name="802"></td>
+                                        <td>10 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLPT010G/LWP','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-PT010 / CL-PT010G</td>
+                                        <td name="813"></td>
+                                        <td name="799"></td>
+                                        <td name="801"></td>
+                                        <td>10 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLPT010G/LMR','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-PT010 / CL-PT010G</td>
+                                        <td name="813"></td>
+                                        <td name="799"></td>
+                                        <td name="806"></td>
+                                        <td>10 mm</td>
+                                    </tr>
+                                    <!--<tr>
+                                        <td name="809"></td>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/cl-3/CLPT010G/LMR2','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">CL-PT010 / CL-PT010G</td>
+                                        <td name="813"></td>
+                                        <td name="799"></td>
+                                        <td name="815"></td>
+                                        <td>10 mm</td>
+                                    </tr>-->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

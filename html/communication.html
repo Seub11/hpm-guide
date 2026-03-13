@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head id="htmlHeader" data-doclevel="0">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>HPM Guide</title>
+    <script src="../js/jquery.min.js"></script>
+    <script src="../js/papaparse.js"></script>
+    <script src="../js/bootstrap.bundle.min.js"></script>
+    <script src="../js/cardCreator.js"></script>
+    <script src="../js/headerLoader.js"></script>
+	
+    <!-- Style personnalisé pour les images encadrées -->
+    <style>
+      .image-frame {
+        border: 1px solid #ccc;
+        padding: 10px;
+        margin-bottom: 20px;
+        border-radius: 4px;
+        background-color: #fff;
+        display: inline-block;
+      }
+    </style>
+  </head>
+  
+  
+  <body class="overflow-auto">
+  
+    <!--Keyence Header-->
+    <div class="row mt-2 position-relative" id="frame">
+      <!--Menu-->
+      <div class="d-flex col my-auto lowFormat justify-content-start ms-2">
+        <div class="row" id="menu">
+          <!--Return Home-->
+          <div class="col-sm-auto justify-content-center lowFormat" style="padding-left: 0.5em;">
+            <nav style="--bs-breadcrumb-divider: '>';" aria-label="breadcrumb">
+              <ol class="breadcrumb lowFormat">
+                <li class="breadcrumb-item lowFormat"><a href="index.html" class="" name="003"></a></li>
+                <li class="breadcrumb-item active lowFormat" aria-current="page" name="025"></li>
+              </ol>
+            </nav>
+          </div>
+        </div>
+      </div>
+      <!--Title & Logo -->
+      <div id="titleLogo" data-title="025"></div>
+    </div>
+
+    <!--Sidebar-->
+    <div id="sideBarWrapper"></div>
+    <div id="mainBody" style="opacity: 0">
+    <!--Row 1 : Cartes-->
+    <div class="row mx-2">
+      <script> createCard("Vitesse de sortie des produits MEA", 3, "", "covers/communication/output speed.png", "M", "...", "875", "LINK", "communication output speed.html", "", "", "", 0);</script>
+		<script>createCard("Tableau de communication",3,"","covers/communication/recap_com.png","M","...","Tableau de communication","PDFbyPage","communication/recap_com",1,"","",0);</script>
+		<script>createCard("Formation communication",3,"","covers/communication/formation com.png","M","...","Formation communication","PDFbyPage","communication/Formation Communication Base",1,"","",0);</script>
+
+    </div>
+		
+    <!--Mémo technique-->
+    <div class="mx-2 my-3">
+      <h4 class="mb-3">Rappel branchement des communs</h4>
+      <p><strong>&gt; Commun des entrées :</strong> 0V</p>
+      <p><strong>&gt; Commun des sorties :</strong> 24V</p>
+    </div>
+			
+    <!--Images-->
+    <div class="row mx-2 mt-4">
+      <h4 class="mb-3">Branchement d'une cellule type LR-Z (en PNP)</h4>
+      <div class="image-frame">
+        <img src="../lib/img/products/cablage.png" class="img-fluid" alt="Câblage">
+      </div>
+     
+    </div>
+	
+	    <div class="row mx-2 mt-4">
+      <h4 class="mb-3">Explication des différents signaux ToR</h4>
+      <div class="image-frame">
+        <img src="../lib/img/products/signaux TOR.png" class="img-fluid" alt="Câblage">
+      </div>
+     
+    </div>
+</div>
+  </body>
+</html>

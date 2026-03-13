@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+  <head id="htmlHeader" data-doclevel="1">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>HPM Guide</title>
+    <script src="../../js/jquery.min.js"></script>
+    <script src="../../js/papaparse.js"></script>
+    <script src="../../js/bootstrap.bundle.min.js"></script>
+    <script src="../../js/cardCreator.js"></script>
+    <script src="../../js/headerLoader.js"></script>
+  </head>
+  <body class="overflow-auto">
+    <!--Keyence Header-->
+    <div class="row mt-2 position-relative" id="frame">
+      <!--Menu-->
+      <div class="d-flex col my-auto lowFormat justify-content-start ms-2">
+        <div class="row" id="menu">
+          <!--Return Home-->
+          <div class="col-sm-auto justify-content-center lowFormat" style="padding-left: 0.5em;">
+            <nav style="--bs-breadcrumb-divider: '>';" aria-label="breadcrumb">
+              <ol class="breadcrumb lowFormat">
+                <li class="breadcrumb-item lowFormat"><a href="../index.html" class="" name="003"></a></li>
+                <li class="breadcrumb-item lowFormat"><a href="../comparison.html" class="" name="013"></a></li>
+                <li class="breadcrumb-item active lowFormat" aria-current="page" name="087"></li>
+              </ol>
+            </nav>
+          </div>
+        </div>
+      </div>
+      <!--Title & Logo -->
+      <div id="titleLogo" data-title="087"></div>
+    </div>
+    <!--Sidebar-->
+    <div id="sideBarWrapper"></div>
+    <!--Content-->
+    <div id="mainBody" style="opacity: 0">
+      <!--Row 1-->
+      <div class="row mx-2">
+        <div class="col-12">
+            <div class="card text-center card-wrapper ">
+                <div class="card-body">
+                    <div class="container text-center">
+                        <div class="table-responsive">
+                            <table class="table table-hover align-middle text-center table-fit" style="table-layout: auto;">
+                                <thead class="align-middle" style="width: auto;">
+                                    <tr>
+                                      <td><input class="form-control" id="filter-1" onkeyup="filter2();" type="text" name="795" placeholder="Filter table"></td>
+                                      <td><input class="form-control" id="filter-2" onkeyup="filter2();" type="text" name="796" placeholder="Filter table"></td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="col" colspan="1" name="795"></th>
+                                        <th scope="col" colspan="1" name="796"></th>
+                                    </tr>
+                                </thead>
+                                <tbody style="width: auto;" id="filterTable">
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertComparisonTargets(localStorage.getItem('parentString')+'lib/pdf/datasheet/lj-x8/8020_D05',localStorage.getItem('parentString')+'lib/pdf/datasheet/lj-v7/LJ-V7020/LJ-V7020Linearity_Z_small_areaWhite_plastic');" data-bs-toggle="modal" data-bs-target="#modalComparison">LJ-X8020 / LJ-V7020</td>
+                                        <td name="799" data-delayed-text-before="true"> (Z)</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertComparisonTargets(localStorage.getItem('parentString')+'lib/pdf/datasheet/lj-x8/8060_D05',localStorage.getItem('parentString')+'lib/pdf/datasheet/lj-v7/LJ-V7020/LJ-V7020Linearity_Z_small_areaWhite_plastic');" data-bs-toggle="modal" data-bs-target="#modalComparison">LJ-X8060 / LJ-V7020</td>
+                                        <td name="799" data-delayed-text-before="true"> (Z)</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertComparisonTargets(localStorage.getItem('parentString')+'lib/pdf/datasheet/lj-x8/8060_D05',localStorage.getItem('parentString')+'lib/pdf/datasheet/lj-v7/LJ-V7060/LJ-V7060Linearity_Z_small_areaWhite_plastic');" data-bs-toggle="modal" data-bs-target="#modalComparison">LJ-X8060 / LJ-V7060</td>
+                                        <td name="799" data-delayed-text-before="true"> (Z)</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertComparisonTargets(localStorage.getItem('parentString')+'lib/pdf/datasheet/lj-x8/8080_D05',localStorage.getItem('parentString')+'lib/pdf/datasheet/lj-v7/LJ-V7060/LJ-V7060Linearity_Z_small_areaWhite_plastic');" data-bs-toggle="modal" data-bs-target="#modalComparison">LJ-X8080 / LJ-V7060</td>
+                                        <td name="799" data-delayed-text-before="true"> (Z)</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertComparisonTargets(localStorage.getItem('parentString')+'lib/pdf/datasheet/lj-x8/8080_D05',localStorage.getItem('parentString')+'lib/pdf/datasheet/lj-v7/LJ-V7080/LJ-V7080Linearity_Z_small_areaWhite_plastic');" data-bs-toggle="modal" data-bs-target="#modalComparison">LJ-X8080 / LJ-V7080</td>
+                                        <td name="799" data-delayed-text-before="true"> (Z)</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertComparisonTargets(localStorage.getItem('parentString')+'lib/pdf/datasheet/lj-x8/8200_D03',localStorage.getItem('parentString')+'lib/pdf/datasheet/lj-v7/LJ-V7080/LJ-V7080Linearity_Z_small_areaWhite_plastic');" data-bs-toggle="modal" data-bs-target="#modalComparison">LJ-X8200 / LJ-V7080</td>
+                                        <td name="799" data-delayed-text-before="true"> (Z)</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertComparisonTargets(localStorage.getItem('parentString')+'lib/pdf/datasheet/lj-x8/8200_D03',localStorage.getItem('parentString')+'lib/pdf/datasheet/lj-v7/LJ-V7200/LJ-V7200Linearity_Z_small_areaWhite_plastic');" data-bs-toggle="modal" data-bs-target="#modalComparison">LJ-X8200 / LJ-V7200</td>
+                                        <td name="799" data-delayed-text-before="true"> (Z)</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertComparisonTargets(localStorage.getItem('parentString')+'lib/pdf/datasheet/lj-x8/8400_D05',localStorage.getItem('parentString')+'lib/pdf/datasheet/lj-v7/LJ-V7200/LJ-V7200Linearity_Z_small_areaWhite_plastic');" data-bs-toggle="modal" data-bs-target="#modalComparison">LJ-X8400 / LJ-V7200</td>
+                                        <td name="799" data-delayed-text-before="true"> (Z)</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertComparisonTargets(localStorage.getItem('parentString')+'lib/pdf/datasheet/lj-x8/8400_D05',localStorage.getItem('parentString')+'lib/pdf/datasheet/lj-v7/LJ-V7300/LJ-V7300Linearity_Z_small_areaWhite_plastic');" data-bs-toggle="modal" data-bs-target="#modalComparison">LJ-X8400 / LJ-V7300</td>
+                                        <td name="799" data-delayed-text-before="true"> (Z)</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertComparisonTargets(localStorage.getItem('parentString')+'lib/pdf/datasheet/lj-x8/8900_D05',localStorage.getItem('parentString')+'lib/pdf/datasheet/lj-v7/LJ-V7300/LJ-V7300Linearity_Z_small_areaWhite_plastic');" data-bs-toggle="modal" data-bs-target="#modalComparison">LJ-X8900 / LJ-V7300</td>
+                                        <td name="799" data-delayed-text-before="true"> (Z)</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertComparisonTargets(localStorage.getItem('parentString')+'lib/pdf/datasheet/lj-x8/8020_D07',localStorage.getItem('parentString')+'lib/pdf/datasheet/lj-v7/LJ-V7020/LJ-V7020Linearity_Xmetal');" data-bs-toggle="modal" data-bs-target="#modalComparison">LJ-X8020 / LJ-V7020</td>
+                                        <td name="799" data-delayed-text-before="true"> (X)</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertComparisonTargets(localStorage.getItem('parentString')+'lib/pdf/datasheet/lj-x8/8060_D07',localStorage.getItem('parentString')+'lib/pdf/datasheet/lj-v7/LJ-V7060/LJ-V7060Linearity_Xmetal');" data-bs-toggle="modal" data-bs-target="#modalComparison">LJ-X8060 / LJ-V7060</td>
+                                        <td name="799" data-delayed-text-before="true"> (X)</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertComparisonTargets(localStorage.getItem('parentString')+'lib/pdf/datasheet/lj-x8/8080_D07',localStorage.getItem('parentString')+'lib/pdf/datasheet/lj-v7/LJ-V7080/LJ-V7080Linearity_Xmetal');" data-bs-toggle="modal" data-bs-target="#modalComparison">LJ-X8080 / LJ-V7080</td>
+                                        <td name="799" data-delayed-text-before="true"> (X)</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertComparisonTargets(localStorage.getItem('parentString')+'lib/pdf/datasheet/lj-x8/8200_D05',localStorage.getItem('parentString')+'lib/pdf/datasheet/lj-v7/LJ-V7200/LJ-V7200Linearity_Xmetal');" data-bs-toggle="modal" data-bs-target="#modalComparison">LJ-X8200 / LJ-V7200</td>
+                                        <td name="799" data-delayed-text-before="true"> (X)</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertComparisonTargets(localStorage.getItem('parentString')+'lib/pdf/datasheet/lj-x8/8400_D07',localStorage.getItem('parentString')+'lib/pdf/datasheet/lj-v7/LJ-V7300/LJ-V7300Linearity_Xmetal');" data-bs-toggle="modal" data-bs-target="#modalComparison">LJ-X8400 / LJ-V7300</td>
+                                        <td name="799" data-delayed-text-before="true"> (X)</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertComparisonTargets(localStorage.getItem('parentString')+'lib/pdf/datasheet/lj-x8/8900_D07',localStorage.getItem('parentString')+'lib/pdf/datasheet/lj-v7/LJ-V7300/LJ-V7300Linearity_Xmetal');" data-bs-toggle="modal" data-bs-target="#modalComparison">LJ-X8900 / LJ-V7300</td>
+                                        <td name="799" data-delayed-text-before="true"> (X)</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertComparisonTargets(localStorage.getItem('parentString')+'lib/pdf/datasheet/lj-x8/8020_D01',localStorage.getItem('parentString')+'lib/pdf/datasheet/lj-v7/LJ-V7020/LJ-V7020Profile_dataWhite_plastic');" data-bs-toggle="modal" data-bs-target="#modalComparison">LJ-X8020 / LJ-V7020</td>
+                                        <td name="846"></td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertComparisonTargets(localStorage.getItem('parentString')+'lib/pdf/datasheet/lj-x8/8060_D01',localStorage.getItem('parentString')+'lib/pdf/datasheet/lj-v7/LJ-V7060/LJ-V7060Profile_dataWhite_plastic');" data-bs-toggle="modal" data-bs-target="#modalComparison">LJ-X8060 / LJ-V7060</td>
+                                        <td name="846"></td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertComparisonTargets(localStorage.getItem('parentString')+'lib/pdf/datasheet/lj-x8/8080_D01',localStorage.getItem('parentString')+'lib/pdf/datasheet/lj-v7/LJ-V7080/LJ-V7080Profile_dataWhite_plastic');" data-bs-toggle="modal" data-bs-target="#modalComparison">LJ-X8080 / LJ-V7080</td>
+                                        <td name="846"></td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertComparisonTargets(localStorage.getItem('parentString')+'lib/pdf/datasheet/lj-x8/8200_D01',localStorage.getItem('parentString')+'lib/pdf/datasheet/lj-v7/LJ-V7200/LJ-V7200Profile_dataWhite_plastic');" data-bs-toggle="modal" data-bs-target="#modalComparison">LJ-X8200 / LJ-V7200</td>
+                                        <td name="846"></td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertComparisonTargets(localStorage.getItem('parentString')+'lib/pdf/datasheet/lj-x8/8400_D02',localStorage.getItem('parentString')+'lib/pdf/datasheet/lj-v7/LJ-V7300/LJ-V7300Profile_dataBrushed_metal');" data-bs-toggle="modal" data-bs-target="#modalComparison">LJ-X8400 / LJ-V7300</td>
+                                        <td name="830"></td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertComparisonTargets(localStorage.getItem('parentString')+'lib/pdf/datasheet/lj-x8/8900_D02',localStorage.getItem('parentString')+'lib/pdf/datasheet/lj-v7/LJ-V7300/LJ-V7300Profile_dataBrushed_metal');" data-bs-toggle="modal" data-bs-target="#modalComparison">LJ-X8900 / LJ-V7300</td>
+                                        <td name="830"></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

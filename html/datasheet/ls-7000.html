@@ -1,0 +1,891 @@
+<!doctype html>
+<html lang="en">
+  <head id="htmlHeader" data-doclevel="1">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>HPM Guide</title>
+    <script src="../../js/jquery.min.js"></script>
+    <script src="../../js/papaparse.js"></script>
+    <script src="../../js/bootstrap.bundle.min.js"></script>
+    <script src="../../js/cardCreator.js"></script>
+    <script src="../../js/headerLoader.js"></script>
+  </head>
+  <body class="overflow-auto">
+    <!--Keyence Header-->
+    <div class="row mt-2 position-relative" id="frame">
+      <!--Menu-->
+      <div class="d-flex col my-auto lowFormat justify-content-start ms-2">
+        <div class="row" id="menu">
+          <!--Return Home-->
+          <div class="col-sm-auto justify-content-center lowFormat" style="padding-left: 0.5em;">
+            <nav style="--bs-breadcrumb-divider: '>';" aria-label="breadcrumb">
+              <ol class="breadcrumb lowFormat">
+                <li class="breadcrumb-item lowFormat"><a href="../index.html" class="" name="003"></a></li>
+                <li class="breadcrumb-item lowFormat"><a href="../datasheets.html" class="" name="024"></a></li>
+                <li class="breadcrumb-item active lowFormat" aria-current="page" name="035"></li>
+              </ol>
+            </nav>
+          </div>
+        </div>
+      </div>
+      <!--Title & Logo -->
+      <div id="titleLogo" data-title="035"></div>
+    </div>
+    <!--Sidebar-->
+    <div id="sideBarWrapper"></div>
+    <!--Content-->
+    <div id="mainBody" style="opacity: 0">
+      <!--Row 1-->
+      <div class="row mx-2">
+        <div class="col-12">
+            <div class="card text-center card-wrapper ">
+                <div class="card-body">
+                    <div class="container text-center">
+                        <div class="table-responsive">
+                            <table class="table table-hover align-middle text-center table-fit" style="table-layout: auto;">
+                                <thead class="align-middle" style="width: auto;">
+                                    <tr>
+                                      <td><input class="form-control" id="filter-1" onkeyup="filter6();" type="text" name="795" placeholder="Filter table"></td>
+                                      <td><input class="form-control" id="filter-2" onkeyup="filter6();" type="text" name="796" placeholder="Filter table"></td>
+                                      <td><input class="form-control" id="filter-3" onkeyup="filter6();" type="text" name="797" placeholder="Filter table"></td>
+                                      <td><input class="form-control" id="filter-4" onkeyup="filter6();" type="text" name="816" placeholder="Filter table"></td>
+                                      <td><input class="form-control" id="filter-5" onkeyup="filter6();" type="text" name="817" placeholder="Filter table"></td>
+                                      <td><input class="form-control" id="filter-6" onkeyup="filter6();" type="text" name="818" placeholder="Filter table"></td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="col" colspan="1" name="795"></th>
+                                        <th scope="col" colspan="1" name="796"></th>
+                                        <th scope="col" colspan="1" name="797"></th>
+                                        <th scope="col" colspan="1" name="816"></th>
+                                        <th scope="col" colspan="1" name="817"></th>
+                                        <th scope="col" colspan="1" name="818"></th>
+                                    </tr>
+                                </thead>
+                                <tbody style="width: auto;" id="filterTable">
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7010/LS-7010Repeatability1mm30mm60mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7010(M)</td>
+                                        <td name="819"></td>
+                                        <td name="824" data-delayed-text-before="true">, 1 mm</td>
+                                        <td>★ 30 mm</td>
+                                        <td>★ 60 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7010/LS-7010Repeatability1mm10mm60mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7010(M)</td>
+                                        <td name="819"></td>
+                                        <td name="824" data-delayed-text-before="true">, 1 mm</td>
+                                        <td>10 mm</td>
+                                        <td>★ 60 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7010/LS-7010Repeatability1mm20mm60mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7010(M)</td>
+                                        <td name="819"></td>
+                                        <td name="824" data-delayed-text-before="true">, 1 mm</td>
+                                        <td>20 mm</td>
+                                        <td>★ 60 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7010/LS-7010Repeatability1mm35mm60mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7010(M)</td>
+                                        <td name="819"></td>
+                                        <td name="824" data-delayed-text-before="true">, 1 mm</td>
+                                        <td>35 mm</td>
+                                        <td>★ 60 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7010/LS-7010Repeatability1mm40mm60mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7010(M)</td>
+                                        <td name="819"></td>
+                                        <td name="824" data-delayed-text-before="true">, 1 mm</td>
+                                        <td>40 mm</td>
+                                        <td>★ 60 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7010/LS-7010Repeatability1mm50mm60mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7010(M)</td>
+                                        <td name="819"></td>
+                                        <td name="824" data-delayed-text-before="true">, 1 mm</td>
+                                        <td>50 mm</td>
+                                        <td>★ 60 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7010/LS-7010Linearity30mm60mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7010(M)</td>
+                                        <td name="820"></td>
+                                        <td></td>
+                                        <td>★ 30 mm</td>
+                                        <td>★ 60 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7010/LS-7010Linearity10mm60mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7010(M)</td>
+                                        <td name="820"></td>
+                                        <td></td>
+                                        <td>10 mm</td>
+                                        <td>★ 60 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7010/LS-7010Linearity20mm60mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7010(M)</td>
+                                        <td name="820"></td>
+                                        <td></td>
+                                        <td>20 mm</td>
+                                        <td>★ 60 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7010/LS-7010Linearity25mm60mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7010(M)</td>
+                                        <td name="820"></td>
+                                        <td></td>
+                                        <td>25 mm</td>
+                                        <td>★ 60 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7010/LS-7010Linearity35mm60mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7010(M)</td>
+                                        <td name="820"></td>
+                                        <td></td>
+                                        <td>35 mm</td>
+                                        <td>★ 60 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7010/LS-7010Linearity40mm60mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7010(M)</td>
+                                        <td name="820"></td>
+                                        <td></td>
+                                        <td>40 mm</td>
+                                        <td>★ 60 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7010/LS-7010Linearity50mm60mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7010(M)</td>
+                                        <td name="820"></td>
+                                        <td></td>
+                                        <td>50 mm</td>
+                                        <td>★ 60 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7010/LS-7010MeasurementAccuracy1mm30mm60mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7010(M)</td>
+                                        <td name="821"></td>
+                                        <td name="824" data-delayed-text-before="true">, 1 mm</td>
+                                        <td>★ 30 mm</td>
+                                        <td>★ 60 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7010/LS-7010MeasurementAccuracy1mm10mm60mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7010(M)</td>
+                                        <td name="821"></td>
+                                        <td name="824" data-delayed-text-before="true">, 1 mm</td>
+                                        <td>10 mm</td>
+                                        <td>★ 60 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7010/LS-7010MeasurementAccuracy1mm20mm60mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7010(M)</td>
+                                        <td name="821"></td>
+                                        <td name="824" data-delayed-text-before="true">, 1 mm</td>
+                                        <td>20 mm</td>
+                                        <td>★ 60 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7010/LS-7010MeasurementAccuracy1mm25mm60mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7010(M)</td>
+                                        <td name="821"></td>
+                                        <td name="824" data-delayed-text-before="true">, 1 mm</td>
+                                        <td>25 mm</td>
+                                        <td>★ 60 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7010/LS-7010MeasurementAccuracy1mm27mm60mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7010(M)</td>
+                                        <td name="821"></td>
+                                        <td name="824" data-delayed-text-before="true">, 1 mm</td>
+                                        <td>27 mm</td>
+                                        <td>★ 60 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7010/LS-7010MeasurementAccuracy1mm33mm60mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7010(M)</td>
+                                        <td name="821"></td>
+                                        <td name="824" data-delayed-text-before="true">, 1 mm</td>
+                                        <td>33 mm</td>
+                                        <td>★ 60 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7010/LS-7010MeasurementAccuracy1mm35mm60mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7010(M)</td>
+                                        <td name="821"></td>
+                                        <td name="824" data-delayed-text-before="true">, 1 mm</td>
+                                        <td>35 mm</td>
+                                        <td>★ 60 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7010/LS-7010MeasurementAccuracy1mm40mm60mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7010(M)</td>
+                                        <td name="821"></td>
+                                        <td name="824" data-delayed-text-before="true">, 1 mm</td>
+                                        <td>40 mm</td>
+                                        <td>★ 60 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7010/LS-7010MeasurementAccuracy1mm50mm60mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7010(M)</td>
+                                        <td name="821"></td>
+                                        <td name="824" data-delayed-text-before="true">, 1 mm</td>
+                                        <td>50 mm</td>
+                                        <td>★ 60 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7010/LS-7010MeasurementAccuracyTR1mm60mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7010(M)</td>
+                                        <td name="822"></td>
+                                        <td name="824" data-delayed-text-before="true">, 1 mm</td>
+                                        <td></td>
+                                        <td>★ 60 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7010/LS-7010Gap30mm60mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7010(M)</td>
+                                        <td name="823"></td>
+                                        <td></td>
+                                        <td>★ 30 mm</td>
+                                        <td>★ 60 mm</td>
+                                        <td name="823"></td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7010/LS-7010Gap10mm60mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7010(M)</td>
+                                        <td name="823"></td>
+                                        <td></td>
+                                        <td>10 mm</td>
+                                        <td>★ 60 mm</td>
+                                        <td name="823"></td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7010/LS-7010Gap20mm60mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7010(M)</td>
+                                        <td name="823"></td>
+                                        <td></td>
+                                        <td>20 mm</td>
+                                        <td>★ 60 mm</td>
+                                        <td name="823"></td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7010/LS-7010Gap25mm60mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7010(M)</td>
+                                        <td name="823"></td>
+                                        <td></td>
+                                        <td>25 mm</td>
+                                        <td>★ 60 mm</td>
+                                        <td name="823"></td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7010/LS-7010Gap35mm60mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7010(M)</td>
+                                        <td name="823"></td>
+                                        <td></td>
+                                        <td>35 mm</td>
+                                        <td>★ 60 mm</td>
+                                        <td name="823"></td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7010/LS-7010Gap40mm60mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7010(M)</td>
+                                        <td name="823"></td>
+                                        <td></td>
+                                        <td>40 mm</td>
+                                        <td>★ 60 mm</td>
+                                        <td name="823"></td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7010/LS-7010Gap50mm60mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7010(M)</td>
+                                        <td name="823"></td>
+                                        <td></td>
+                                        <td>50 mm</td>
+                                        <td>★ 60 mm</td>
+                                        <td name="823"></td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7010/LS-7010Repeatability1mm30mm100mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7010(M)</td>
+                                        <td name="819"></td>
+                                        <td name="824" data-delayed-text-before="true">, 1 mm</td>
+                                        <td>★ 30 mm</td>
+                                        <td>100 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7010/LS-7010Repeatability1mm40mm100mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7010(M)</td>
+                                        <td name="819"></td>
+                                        <td name="824" data-delayed-text-before="true">, 1 mm</td>
+                                        <td>40 mm</td>
+                                        <td>100 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7010/LS-7010Repeatability1mm50mm100mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7010(M)</td>
+                                        <td name="819"></td>
+                                        <td name="824" data-delayed-text-before="true">, 1 mm</td>
+                                        <td>50 mm</td>
+                                        <td>100 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7010/LS-7010Linearity30mm100mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7010(M)</td>
+                                        <td name="820"></td>
+                                        <td></td>
+                                        <td>★ 30 mm</td>
+                                        <td>100 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7010/LS-7010Linearity40mm100mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7010(M)</td>
+                                        <td name="820"></td>
+                                        <td></td>
+                                        <td>40 mm</td>
+                                        <td>100 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7010/LS-7010Linearity50mm100mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7010(M)</td>
+                                        <td name="820"></td>
+                                        <td></td>
+                                        <td>50 mm</td>
+                                        <td>100 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7010/LS-7010MeasurementAccuracy1mm30mm100mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7010(M)</td>
+                                        <td name="821"></td>
+                                        <td name="824" data-delayed-text-before="true">, 1 mm</td>
+                                        <td>★ 30 mm</td>
+                                        <td>100 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7010/LS-7010MeasurementAccuracy1mm40mm100mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7010(M)</td>
+                                        <td name="821"></td>
+                                        <td name="824" data-delayed-text-before="true">, 1 mm</td>
+                                        <td>40 mm</td>
+                                        <td>100 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7010/LS-7010MeasurementAccuracy1mm50mm100mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7010(M)</td>
+                                        <td name="821"></td>
+                                        <td name="824" data-delayed-text-before="true">, 1 mm</td>
+                                        <td>50 mm</td>
+                                        <td>100 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7010/LS-7010MeasurementAccuracyTR1mm100mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7010(M)</td>
+                                        <td name="822"></td>
+                                        <td name="824" data-delayed-text-before="true">, 1 mm</td>
+                                        <td></td>
+                                        <td>100 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7010/LS-7010Gap30mm100mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7010(M)</td>
+                                        <td name="823"></td>
+                                        <td></td>
+                                        <td>★ 30 mm</td>
+                                        <td>100 mm</td>
+                                        <td name="823"></td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7010/LS-7010Gap40mm100mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7010(M)</td>
+                                        <td name="823"></td>
+                                        <td></td>
+                                        <td>40 mm</td>
+                                        <td>100 mm</td>
+                                        <td name="823"></td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7010/LS-7010Gap50mm100mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7010(M)</td>
+                                        <td name="823"></td>
+                                        <td></td>
+                                        <td>50 mm</td>
+                                        <td>100 mm</td>
+                                        <td name="823"></td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7030/LS-7030Repeatability10mm80mm160mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7030(M)</td>
+                                        <td name="819"></td>
+                                        <td name="824" data-delayed-text-before="true">, 10 mm</td>
+                                        <td>★ 80 mm</td>
+                                        <td>★ 160 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7030/LS-7030Repeatability10mm20mm160mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7030(M)</td>
+                                        <td name="819"></td>
+                                        <td name="824" data-delayed-text-before="true">, 10 mm</td>
+                                        <td>20 mm</td>
+                                        <td>★ 160 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7030/LS-7030Repeatability10mm140mm160mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7030(M)</td>
+                                        <td name="819"></td>
+                                        <td name="824" data-delayed-text-before="true">, 10 mm</td>
+                                        <td>140 mm</td>
+                                        <td>★ 160 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7030/LS-7030Linearity80mm160mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7030(M)</td>
+                                        <td name="820"></td>
+                                        <td></td>
+                                        <td>★ 80 mm</td>
+                                        <td>★ 160 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7030/LS-7030MeasurementAccuracy10mm80mm160mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7030(M)</td>
+                                        <td name="821"></td>
+                                        <td name="824" data-delayed-text-before="true">, 10 mm</td>
+                                        <td>★ 80 mm</td>
+                                        <td>★ 160 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7030/LS-7030MeasurementAccuracy10mm20mm160mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7030(M)</td>
+                                        <td name="821"></td>
+                                        <td name="824" data-delayed-text-before="true">, 10 mm</td>
+                                        <td>20 mm</td>
+                                        <td>★ 160 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7030/LS-7030MeasurementAccuracy10mm140mm160mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7030(M)</td>
+                                        <td name="821"></td>
+                                        <td name="824" data-delayed-text-before="true">, 10 mm</td>
+                                        <td>140 mm</td>
+                                        <td>★ 160 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7030/LS-7030MeasurementAccuracyTR10mm160mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7030(M)</td>
+                                        <td name="822"></td>
+                                        <td name="824" data-delayed-text-before="true">, 10 mm</td>
+                                        <td></td>
+                                        <td>★ 160 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7030/LS-7030Gap80mm160mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7030(M)</td>
+                                        <td name="823"></td>
+                                        <td></td>
+                                        <td>★ 80 mm</td>
+                                        <td>★ 160 mm</td>
+                                        <td name="823"></td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7030/LS-7030Gap20mm160mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7030(M)</td>
+                                        <td name="823"></td>
+                                        <td></td>
+                                        <td>20 mm</td>
+                                        <td>★ 160 mm</td>
+                                        <td name="823"></td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7030/LS-7030Gap140mm160mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7030(M)</td>
+                                        <td name="823"></td>
+                                        <td></td>
+                                        <td>140 mm</td>
+                                        <td>★ 160 mm</td>
+                                        <td name="823"></td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7030/LS-7030Repeatability10mm80mm300mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7030(M)</td>
+                                        <td name="819"></td>
+                                        <td name="824" data-delayed-text-before="true">, 10 mm</td>
+                                        <td>★ 80 mm</td>
+                                        <td>300 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7030/LS-7030Repeatability10mm150mm300mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7030(M)</td>
+                                        <td name="819"></td>
+                                        <td name="824" data-delayed-text-before="true">, 10 mm</td>
+                                        <td>150 mm</td>
+                                        <td>300 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7030/LS-7030Linearity80mm300mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7030(M)</td>
+                                        <td name="820"></td>
+                                        <td></td>
+                                        <td>★ 80 mm</td>
+                                        <td>300 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7030/LS-7030Linearity150mm300mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7030(M)</td>
+                                        <td name="820"></td>
+                                        <td></td>
+                                        <td>150 mm</td>
+                                        <td>300 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7030/LS-7030MeasurementAccuracy10mm80mm300mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7030(M)</td>
+                                        <td name="821"></td>
+                                        <td name="824" data-delayed-text-before="true">, 10 mm</td>
+                                        <td>★ 80 mm</td>
+                                        <td>300 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7030/LS-7030MeasurementAccuracy10mm150mm300mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7030(M)</td>
+                                        <td name="821"></td>
+                                        <td name="824" data-delayed-text-before="true">, 10 mm</td>
+                                        <td>150 mm</td>
+                                        <td>300 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7030/LS-7030MeasurementAccuracyTR10mm300mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7030(M)</td>
+                                        <td name="822"></td>
+                                        <td name="824" data-delayed-text-before="true">, 10 mm</td>
+                                        <td></td>
+                                        <td>300 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7030/LS-7030Gap80mm300mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7030(M)</td>
+                                        <td name="823"></td>
+                                        <td></td>
+                                        <td>★ 80 mm</td>
+                                        <td>300 mm</td>
+                                        <td name="823"></td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7030/LS-7030Gap150mm300mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7030(M)</td>
+                                        <td name="823"></td>
+                                        <td></td>
+                                        <td>150 mm</td>
+                                        <td>300 mm</td>
+                                        <td name="823"></td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7030/LS-7030Repeatability10mm80mm500mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7030(M)</td>
+                                        <td name="819"></td>
+                                        <td name="824" data-delayed-text-before="true">, 10 mm</td>
+                                        <td>★ 80 mm</td>
+                                        <td>500 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7030/LS-7030Repeatability10mm250mm500mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7030(M)</td>
+                                        <td name="819"></td>
+                                        <td name="824" data-delayed-text-before="true">, 10 mm</td>
+                                        <td>250 mm</td>
+                                        <td>500 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7030/LS-7030Repeatability10mm400mm500mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7030(M)</td>
+                                        <td name="819"></td>
+                                        <td name="824" data-delayed-text-before="true">, 10 mm</td>
+                                        <td>400 mm</td>
+                                        <td>500 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7030/LS-7030Linearity80mm500mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7030(M)</td>
+                                        <td name="820"></td>
+                                        <td></td>
+                                        <td>★ 80 mm</td>
+                                        <td>500 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7030/LS-7030Linearity250mm500mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7030(M)</td>
+                                        <td name="820"></td>
+                                        <td></td>
+                                        <td>250 mm</td>
+                                        <td>500 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7030/LS-7030Linearity400mm500mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7030(M)</td>
+                                        <td name="820"></td>
+                                        <td></td>
+                                        <td>400 mm</td>
+                                        <td>500 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7030/LS-7030MeasurementAccuracy10mm80mm500mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7030(M)</td>
+                                        <td name="821"></td>
+                                        <td name="824" data-delayed-text-before="true">, 10 mm</td>
+                                        <td>★ 80 mm</td>
+                                        <td>500 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7030/LS-7030MeasurementAccuracy10mm250mm500mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7030(M)</td>
+                                        <td name="821"></td>
+                                        <td name="824" data-delayed-text-before="true">, 10 mm</td>
+                                        <td>250 mm</td>
+                                        <td>500 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7030/LS-7030MeasurementAccuracy10mm400mm500mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7030(M)</td>
+                                        <td name="821"></td>
+                                        <td name="824" data-delayed-text-before="true">, 10 mm</td>
+                                        <td>400 mm</td>
+                                        <td>500 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7030/LS-7030MeasurementAccuracyTR10mm500mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7030(M)</td>
+                                        <td name="822"></td>
+                                        <td name="824" data-delayed-text-before="true">, 10 mm</td>
+                                        <td></td>
+                                        <td>500 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7030/LS-7030Gap80mm500mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7030(M)</td>
+                                        <td name="823"></td>
+                                        <td></td>
+                                        <td>★ 80 mm</td>
+                                        <td>500 mm</td>
+                                        <td name="823"></td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7030/LS-7030Gap250mm500mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7030(M)</td>
+                                        <td name="823"></td>
+                                        <td></td>
+                                        <td>250 mm</td>
+                                        <td>500 mm</td>
+                                        <td name="823"></td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7030/LS-7030Gap400mm500mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7030(M)</td>
+                                        <td name="823"></td>
+                                        <td></td>
+                                        <td>400 mm</td>
+                                        <td>500 mm</td>
+                                        <td name="823"></td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7070/LS-7070Repeatability20mm150mm250mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7070(M)</td>
+                                        <td name="819"></td>
+                                        <td name="824" data-delayed-text-before="true">, 20 mm</td>
+                                        <td>★ 150 mm</td>
+                                        <td>★ 250 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7070/LS-7070Repeatability20mm20mm250mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7070(M)</td>
+                                        <td name="819"></td>
+                                        <td name="824" data-delayed-text-before="true">, 20 mm</td>
+                                        <td>20, 70, 150, 230 mm</td>
+                                        <td>★ 250 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7070/LS-7070Linearity150mm250mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7070(M)</td>
+                                        <td name="820"></td>
+                                        <td></td>
+                                        <td>★ 150 mm</td>
+                                        <td>★ 250 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7070/LS-7070Linearity35mm250mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7070(M)</td>
+                                        <td name="820"></td>
+                                        <td></td>
+                                        <td>35, 85, 150, 215 mm</td>
+                                        <td>★ 250 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7070/LS-7070MeasurementAccuracy20mm150mm250mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7070(M)</td>
+                                        <td name="821"></td>
+                                        <td name="824" data-delayed-text-before="true">, 20 mm</td>
+                                        <td>★ 150 mm</td>
+                                        <td>★ 250 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7070/LS-7070MeasurementAccuracy20mm20mm250mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7070(M)</td>
+                                        <td name="821"></td>
+                                        <td name="824" data-delayed-text-before="true">, 20 mm</td>
+                                        <td>20, 70, 150, 230 mm</td>
+                                        <td>★ 250 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7070/LS-7070MeasurementAccuracyTR20mm250mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7070(M)</td>
+                                        <td name="822"></td>
+                                        <td name="824" data-delayed-text-before="true">, 20 mm</td>
+                                        <td></td>
+                                        <td>★ 250 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7070/LS-7070Gap150mm250mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7070(M)</td>
+                                        <td name="823"></td>
+                                        <td></td>
+                                        <td>★ 150 mm</td>
+                                        <td>★ 250 mm</td>
+                                        <td name="823"></td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7070/LS-7070Gap20mm250mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7070(M)</td>
+                                        <td name="823"></td>
+                                        <td></td>
+                                        <td>20, 70, 230 mm</td>
+                                        <td>★ 250 mm</td>
+                                        <td name="823"></td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7070/LS-7070Repeatability20mm150mm600mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7070(M)</td>
+                                        <td name="819"></td>
+                                        <td name="824" data-delayed-text-before="true">, 20 mm</td>
+                                        <td>150, 300, 450 mm</td>
+                                        <td>600 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7070/LS-7070Repeatability20mm300mm600mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7070(M)</td>
+                                        <td name="819"></td>
+                                        <td name="824" data-delayed-text-before="true">, 20 mm</td>
+                                        <td>300 mm</td>
+                                        <td>600 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7070/LS-7070Linearity150mm600mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7070(M)</td>
+                                        <td name="820"></td>
+                                        <td></td>
+                                        <td>150, 300, 450 mm</td>
+                                        <td>600 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7070/LS-7070Linearity300mm600mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7070(M)</td>
+                                        <td name="820"></td>
+                                        <td></td>
+                                        <td>300 mm</td>
+                                        <td>600 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7070/LS-7070MeasurementAccuracy20mm150mm600mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7070(M)</td>
+                                        <td name="821"></td>
+                                        <td name="824" data-delayed-text-before="true">, 20 mm</td>
+                                        <td>150, 300, 450 mm</td>
+                                        <td>600 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7070/LS-7070MeasurementAccuracy20mm300mm600mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7070(M)</td>
+                                        <td name="821"></td>
+                                        <td name="824" data-delayed-text-before="true">, 20 mm</td>
+                                        <td>300 mm</td>
+                                        <td>600 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7070/LS-7070MeasurementAccuracyTR20mm600mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7070(M)</td>
+                                        <td name="822"></td>
+                                        <td name="824" data-delayed-text-before="true">, 20 mm</td>
+                                        <td></td>
+                                        <td>600 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7070/LS-7070Gap150mm600mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7070(M)</td>
+                                        <td name="823"></td>
+                                        <td></td>
+                                        <td>150, 300, 450 mm</td>
+                                        <td>600 mm</td>
+                                        <td name="823"></td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7070/LS-7070Gap300mm600mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7070(M)</td>
+                                        <td name="823"></td>
+                                        <td></td>
+                                        <td>300 mm</td>
+                                        <td>600 mm</td>
+                                        <td name="823"></td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7070/LS-7070Repeatability20mm150mm1000mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7070(M)</td>
+                                        <td name="819"></td>
+                                        <td name="824" data-delayed-text-before="true">, 20 mm</td>
+                                        <td>150, 500, 850 mm</td>
+                                        <td>1000 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7070/LS-7070Repeatability20mm500mm1000mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7070(M)</td>
+                                        <td name="819"></td>
+                                        <td name="824" data-delayed-text-before="true">, 20 mm</td>
+                                        <td>500 mm</td>
+                                        <td>1000 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7070/LS-7070Linearity150mm1000mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7070(M)</td>
+                                        <td name="820"></td>
+                                        <td></td>
+                                        <td>150, 500, 850 mm</td>
+                                        <td>1000 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7070/LS-7070MeasurementAccuracy20mm150mm1000mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7070(M)</td>
+                                        <td name="821"></td>
+                                        <td name="824" data-delayed-text-before="true">, 20 mm</td>
+                                        <td>150, 500, 850 mm</td>
+                                        <td>1000 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7070/LS-7070MeasurementAccuracy20mm500mm1000mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7070(M)</td>
+                                        <td name="821"></td>
+                                        <td name="824" data-delayed-text-before="true">, 20 mm</td>
+                                        <td>500 mm</td>
+                                        <td>1000 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7070/LS-7070MeasurementAccuracyTR20mm1000mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7070(M)</td>
+                                        <td name="822"></td>
+                                        <td name="824" data-delayed-text-before="true">, 20 mm</td>
+                                        <td></td>
+                                        <td>1000 mm</td>
+                                        <td name="826"></td>
+                                    </tr>
+                                    <tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7070/LS-7070Gap150mm1000mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7070(M)</td>
+                                        <td name="823"></td>
+                                        <td></td>
+                                        <td>150, 500, 850 mm</td>
+                                        <td>1000 mm</td>
+                                        <td name="823"></td>
+                                    </tr>
+									<tr>
+                                        <td style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/datasheet/ls-7/LS-7070/LS-7070Gap500mm1000mm','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">LS-7070(M)</td>
+                                        <td name="823"></td>
+                                        <td></td>
+                                        <td>500 mm</td>
+                                        <td>1000 mm</td>
+                                        <td name="823"></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

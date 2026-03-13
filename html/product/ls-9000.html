@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+  <head id="htmlHeader" data-doclevel="1">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>HPM Guide</title>
+    <script src="../../js/jquery.min.js"></script>
+    <script src="../../js/papaparse.js"></script>
+    <script src="../../js/bootstrap.bundle.min.js"></script>
+    <script src="../../js/cardCreator.js"></script>
+    <script src="../../js/headerLoader.js"></script>
+  </head>
+  <body class="overflow-auto">
+    <!--Keyence Header-->
+    <div class="row mt-2 position-relative" id="frame">
+      <!--Menu-->
+      <div class="d-flex col my-auto lowFormat justify-content-start ms-2">
+        <div class="row" id="menu">
+          <!--Return Home-->
+          <div class="col-sm-auto justify-content-center lowFormat" style="padding-left: 0.5em;">
+            <nav style="--bs-breadcrumb-divider: '>';" aria-label="breadcrumb">
+              <ol class="breadcrumb lowFormat">
+                <li class="breadcrumb-item lowFormat"><a href="../index.html" class="" name="003"></a></li>
+                <li class="breadcrumb-item lowFormat"><a href="../products.html" class="" name="006"></a></li>
+                <li class="breadcrumb-item active lowFormat" aria-current="page" name="036"></li>
+              </ol>
+            </nav>
+          </div>
+        </div>
+      </div>
+      <!--Title & Logo -->
+      <div id="titleLogo" data-title="036"></div>
+    </div>
+    <!--Sidebar-->
+    <div id="sideBarWrapper"></div>
+    <!--Content-->
+    <div id="mainBody" style="opacity: 0">
+      <!--Row 1-->
+      <div class="row mx-2">
+        <div class="col-6">
+          <div class="card text-center card-wrapper ">
+              <div class="card-body">
+                  <div class="container text-center">
+                      <div class="table-responsive">
+                          <table class="table table-hover align-middle text-center table-fit" style="table-layout: auto;">
+                              <thead class="align-middle" style="width: auto;">
+                                  <tr>
+                                      <th scope="col" colspan="1" name="238"></th>
+                                      <th scope="col" colspan="1">1 - 4</th>
+                                      <th scope="col" colspan="1">5 - 12</th>
+                                      <th scope="col" colspan="1">13 - 16</th>
+                                  </tr>
+                              </thead>
+                              <tbody style="width: auto;">
+                                <tr>
+                                  <td name="237"></td>
+                                  <td class="textPrimary">16 kHz (62.5 us)</td>
+                                  <td class="textPrimary">8 kHz (125 us)</td>
+                                  <td class="textPrimary">4 kHz (250 us)</td>
+                                </tr>
+                              </tbody>
+                          </table>
+                      </div>
+                  </div>
+              </div>
+          </div>
+        </div>
+        <div class="col-6">
+          <div class="card text-center card-wrapper ">
+              <div class="card-body">
+                  <div class="container text-center">
+                      <div class="table-responsive">
+                          <table class="table table-hover align-middle text-center table-fit" style="table-layout: auto;">
+                              <thead class="align-middle" style="width: auto;">
+                                  <tr>
+                                      <th scope="col" colspan="1" name="795"></th>
+                                      <th scope="col" colspan="1">LS-9006 (M/D)</th>
+                                      <th scope="col" colspan="1">LS-9030 (M/D)</th>
+                                      <th scope="col" colspan="1">LS-9120M</th>
+                                  </tr>
+                              </thead>
+                              <tbody style="width: auto;">
+                                <tr>
+                                  <td name="239"></td>
+                                  <td class="textPrimary" style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/product/ls-9/LS-9006_OpticalAxisWidth','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">30 um</td>
+                                  <td class="textPrimary" style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/product/ls-9/LS-9030_OpticalAxisWidth','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">100 um</td>
+                                  <td class="textPrimary" style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/product/ls-9/LS-9120_OpticalAxisWidth','1');" data-bs-toggle="modal" data-bs-target="#modalPdf">620 um (250 um)</td>
+                                </tr>
+                              </tbody>
+                          </table>
+                      </div>
+                  </div>
+              </div>
+          </div>
+        </div>
+        <div class="col-8">
+          <div class="card text-center card-wrapper ">
+              <div class="card-body">
+                  <div class="container text-center">
+                      <div class="table-responsive">
+                          <table class="table table-hover align-middle text-center table-fit" style="table-layout: auto;">
+                              <thead class="align-middle" style="width: auto;">
+                                  <tr>
+                                      <th scope="col" colspan="1" rowspan="2" name="241"></th>
+                                      <th scope="col" colspan="7" name="795"></th>
+                                  </tr>
+                                  <tr>
+                                    <th scope="col" colspan="1">LS-9006</th>
+                                    <th scope="col" colspan="1">LS-9006M</th>
+                                    <th scope="col" colspan="1">LS-9030</th>
+                                    <th scope="col" colspan="1">LS-9030M</th>
+                                    <th scope="col" colspan="1">LS-9006D</th>
+                                    <th scope="col" colspan="1">LS-9030D</th>
+                                    <th scope="col" colspan="1">LS-9120M</th>
+                                  </tr>
+                              </thead>
+                              <tbody style="width: auto;">
+                                <tr>
+                                  <td name="242"></td>
+                                  <td>×</td>
+                                  <td>○</td>
+                                  <td>×</td>
+                                  <td>○</td>
+                                  <td>×</td>
+                                  <td>×</td>
+                                  <td>○</td>
+                                </tr>
+                                <tr>
+                                  <td name="243"></td>
+                                  <td>×</td>
+                                  <td>○</td>
+                                  <td>×</td>
+                                  <td>○</td>
+                                  <td>×</td>
+                                  <td>×</td>
+                                  <td>×</td>
+                                </tr>
+                                <tr>
+                                  <td name="827"></td>
+                                  <td rowspan="2">○</td>
+                                  <td rowspan="2">○</td>
+                                  <td rowspan="2">○</td>
+                                  <td rowspan="2">○</td>
+                                  <td rowspan="2">×</td>
+                                  <td rowspan="2">×</td>
+                                  <td rowspan="2">○</td>
+                                </tr>
+                                <tr>
+                                  <td name="829"></td>
+                                </tr>
+                                <tr>
+                                  <td name="244"></td>
+                                  <td>○</td>
+                                  <td>○</td>
+                                  <td>○</td>
+                                  <td>○</td>
+                                  <td>×</td>
+                                  <td>×</td>
+                                  <td>×</td>
+                                </tr>
+                                <tr>
+                                  <td name="245"></td>
+                                  <td>○</td>
+                                  <td>○</td>
+                                  <td>○</td>
+                                  <td>○</td>
+                                  <td>×</td>
+                                  <td>×</td>
+                                  <td>×</td>
+                                </tr>
+                              </tbody>
+                          </table>
+                      </div>
+                  </div>
+              </div>
+          </div>
+        </div>
+        <div class="col-4">
+          <div class="row">
+            <script>createCard("LS/TM Mirror Technique",6,"","../ppt/product/ls-9/MirrorLS_TM/Slide1.svg","M","...","254","PPT","product/ls-9","MirrorLS_TM",5,"",0);</script>
+            <div class="col-6">
+              <div class="card text-center card-wrapper ">
+                <img src="../../lib/img/covers/product/ls-9/ls-9-datasheets.png" class="img-fluid mt-2 cardImgM" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title" name="024"></h5>
+                    <div class="container text-center">
+                    </div>
+                </div><a href="../datasheet/ls-9000.html" class="btn mainAction" name="" data-bs-toggletooltip="tooltip" data-bs-placement="bottom" title=""></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

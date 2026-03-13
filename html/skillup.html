@@ -1,0 +1,679 @@
+<!doctype html>
+<html lang="en">
+  <head id="htmlHeader" data-doclevel="0">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>HPM Guide - Training Materials</title>
+    <script src="../js/jquery.min.js"></script>
+    <script src="../js/papaparse.js"></script>
+    <script src="../js/bootstrap.bundle.min.js"></script>
+    <script src="../js/cardCreator.js"></script>
+    <script src="../js/headerLoader.js"></script>
+    <style>
+      .lms-button {
+        display: block;
+        width: 80%;
+        max-width: 600px;
+        margin: 30px auto;
+        padding: 25px 40px;
+        background: linear-gradient(135deg, #E60012 0%, #B30010 100%);
+        color: white !important;
+        text-align: center;
+        text-decoration: none;
+        font-size: 1.5rem;
+        font-weight: bold;
+        border-radius: 10px;
+        box-shadow: 0 4px 15px rgba(230, 0, 18, 0.4);
+        transition: all 0.3s ease;
+        border: none;
+      }
+      .lms-button:hover {
+        background: linear-gradient(135deg, #B30010 0%, #E60012 100%);
+        transform: translateY(-3px);
+        box-shadow: 0 6px 20px rgba(230, 0, 18, 0.6);
+        color: white !important;
+        text-decoration: none;
+      }
+      .training-table {
+        width: 95%;
+        margin: 20px auto;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+        font-size: 0.9rem;
+      }
+      .training-table th {
+        background-color: #000000;
+        color: white;
+        font-weight: 600;
+        padding: 12px 8px;
+        text-align: center;
+        border: 1px solid #333;
+      }
+      .training-table td {
+        padding: 8px;
+        border: 1px solid #ddd;
+        vertical-align: middle;
+      }
+      .training-table tbody tr:nth-child(even) {
+        background-color: #f8f8f8;
+      }
+      .training-table tbody tr:hover {
+        background-color: #ffebee;
+      }
+      .product-cell {
+        background-color: #E60012;
+        color: #000000;
+        font-weight: 700;
+        text-align: center;
+        font-size: 1rem;
+      }
+      .skillup-name {
+        font-weight: 600;
+        color: #000;
+        text-align: center;
+      }
+      .pdf-link {
+        color: #E60012;
+        font-weight: 600;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        transition: all 0.2s ease;
+      }
+      .pdf-link:hover {
+        color: #B30010;
+        text-decoration: underline;
+      }
+      .video-link {
+        color: #E60012;
+        font-weight: 600;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        transition: all 0.2s ease;
+      }
+      .video-link:hover {
+        color: #B30010;
+        text-decoration: underline;
+      }
+      .pdf-icon {
+        margin-right: 8px;
+        font-size: 1.2rem;
+      }
+      .video-icon {
+        margin-right: 8px;
+        font-size: 1.2rem;
+      }
+      .section-title {
+        text-align: center;
+        color: #000;
+        font-weight: bold;
+        margin: 30px 0 20px 0;
+        font-size: 1.8rem;
+      }
+      .section-subtitle {
+        text-align: center;
+        color: #E60012;
+        font-weight: 600;
+        margin-bottom: 20px;
+        font-size: 1.2rem;
+      }
+      
+      /* Filter Styles */
+      .filter-container {
+        text-align: center;
+        margin: 30px auto;
+        padding: 20px;
+        background-color: #f8f8f8;
+        border-radius: 10px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        max-width: 90%;
+      }
+      .filter-title {
+        font-size: 1.2rem;
+        font-weight: bold;
+        color: #000;
+        margin-bottom: 15px;
+      }
+      .filter-buttons {
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+        flex-wrap: wrap;
+      }
+      .filter-btn {
+        padding: 10px 25px;
+        border: 2px solid #E60012;
+        background-color: white;
+        color: #E60012;
+        font-weight: 600;
+        border-radius: 25px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        font-size: 1rem;
+      }
+      .filter-btn:hover {
+        background-color: #E60012;
+        color: white;
+        transform: translateY(-2px);
+        box-shadow: 0 4px 10px rgba(230, 0, 18, 0.3);
+      }
+      .filter-btn.active {
+        background-color: #E60012;
+        color: white;
+        box-shadow: 0 4px 10px rgba(230, 0, 18, 0.3);
+      }
+      .filter-btn.all-btn {
+        border-color: #000;
+        color: #000;
+      }
+      .filter-btn.all-btn:hover,
+      .filter-btn.all-btn.active {
+        background-color: #000;
+        color: white;
+      }
+      .hidden-row {
+        display: none !important;
+      }
+      .result-count {
+        text-align: center;
+        color: #666;
+        font-size: 0.95rem;
+        margin-top: 10px;
+        font-style: italic;
+      }
+    </style>
+  </head>
+  <body class="overflow-auto">
+    <!--Keyence Header-->
+    <div class="row mt-2 position-relative" id="frame" style="width: 100%; --bs-gutter-x:0;">
+      <!--Menu-->
+      <div class="d-flex col my-auto lowFormat justify-content-start">
+        <div class="row" id="menu">
+          <!--Tech/Sales View-->
+          <div class="col-sm-auto lowFormat" style="padding-left: 0.5em;">
+            <button id="currentView" type="button" class="btn btn-primary dropdown-toggle" style="padding-left: 0.8em; padding-top: 0.22em; padding-bottom: 0.22em; border: hidden; max-width:25vw;" data-bs-toggle="dropdown" aria-expanded="false" data-viewtype="Sales View">
+            </button>
+            <ul class="dropdown-menu">
+              <li><a id="Tech View" class="dropdown-item" href="#" onclick="updateViewType('Tech View');"></a></li>
+              <li><a id="Sales View" class="dropdown-item" href="#" onclick="updateViewType('Sales View');"></a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <!--Title & Logo -->
+      <div id="titleLogo" data-title="001"></div>
+    </div>
+    <!--Sidebar-->
+    <div id="sideBarWrapper"></div>
+    <!--Content-->
+    <div id="mainBody" style="width: 100%; padding: 20px;">
+      <div class="container-fluid">
+        <h2 class="section-title">Skill-up MEA</h2>
+        
+        <!-- Big LMS Button -->
+        <a href="https://keyence.sharepoint.com/sites/LMS365-Measurement-KF/SitePages/CourseCatalog.aspx?lms365cc=%7B%22c%22%3A%5B%2238763ff1-e8c3-44b3-a5d2-39d535ef1f61%22%5D%2C%22cft%22%3A%22default%22%7D" target="_blank" class="lms-button">
+          📚 ACCÉDER À LA PAGE LMS MESURE →
+        </a>
+        
+        <p class="section-subtitle">Tous les Skill-ups sont disponibles sur la plateforme LMS365</p>
+        
+        <!-- PDF Documents Table -->
+        <h3 style="text-align: center; color: #000; margin: 40px 0 20px 0; font-size: 1.4rem;">📄 Skill-up Textbook et diapo de formation</h3>
+        
+        <table class="table training-table table-bordered">
+          <thead>
+            <tr>
+              <th style="width: 150px;">PRODUIT</th>
+              <th>DOCUMENT</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="product-cell">LK-G3000<br>LK-G5000</td>
+              <td>
+                <a href="../lib/pdf/skillup/LK-G_Skill-upTextBook.pdf" target="_blank" class="pdf-link">
+                  <span class="pdf-icon">📥</span>
+                  LK-G5000_3000 Textbook.pdf
+                </a>
+              </td>
+            </tr>
+			 <tr>
+              <td class="product-cell" rowspan="2">CL-3000</td>
+              <td>
+                <a href="../lib/pdf/skillup/CL-3000_SkillupTextbook.pdf" target="_blank" class="pdf-link">
+                  <span class="pdf-icon">📥</span>
+                  CL-3000 Textbook.pdf
+                </a>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                 <a href="../lib/pdf/skillup/cl3-training.pdf" target="_blank" class="pdf-link">
+                  <span class="pdf-icon">📥</span>
+                  Formation CL-3000.pdf
+                </a>
+              </td>
+            </tr>
+            <tr>
+              <td class="product-cell">LS-7000<br>LS-9000</td>
+              <td>
+                <a href="../lib/pdf/skillup/LS-9000textbook.pdf" target="_blank" class="pdf-link">
+                  <span class="pdf-icon">📥</span>
+                  LS-9000_7000 Textbook.pdf
+                </a>
+              </td>
+            </tr>
+            <tr>
+              <td class="product-cell">TM-3000</td>
+              <td>
+                <a href="../lib/pdf/skillup/TM-3000TextBook.pdf" target="_blank" class="pdf-link">
+                  <span class="pdf-icon">📥</span>
+                  TM-3000 Textbook.pdf
+                </a>
+              </td>
+            </tr>
+			  <tr>
+              <td class="product-cell">TM-X5000</td>
+              <td>
+                <a href="../lib/pdf/skillup/tmx_advanced.pdf" target="_blank" class="pdf-link">
+                  <span class="pdf-icon">📥</span>
+                  TM-X5000 Formation.pdf
+                </a>
+              </td>
+            </tr>
+			 <tr>
+              <td class="product-cell" rowspan="2">LJ-X8000</td>
+              <td>
+                <a href="../lib/pdf/skillup/ljx3D.pdf" target="_blank" class="pdf-link">
+                  <span class="pdf-icon">📥</span>
+                  LJX3D Formation.pdf
+                </a>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                 <a href="../lib/pdf/skillup/Ljx capture settings tips.pdf" target="_blank" class="pdf-link">
+                  <span class="pdf-icon">📥</span>
+                  LJX3D Capture settings tips.pdf
+                </a>
+              </td>
+            </tr>
+			<td class="product-cell" rowspan="2">LJ-S8000</td>
+              <td>
+                <a href="../lib/pdf/skillup/ljs8_training.pdf" target="_blank" class="pdf-link">
+                  <span class="pdf-icon">📥</span>
+                  LJ-S8000 Formation.pdf
+                </a>
+              </td>
+            </tr>
+			<tr>
+              <td>
+                 <a href="../lib/pdf/skillup/ljs8_widehead_training.pdf" target="_blank" class="pdf-link">
+                  <span class="pdf-icon">📥</span>
+                  LJ-S8000 wide head training.pdf
+                </a>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+
+        <!-- Fiches Théoriques Section -->
+        <h3 style="text-align: center; color: #000; margin: 40px 0 20px 0; font-size: 1.4rem;">📚 Fiches théoriques</h3>
+        
+        <table class="table training-table table-bordered">
+          <thead>
+            <tr>
+              <th style="width: 150px;">PRODUIT</th>
+              <th>DOCUMENT / VIDÉO</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="product-cell"rowspan="5">LJ-X3D<br>LJ-S</td>
+			  <td>
+                <a href="../lib/vid/skillup/Basic Capture Settings.mp4" target="_blank" class="video-link">
+                  <span class="video-icon">🎥</span>
+                  Vidéo : Basic Capture Settings
+                </a>
+              </td>
+            </tr>
+			<tr>
+              <td>
+                <a href="../lib/vid/skillup/Basic Height Extraction.mp4" target="_blank" class="video-link">
+                  <span class="video-icon">🎥</span>
+                  Vidéo : Basic Height Extraction
+                </a>
+              </td>
+            </tr>
+			<tr>
+              <td>
+                <a href="../lib/vid/skillup/Basic Position Adjustment.mp4" target="_blank" class="video-link">
+                  <span class="video-icon">🎥</span>
+                  Vidéo : Basic Position Adjustment
+                </a>
+              </td>
+            </tr>
+			<tr>
+              <td>
+                <a href="../lib/vid/skillup/Basic Communications.mp4" target="_blank" class="video-link">
+                  <span class="video-icon">🎥</span>
+                  Vidéo : Basic Communications
+                </a>
+              </td>
+            </tr>
+			<tr>
+              <td>
+                <a href="../lib/vid/skillup/Defect Tool - Image Region - Shape Region.mp4" target="_blank" class="video-link">
+                  <span class="video-icon">🎥</span>
+                  Vidéo : Defect Tool - Image Region - Shape Region
+                </a>
+              </td>
+            </tr>
+            <tr>
+              <td class="product-cell" rowspan="6">XG-X</td>
+              <td>
+                <a href="../lib/pdf/skillup/theorie/XGXLJX.pdf" target="_blank" class="pdf-link">
+                  <span class="pdf-icon">📥</span>
+                  Prérequis XG-X & LJ-X.pdf
+                </a>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <a href="../lib/vid/skillup/LJXXGX_Vision-Terminal.mp4" target="_blank" class="video-link">
+                  <span class="video-icon">🎥</span>
+                  Vidéo : Vision Terminal
+                </a>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <a href="../lib/pdf/skillup/theorie/LJXXGX_Operation_screen.pdf" target="_blank" class="pdf-link">
+                  <span class="pdf-icon">📥</span>
+                  LJXXGX Operation screen.pdf
+                </a>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <a href="../lib/pdf/skillup/theorie/XGXLJX_Branche.pdf" target="_blank" class="pdf-link">
+                  <span class="pdf-icon">📥</span>
+                  LJXXGX Branches.pdf
+                </a>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <a href="../lib/pdf/skillup/theorie/LJXXGX_region.pdf" target="_blank" class="pdf-link">
+                  <span class="pdf-icon">📥</span>
+                  LJXXGX Image Operation (Region d'intérêt).pdf
+                </a>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <a href="../lib/pdf/skillup/theorie/LJXXGX_3DGeometry.pdf" target="_blank" class="pdf-link">
+                  <span class="pdf-icon">📥</span>
+                 LJXXGX 3D Geometry.pdf
+                </a>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+        
+        <!-- Skill-ups Table -->
+        <h3 style="text-align: center; color: #000; margin: 40px 0 20px 0; font-size: 1.4rem;">
+          🎓 Skill-ups disponibles sur la 
+          <a href="https://keyence.sharepoint.com/sites/LMS365-Measurement-KF/SitePages/CourseCatalog.aspx?lms365cc=%7B%22c%22%3A%5B%2238763ff1-e8c3-44b3-a5d2-39d535ef1f61%22%5D%2C%22cft%22%3A%22default%22%7D" 
+             target="_blank" 
+             style="color: #E60012; text-decoration: none; font-weight: bold; transition: color 0.3s ease;"
+             onmouseover="this.style.color='#B30010'; this.style.textDecoration='underline';"
+             onmouseout="this.style.color='#E60012'; this.style.textDecoration='none';">
+            page LMS365
+          </a>
+        </h3>
+        
+        <!-- Filter Section -->
+        <div class="filter-container">
+          <div class="filter-title">🔍 Filtrer par produit :</div>
+          <div class="filter-buttons">
+            <button class="filter-btn all-btn active" data-filter="all" onclick="filterSkillups('all')">
+              TOUT AFFICHER
+            </button>
+            <button class="filter-btn" data-filter="LJX2D" onclick="filterSkillups('LJX2D')">
+              LJX2D
+            </button>
+            <button class="filter-btn" data-filter="LJ-X(S)3D" onclick="filterSkillups('LJ-X(S)3D')">
+              LJ-X(S)3D
+            </button>
+            <button class="filter-btn" data-filter="XGX" onclick="filterSkillups('XGX')">
+              XGX
+            </button>
+            <button class="filter-btn" data-filter="ALL" onclick="filterSkillups('ALL')">
+              ALL (Tous produits)
+            </button>
+          </div>
+          <div class="result-count" id="resultCount">Affichage de <strong>35</strong> Skill-ups</div>
+        </div>
+        
+        <table class="table training-table table-bordered" id="skillupTable">
+          <thead>
+            <tr>
+              <th style="width: 120px;">PRODUIT</th>
+              <th style="width: 120px;">NOM</th>
+              <th>TOPIC</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr data-product="LJX2D">
+              <td class="product-cell">LJX2D</td>
+              <td class="skillup-name">Skill-up 1</td>
+              <td>LJ-X2D Recalage en position</td>
+            </tr>
+            <tr data-product="LJX2D">
+              <td class="product-cell">LJX2D</td>
+              <td class="skillup-name">Skill-up 2</td>
+              <td>LJ-X2D</td>
+            </tr>
+            <tr data-product="LJX2D">
+              <td class="product-cell">LJX2D</td>
+              <td class="skillup-name">Skill-up 3</td>
+              <td>LJ-X2D Soudure - Outils 2D + rappel Fréquence LJX/LJV</td>
+            </tr>
+            <tr data-product="ALL">
+              <td class="product-cell">ALL</td>
+              <td class="skillup-name">Skill-up 3</td>
+              <td>Rappel sur la communication + quizz</td>
+            </tr>
+            <tr data-product="LJ-X(S)3D">
+              <td class="product-cell">LJ-X(S)3D</td>
+              <td class="skillup-name">Skill-up 4</td>
+              <td>LJ-X3D Profil continu sur soudure</td>
+            </tr>
+            <tr data-product="LJ-X(S)3D">
+              <td class="product-cell">LJ-X(S)3D</td>
+              <td class="skillup-name">Skill-up 5</td>
+              <td>LJ-X3D Codeur Partie 1</td>
+            </tr>
+            <tr data-product="LJ-X(S)3D">
+              <td class="product-cell">LJ-X(S)3D</td>
+              <td class="skillup-name">Skill-up 6</td>
+              <td>LJ-X3D Codeur Partie 2</td>
+            </tr>
+            <tr data-product="LJ-X(S)3D">
+              <td class="product-cell">LJ-X(S)3D</td>
+              <td class="skillup-name">Skill-up 7</td>
+              <td>LJ-X3D Aspect visuel exercice défaut 1</td>
+            </tr>
+            <tr data-product="LJ-X(S)3D">
+              <td class="product-cell">LJ-X(S)3D</td>
+              <td class="skillup-name">Skill-up 8</td>
+              <td>LJ-X3D Aspect visuel // défaut (extraction de hauteur) 1</td>
+            </tr>
+            <tr data-product="LJ-X(S)3D">
+              <td class="product-cell">LJ-X(S)3D</td>
+              <td class="skillup-name">Skill-up 9</td>
+              <td>Suppression d'angle mort en double-tête LJX3D</td>
+            </tr>
+            <tr data-product="LJ-X(S)3D">
+              <td class="product-cell">LJ-X(S)3D</td>
+              <td class="skillup-name">Skill-up 10</td>
+              <td>LJ-X3D Région d'intérêt et détection de défauts</td>
+            </tr>
+            <tr data-product="LJ-X(S)3D">
+              <td class="product-cell">LJ-X(S)3D</td>
+              <td class="skillup-name">Skill-up 11</td>
+              <td>LJ-X3D Extraction de hauteur</td>
+            </tr>
+            <tr data-product="XGX">
+              <td class="product-cell">XGX</td>
+              <td class="skillup-name">Skill-up 12</td>
+              <td>LJXXGX - Pré-requis</td>
+            </tr>
+            <tr data-product="XGX">
+              <td class="product-cell">XGX</td>
+              <td class="skillup-name">Skill-up 13</td>
+              <td>LJXXGX Vision-Terminal</td>
+            </tr>
+            <tr data-product="XGX">
+              <td class="product-cell">XGX</td>
+              <td class="skillup-name">Skill-up 14</td>
+              <td>LJXXGX Vision-Editor Variables</td>
+            </tr>
+            <tr data-product="XGX">
+              <td class="product-cell">XGX</td>
+              <td class="skillup-name">Skill-up 15</td>
+              <td>LJXXGX Vision-Editor Boucle</td>
+            </tr>
+            <tr data-product="XGX">
+              <td class="product-cell">XGX</td>
+              <td class="skillup-name">Skill-up 16</td>
+              <td>LJXXGX Vision-Editor Operation Screen</td>
+            </tr>
+            <tr data-product="LJ-X(S)3D">
+              <td class="product-cell">LJ-X(S)3D</td>
+              <td class="skillup-name">Skill-up 3</td>
+              <td>Exercice LJ-X</td>
+            </tr>
+            <tr data-product="XGX">
+              <td class="product-cell">XGX</td>
+              <td class="skillup-name">Skill-up 4</td>
+              <td>Exercice XG-X Cordon de colle</td>
+            </tr>
+            <tr data-product="LJ-X(S)3D">
+              <td class="product-cell">LJ-X(S)3D</td>
+              <td class="skillup-name">Skill-up 5</td>
+              <td>Quizz Connaissance LJ-X/S</td>
+            </tr>
+            <tr data-product="XGX">
+              <td class="product-cell">XGX</td>
+              <td class="skillup-name">Skill-up 6</td>
+              <td>Exercice XG-X Image Operation</td>
+            </tr>
+            <tr data-product="XGX">
+              <td class="product-cell">XGX</td>
+              <td class="skillup-name">Skill-up 7</td>
+              <td>Exercice XG-X Image Op</td>
+            </tr>
+            <tr data-product="LJ-X(S)3D">
+              <td class="product-cell">LJ-X(S)3D</td>
+              <td class="skillup-name">Skill-up 8</td>
+              <td>Exercice LJX Extraction de hauteur</td>
+            </tr>
+            <tr data-product="LJ-X(S)3D">
+              <td class="product-cell">LJ-X(S)3D</td>
+              <td class="skillup-name">Skill-up 2</td>
+              <td>[LJS] Présentation des nouveautés ver2.2</td>
+            </tr>
+            <tr data-product="LJ-X(S)3D">
+              <td class="product-cell">LJ-X(S)3D</td>
+              <td class="skillup-name">Skill-up 3</td>
+              <td>[LJS] Pratique des nouveautés</td>
+            </tr>
+            <tr data-product="ALL">
+              <td class="product-cell">ALL</td>
+              <td class="skillup-name">Skill-up 4</td>
+              <td>[All MEA] Mini études de cas</td>
+            </tr>
+            <tr data-product="LJ-X(S)3D">
+              <td class="product-cell">LJ-X(S)3D</td>
+              <td class="skillup-name">Skill-up 5</td>
+              <td>[LJS] Programme à réaliser</td>
+            </tr>
+            <tr data-product="LJ-X(S)3D">
+              <td class="product-cell">LJ-X(S)3D</td>
+              <td class="skillup-name">Skill-up 6</td>
+              <td>[LJS] Base PC</td>
+            </tr>
+            <tr data-product="LJ-X(S)3D">
+              <td class="product-cell">LJ-X(S)3D</td>
+              <td class="skillup-name">Skill-up 7</td>
+              <td>[LJS] Nouvelles têtes à champs large</td>
+            </tr>
+            <tr data-product="LJ-X(S)3D">
+              <td class="product-cell">LJ-X(S)3D</td>
+              <td class="skillup-name">Skill-up 8</td>
+              <td>[LJS_X] Mesure de profil continue</td>
+            </tr>
+            <tr data-product="XGX">
+              <td class="product-cell">XGX</td>
+              <td class="skillup-name">Skill-up 1</td>
+              <td>Caractéristiques XG-X et LJ-S/X</td>
+            </tr>
+            <tr data-product="XGX">
+              <td class="product-cell">XGX</td>
+              <td class="skillup-name">Skill-up 2</td>
+              <td>LJXXGX Boucles et variables</td>
+            </tr>
+            <tr data-product="XGX">
+              <td class="product-cell">XGX</td>
+              <td class="skillup-name">Skill-up 3</td>
+              <td>LJXXGX 3D Geometry</td>
+            </tr>
+            <tr data-product="LJ-X(S)3D">
+              <td class="product-cell">LJ-X(S)3D</td>
+              <td class="skillup-name">Skill-up 1</td>
+              <td>LJS MAJ des têtes Ver1.01.10</td>
+            </tr>
+          </tbody>
+        </table>
+        
+      </div>
+    </div>
+    
+    <script>
+      function filterSkillups(product) {
+        // Get all rows and buttons
+        const rows = document.querySelectorAll('#skillupTable tbody tr');
+        const buttons = document.querySelectorAll('.filter-btn');
+        
+        // Remove active class from all buttons
+        buttons.forEach(btn => btn.classList.remove('active'));
+        
+        // Add active class to clicked button
+        event.target.classList.add('active');
+        
+        let visibleCount = 0;
+        
+        // Filter rows
+        rows.forEach(row => {
+          const rowProduct = row.getAttribute('data-product');
+          
+          if (product === 'all') {
+            row.classList.remove('hidden-row');
+            visibleCount++;
+          } else if (rowProduct === product) {
+            row.classList.remove('hidden-row');
+            visibleCount++;
+          } else {
+            row.classList.add('hidden-row');
+          }
+        });
+        
+        // Update result count
+        document.getElementById('resultCount').innerHTML = 
+          `Affichage de <strong>${visibleCount}</strong> Skill-up${visibleCount > 1 ? 's' : ''}`;
+      }
+    </script>
+  </body>
+</html>

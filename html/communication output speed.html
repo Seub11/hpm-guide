@@ -1,0 +1,526 @@
+<!doctype html>
+<html lang="en">
+  <head id="htmlHeader" data-doclevel="0">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>HPM Guide</title>
+    <script src="../js/jquery.min.js"></script>
+    <script src="../js/papaparse.js"></script>
+    <script src="../js/bootstrap.bundle.min.js"></script>
+    <script src="../js/cardCreator.js"></script>
+    <script src="../js/headerLoader.js"></script>
+  </head>
+  <body class="overflow-auto">
+    <!--Keyence Header-->
+    <div class="row mt-2 position-relative" id="frame">
+      <!--Menu-->
+      <div class="d-flex col my-auto lowFormat justify-content-start ms-2">
+        <div class="row" id="menu">
+          <!--Return Home-->
+          <div class="col-sm-auto justify-content-center lowFormat" style="padding-left: 0.5em;">
+            <nav style="--bs-breadcrumb-divider: '>';" aria-label="breadcrumb">
+              <ol class="breadcrumb lowFormat">
+                <li class="breadcrumb-item lowFormat"><a href="index.html" class="" name="003"></a></li>
+                <li class="breadcrumb-item active lowFormat" aria-current="page" name="025"></li>
+              </ol>
+            </nav>
+          </div>
+        </div>
+      </div>
+      <!--Title & Logo -->
+      <div id="titleLogo" data-title="875"></div>
+    </div>
+    <!--Sidebar-->
+    <div id="sideBarWrapper"></div>
+    <!--Content-->
+    <div id="mainBody" style="opacity: 0">
+      <!--Row 1-->
+      <div class="row mx-2">
+        <!--LK-G5000 Communication-->
+        <div class="col-3">
+            <div class="card text-center card-wrapper ">
+                <img src="../lib/img/products/lk-g5000.jpg" class="img-fluid mt-2 cardImgM" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title" name="031"></h5>
+                    <div class="container text-center">
+                        <div class="table-responsive">
+                            <table class="table table-hover align-middle text-center table-fit" style="table-layout: auto;">
+                                <thead class="align-middle" style="width: auto;">
+                                    <tr>
+                                        <th scope="col" colspan="1" name="847"></th>
+                                        <th scope="col" colspan="1" name="848"></th>
+                                    </tr>
+                                </thead>
+                                <tbody style="width: auto;">
+                                    <tr>
+                                        <td name="849" style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/communication/DLL(Ethernet_USB)','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td>3-5 ms</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="850"></td>
+                                        <td>3-5 ms</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="851" style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/communication/DLL(Ethernet_USB)','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td>3-5 ms</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="852" style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/communication/LabVIEW','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td>3-5 ms</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="863" style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/communication/lk-g5/RS-232C','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td>5-15 ms</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="854"style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/communication/lk-g5/Binary','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td>20 us</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="857" style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/communication/lk-g5/CC-Link','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td>45 ms</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="858" style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/communication/lk-g5/DeviceNet','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td>45 ms</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="859" style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/communication/lk-g5/Analog-voltage','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td>2.55 us</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="860" style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/communication/lk-g5/Analog-current','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td>2.55 us</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="861" style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/communication/lk-g5/EthernetIP','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td>2 ms</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--LK-G3000 Communication-->
+        <div class="col-3">
+            <div class="card text-center card-wrapper ">
+                <img src="../lib/img/products/lk-g3000.png" class="img-fluid mt-2 cardImgM" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title" name="030"></h5>
+                    <div class="container text-center">
+                        <div class="table-responsive">
+                            <table class="table table-hover align-middle text-center table-fit" style="table-layout: auto;">
+                                <thead class="align-middle" style="width: auto;">
+                                    <tr>
+                                        <th scope="col" colspan="1" name="847"></th>
+                                        <th scope="col" colspan="1" name="848"></th>
+                                    </tr>
+                                </thead>
+                                <tbody style="width: auto;">
+                                    <tr>
+                                        <td name="851" style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/communication/DLL(Ethernet_USB)','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td>60 ms</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="853" style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/communication/LabVIEW','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td>60 ms</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="863" style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/communication/lk-g3/RS-232C','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td>5 ms</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="854" style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/communication/lk-g3/Binary','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td>20 us</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="860" style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/communication/lk-g3/Analog-voltage','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td>20 us</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="861" style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/communication/lk-g3/Analog-current','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td>20 us</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--LS-9000 Communication-->
+        <div class="col-3">
+            <div class="card text-center card-wrapper ">
+                <img src="../lib/img/products/ls-9000.jpg" class="img-fluid mt-2 cardImgM" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title" name="036"></h5>
+                    <div class="container text-center">
+                        <div class="table-responsive">
+                            <table class="table table-hover align-middle text-center table-fit" style="table-layout: auto;">
+                                <thead style="width: auto;">
+                                    <tr>
+                                        <th scope="col" colspan="1" name="847"></th>
+                                        <th scope="col" colspan="1" name="848"></th>
+                                    </tr>
+                                </thead>
+                                <tbody style="width: auto;">
+                                    <tr>
+                                        <td name="849" style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/communication/DLL(Ethernet_USB)','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td>5 ms (200 Hz)</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="850"></td>
+                                        <td>5 ms (200 Hz)</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="851" style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/communication/DLL(Ethernet_USB)','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td>1.3 ms (800 Hz)</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="852" style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/communication/LabVIEW','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td name="865"></td>
+                                    </tr>
+                                    <tr>
+                                        <td name="863" style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/communication/ls-9/RS-232C','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td>5-15 ms</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="855" style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/communication/ls-9/BCD_Binary','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td name="866"></td>
+                                    </tr>
+                                    <tr>
+                                        <td name="861" style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/communication/ls-9/Ethernet_IP','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td>5 ms</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="862" style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/communication/ls-9/Profinet','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td>5 ms</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="859" style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/communication/ls-9/Analog-voltage','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td name="866"></td>
+                                    </tr>
+                                    <tr>
+                                        <td name="860" style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/communication/ls-9/Analog-current','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td name="866"></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--LS-7000 Communication-->
+        <div class="col-3">
+            <div class="card text-center card-wrapper ">
+                <img src="../lib/img/products/ls-7000.jpg" class="img-fluid mt-2 cardImgM" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title" name="035"></h5>
+                    <div class="container text-center">
+                        <div class="table-responsive">
+                            <table class="table table-hover align-middle text-center table-fit" style="table-layout: auto;">
+                                <thead style="width: auto;">
+                                    <tr>
+                                        <th scope="col" colspan="1" name="847"></th>
+                                        <th scope="col" colspan="1" name="848"></th>
+                                    </tr>
+                                </thead>
+                                <tbody style="width: auto;">
+                                    <tr>
+                                        <td name="863" style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/communication/ls-70/RS-232C','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td>5-15 ms</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="856" style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/communication/ls-70/BCD','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td name="866"></td>
+                                    </tr>
+                                    <tr>
+                                        <td name="859" style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/communication/ls-70/Analog-voltage','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td name="866"></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <!--LS-7600 Communication-->
+                        <h5 class="card-title" name="068"></h5>
+                        <div class="table-responsive">
+                            <table class="table table-hover align-middle text-center table-fit" style="table-layout: auto;">
+                                <thead style="width: auto;">
+                                    <tr>
+                                        <th scope="col" colspan="1" name="847"></th>
+                                        <th scope="col" colspan="1" name="848"></th>
+                                    </tr>
+                                </thead>
+                                <tbody style="width: auto;">
+                                    <tr>
+                                        <td name="863" style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/communication/ls-76/RS-232C','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td>5-15 ms</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="856" style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/communication/ls-76/BCD','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td name="866"></td>
+                                    </tr>
+                                    <tr>
+                                        <td name="859" style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/communication/ls-76/Analog-voltage','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td name="866"></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--CL-3000 Communication-->
+        <div class="col-3">
+            <div class="card text-center card-wrapper ">
+                <img src="../lib/img/products/cl-3000.jpg" class="img-fluid mt-2 cardImgM" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title" name="034"></h5>
+                    <div class="container text-center">
+                        <div class="table-responsive">
+                            <table class="table table-hover align-middle text-center table-fit" style="table-layout: auto;">
+                                <thead style="width: auto;">
+                                    <tr>
+                                        <th scope="col" colspan="1" name="847"></th>
+                                        <th scope="col" colspan="1" name="848"></th>
+                                    </tr>
+                                </thead>
+                                <tbody style="width: auto;">
+                                    <tr>
+                                        <td name="849" style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/communication/DLL(Ethernet_USB)','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td>0.1 ms</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="850" style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/communication/cl-3/Communication','24');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td>0.1 ms</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="851" style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/communication/DLL(Ethernet_USB)','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td>0.1 ms</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="852" style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/communication/LabVIEW','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td>0.1 ms</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="861" style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/communication/cl-3/Communication','26');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td>1 ms</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="862"style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/communication/cl-3/Communication','38');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td>1 ms</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="863" style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/communication/cl-3/Communication','23');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td>5 ms</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="864" style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/communication/cl-3/Communication','48');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td name="868"></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--LJ-X8000 Communication-->
+        <div class="col-3">
+            <div class="card text-center card-wrapper ">
+                <img src="../lib/img/products/lj-x8000.jpg" class="img-fluid mt-2 cardImgM" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title" name="033"></h5>
+                    <div class="container text-center">
+                        <div class="table-responsive">
+                            <table class="table table-hover align-middle text-center table-fit" style="table-layout: auto;">
+                                <thead style="width: auto;">
+                                    <tr>
+                                    </tr>
+                                </thead>
+                                <tbody style="width: auto;">
+                                    <tr>
+                                        <td name="065" style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/manual/EN/LJ-X8000_UM_2D_EN','219');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                    </tr>
+                                    <tr>
+                                        <td name="066" style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/manual/EN/LJ-X8000_UM_3D_EN','445');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--LJ-V7000 Communication-->
+        <div class="col-3">
+            <div class="card text-center card-wrapper ">
+                <img src="../lib/img/products/lj-v7000.png" class="img-fluid mt-2 cardImgM" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title" name="032"></h5>
+                    <div class="container text-center">
+                        <div class="table-responsive">
+                            <table class="table table-hover align-middle text-center table-fit" style="table-layout: auto;">
+                                <thead class="align-middle" style="width: auto;">
+                                    <tr>
+                                        <th scope="col" colspan="2" name="845"></th>
+                                    </tr>
+                                    <tr class="align-middle">
+                                        <th scope="col" colspan="1" name="847"></th>
+                                        <th scope="col" colspan="1" name="848"></th>
+                                    </tr>
+                                </thead>
+                                <tbody style="width: auto;">
+                                    <tr>
+                                        <td name="849" style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/communication/DLL(Ethernet_USB)','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td>5 ms</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="850"></td>
+                                        <td>5 ms</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="851" style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/communication/DLL(Ethernet_USB)','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td>2 ms</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="852" style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/communication/LabVIEW','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td name="865"></td>
+                                    </tr>
+                                    <tr>
+                                        <td name="863" style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/communication/lj-v7/RS-232C','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td>5-15 ms</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="861" style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/communication/lj-v7/Ethernet_IP','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td>5 ms</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="862" style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/communication/lj-v7/Profinet','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td>5 ms</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="859" style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/communication/lj-v7/Analog-voltage','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td name="866"></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="table-responsive">
+                            <table class="table table-hover align-middle text-center table-fit" style="table-layout: auto;">
+                                <thead class="align-middle" style="width: auto;">
+                                    <tr>
+                                        <th scope="col" colspan="2" name="846"></th>
+                                    </tr>
+                                    <tr class="align-middle">
+                                        <th scope="col" colspan="1" name="847"></th>
+                                        <th scope="col" colspan="1" name="848"></th>
+                                    </tr>
+                                </thead>
+                                <tbody style="width: auto;">
+                                    <tr>
+                                        <td name="849" style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/communication/DLL(Ethernet_USB)','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td>15.6 us (64 kHz)</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="850"></td>
+                                        <td>15.6 us (64 kHz)</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="851" style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/communication/DLL(Ethernet_USB)','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td>62.5 us (16 kHz)</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="852" style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/communication/LabVIEW','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td name="865"></td>
+                                    </tr>
+                                    <tr>
+                                        <td name="861" style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/communication/lj-v7/Ethernet_IP','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td>250 ms</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="862" style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/communication/lj-v7/Profinet','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td>250 ms</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--TM-X5000 Communication-->
+        <div class="col-3">
+            <div class="card text-center card-wrapper ">
+                <img src="../lib/img/products/tm-x5000.jpg" class="img-fluid mt-2 cardImgM" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title" name="038"></h5>
+                    <div class="container text-center">
+                        <div class="table-responsive">
+                            <table class="table table-hover align-middle text-center table-fit" style="table-layout: auto;">
+                                <thead style="width: auto;">
+                                    <tr>
+                                    </tr>
+                                </thead>
+                                <tbody style="width: auto;">
+                                    <tr>
+                                        <td name="038" style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/manual/EN/TM-X5000_UM_EN','079');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <!--TM-3000 Communication-->
+                        <img src="../lib/img/products/tm-3000.png" class="img-fluid mt-2 cardImgM" alt="...">
+                        <h5 class="card-title" name="037"></h5>
+                        <div class="table-responsive">
+                            <table class="table table-hover align-middle text-center table-fit" style="table-layout: auto;">
+                                <thead class="align-middle" style="width: auto;">
+                                    <tr>
+                                        <th scope="col" colspan="1" name="847"></th>
+                                        <th scope="col" colspan="1" name="848"></th>
+                                    </tr>
+                                </thead>
+                                <tbody style="width: auto;">
+                                    <tr>
+                                        <td name="849" style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/communication/DLL(Ethernet_USB)','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td>20 ms</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="850"></td>
+                                        <td>20 ms</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="851" style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/communication/DLL(Ethernet_USB)','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td>20 ms</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="852" style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/communication/LabVIEW','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td name="865"></td>
+                                    </tr>
+                                    <tr>
+                                        <td name="863" style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/communication/tm-3/RS-232C','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td>5-15 ms</td>
+                                    </tr>
+                                    <tr>
+                                        <td name="854"style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/communication/tm-3/Binary','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td name="867"></td>
+                                    </tr>
+                                    <tr>
+                                        <td name="859" style="cursor:pointer;" onclick="removeClass(document.body,'overflow-auto');addClass(document.body,'overflow-hidden');insertPdfTargetByPage(localStorage.getItem('parentString')+'lib/pdf/communication/tm-3/Analog-voltage','1');" data-bs-toggle="modal" data-bs-target="#modalPdf"></td>
+                                        <td name="866"></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

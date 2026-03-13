@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+  <head id="htmlHeader" data-doclevel="0">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>HPM Guide - Training Materials</title>
+    <script src="../js/jquery.min.js"></script>
+    <script src="../js/papaparse.js"></script>
+    <script src="../js/bootstrap.bundle.min.js"></script>
+    <script src="../js/cardCreator.js"></script>
+    <script src="../js/headerLoader.js"></script>
+    <style>
+      .lms-button {
+        display: block;
+        width: 80%;
+        max-width: 600px;
+        margin: 30px auto;
+        padding: 25px 40px;
+        background: linear-gradient(135deg, #E60012 0%, #B30010 100%);
+        color: white !important;
+        text-align: center;
+        text-decoration: none;
+        font-size: 1.5rem;
+        font-weight: bold;
+        border-radius: 10px;
+        box-shadow: 0 4px 15px rgba(230, 0, 18, 0.4);
+        transition: all 0.3s ease;
+        border: none;
+      }
+      .lms-button:hover {
+        background: linear-gradient(135deg, #B30010 0%, #E60012 100%);
+        transform: translateY(-3px);
+        box-shadow: 0 6px 20px rgba(230, 0, 18, 0.6);
+        color: white !important;
+        text-decoration: none;
+      }
+      .lms-button i {
+        margin-left: 10px;
+      }
+      .training-table {
+        width: 95%;
+        margin: 20px auto;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+        font-size: 0.9rem;
+      }
+      .training-table th {
+        background-color: #000000;
+        color: white;
+        font-weight: 600;
+        padding: 12px 8px;
+        text-align: center;
+        border: 1px solid #333;
+      }
+      .training-table td {
+        padding: 8px;
+        border: 1px solid #ddd;
+        vertical-align: middle;
+      }
+      .training-table tbody tr:nth-child(even) {
+        background-color: #f8f8f8;
+      }
+      .training-table tbody tr:hover {
+        background-color: #ffebee;
+      }
+      .product-cell {
+        background-color: #E60012;
+        color: #000000;
+        font-weight: 700;
+        text-align: center;
+        font-size: 1rem;
+      }
+      .pdf-link {
+        color: #E60012;
+        font-weight: 600;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        transition: all 0.2s ease;
+      }
+      .pdf-link:hover {
+        color: #B30010;
+        text-decoration: underline;
+      }
+      .pdf-icon {
+        margin-right: 8px;
+        font-size: 1.2rem;
+      }
+      .section-title {
+        text-align: center;
+        color: #000;
+        font-weight: bold;
+        margin: 30px 0 20px 0;
+        font-size: 1.8rem;
+      }
+      .section-subtitle {
+        text-align: center;
+        color: #E60012;
+        font-weight: 600;
+        margin-bottom: 20px;
+        font-size: 1.2rem;
+      }
+    </style>
+  </head>
+  <body class="overflow-auto">
+    <!--Keyence Header-->
+    <div class="row mt-2 position-relative" id="frame" style="width: 100%; --bs-gutter-x:0;">
+      <!--Menu-->
+      <div class="d-flex col my-auto lowFormat justify-content-start">
+        <div class="row" id="menu">
+          <!--Tech/Sales View-->
+          <div class="col-sm-auto lowFormat" style="padding-left: 0.5em;">
+            <button id="currentView" type="button" class="btn btn-primary dropdown-toggle" style="padding-left: 0.8em; padding-top: 0.22em; padding-bottom: 0.22em; border: hidden; max-width:25vw;" data-bs-toggle="dropdown" aria-expanded="false" data-viewtype="Sales View">
+            </button>
+            <ul class="dropdown-menu">
+              <li><a id="Tech View" class="dropdown-item" href="#" onclick="updateViewType('Tech View');"></a></li>
+              <li><a id="Sales View" class="dropdown-item" href="#" onclick="updateViewType('Sales View');"></a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <!--Title & Logo -->
+      <div id="titleLogo" data-title="001"></div>
+    </div>
+    <!--Sidebar-->
+    <div id="sideBarWrapper"></div>
+    <!--Content-->
+    <div id="mainBody" style="width: 100%; padding: 20px;">
+      <div class="container-fluid">
+        <h2 class="section-title">Documents de Formation</h2>
+        
+        <!-- Big LMS Button -->
+        <a href="https://keyence.sharepoint.com/sites/LMS365-Measurement-KF/SitePages/CourseCatalog.aspx?lms365cc=%7B%22c%22%3A%5B%2238763ff1-e8c3-44b3-a5d2-39d535ef1f61%22%5D%2C%22cft%22%3A%22default%22%7D" target="_blank" class="lms-button">
+          📚 ACCÉDER À LA PAGE LMS MESURE →
+        </a>
+        
+        <p class="section-subtitle">Tous les Skill-ups sont disponibles sur la plateforme LMS365</p>
+        
+        <!-- PDF Documents Table -->
+        <h3 style="text-align: center; color: #000; margin: 40px 0 20px 0; font-size: 1.4rem;">📄 Documents PDF disponibles</h3>
+        
+        <table class="table training-table table-bordered">
+          <thead>
+            <tr>
+              <th style="width: 150px;">PRODUIT</th>
+              <th>DOCUMENT</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="product-cell">LK-G3000<br>LK-G5000</td>
+              <td>
+                <a href="../lib/pdf/skillup/LK-G_Skill-upTextBook.pdf" target="_blank" class="pdf-link">
+                  <span class="pdf-icon">📥</span>
+                  LK-G5000 Textbook.pdf
+                </a>
+              </td>
+            </tr>
+            <tr>
+              <td class="product-cell">CL-3000</td>
+              <td>
+                <a href="../lib/pdf/skillup/CL-3000_SkillupTextbook.pdf" target="_blank" class="pdf-link">
+                  <span class="pdf-icon">📥</span>
+                  CL-3000 Textbook.pdf
+                </a>
+              </td>
+            </tr>
+            <tr>
+              <td class="product-cell">LS-7000</td>
+              <td>
+                <a href="../lib/pdf/skillup/LS-7000textbook.pdf" target="_blank" class="pdf-link">
+                  <span class="pdf-icon">📥</span>
+                  LS-7000 Textbook.pdf
+                </a>
+              </td>
+            </tr>
+            <tr>
+              <td class="product-cell">LS-9000</td>
+              <td>
+                <a href="../lib/pdf/skillup/LS-9000textbook.pdf" target="_blank" class="pdf-link">
+                  <span class="pdf-icon">📥</span>
+                  LS-9000 Textbook.pdf
+                </a>
+              </td>
+            </tr>
+            <tr>
+              <td class="product-cell">TM-3000</td>
+              <td>
+                <a href="../lib/pdf/skillup/TM-3000TextBook.pdf" target="_blank" class="pdf-link">
+                  <span class="pdf-icon">📥</span>
+                  TM-3000 Textbook.pdf
+                </a>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+        
+        <!-- Skill-ups Table -->
+        <h3 style="text-align: center; color: #000; margin: 40px 0 20px 0; font-size: 1.4rem;">🎓 Skill-ups LMS365</h3>
+        
+        <table class="table training-table table-bordered">
+          <thead>
+            <tr>
+              <th style="width: 150px;">PRODUIT</th>
+              <th>THÈMES DISPONIBLES</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="product-cell">LJ-X2D</td>
+              <td>
+                <strong>S2 Skill-up :</strong> LJX2D basiques • Recalage en position & pt d'inflexion • Outil et recalage
+              </td>
+            </tr>
+            <tr>
+              <td class="product-cell" rowspan="3">LJ-X3D<br>LJS</td>
+              <td>
+                <strong>S2 Skill-up :</strong> Mesure de profil continue • Inspection de défaut • Région d'intérêt & défaut • Extraction de hauteur
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <strong>Q3-24 Skill-up :</strong> Quizz LJS • Région d'intêret, défaut + dimensions • Quizz LJ • Extraction de hauteur • Pièce de démo programme
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <strong>Q4-24 Skill-up :</strong> Logiciel version 2.2 Nouveautés • Exercice d'application LJS • LJS en base PC • Mesure de profil continue
+              </td>
+            </tr>
+            <tr>
+              <td class="product-cell" rowspan="3">LJXXGX</td>
+              <td>
+                <strong>S2 Skill-up :</strong> Pré-requis • Vision-Terminal • Vision-Editor • Variables
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <strong>Q3-24 Skill-up :</strong> Operation screen • Les branches • Profil continue • Région d'intêret 1 & 2
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <strong>2025 Q1 Skill-up :</strong> Caractéristiques XG-X et LJ-S/X • LJ-XXG Boucles et variables
+              </td>
+            </tr>
+          </tbody>
+        </table>
+        
+      </div>
+    </div>
+  </body>
+</html>

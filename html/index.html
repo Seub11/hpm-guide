@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head id="htmlHeader" data-doclevel="0">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>HPM Guide</title>
+    <script src="../js/jquery.min.js"></script>
+    <script src="../js/papaparse.js"></script>
+    <script src="../js/bootstrap.bundle.min.js"></script>
+    <script src="../js/cardCreator.js"></script>
+    <script src="../js/headerLoader.js"></script>
+  </head>
+  <body class="overflow-auto">
+    <!--Keyence Header-->
+    <div class="row mt-2 position-relative" id="frame" style="width: 100%; --bs-gutter-x:0;">
+      <!--Menu-->
+      <div class="d-flex col my-auto lowFormat justify-content-start">
+        <div class="row" id="menu">
+          <!--Tech/Sales View-->
+          <div class="col-sm-auto lowFormat" style="padding-left: 0.5em;">
+            <button id="currentView" type="button" class="btn btn-primary dropdown-toggle" style="padding-left: 0.8em; padding-top: 0.22em; padding-bottom: 0.22em; border: hidden; max-width:25vw;" data-bs-toggle="dropdown" aria-expanded="false" data-viewtype="Sales View">
+            </button>
+            <ul class="dropdown-menu">
+              <li><a id="Tech View" class="dropdown-item" href="#" onclick="updateViewType('Tech View');"></a></li>
+              <li><a id="Sales View" class="dropdown-item" href="#" onclick="updateViewType('Sales View');"></a></li>
+            </ul>
+          </div>
+          
+        </div>
+      </div>
+      <!--Title & Logo -->
+      <div id="titleLogo" data-title="001"></div>
+    </div>
+    <!--Sidebar-->
+    <div id="sideBarWrapper"></div>
+    <!--Content-->
+    <div id="mainBody" style="width: 100%; opacity: 0">
+      <!--Row 1-->
+      <div class="row mx-2" style="padding-bottom: 1.5em; height: 50%">
+        <script>createCard("Products",3,"","cards/products.png","L","...","006","LINK","products.html","","","",0);</script>
+        <script>createCard("Catalogues",3,"","covers/catalogue/tm-x5000-catalogue-cover.svg","L","...","008","LINK","catalogues.html","","","009",0);</script>
+		<script>createCard("SharePoint MEA",3,"","cards/SharePoint.png","L","...","793","LINK","https://keyence.sharepoint.com/sites/MEA_NE_KF/Produits%20MEA/Forms/AllItems.aspx","","","",0);</script>
+        <!--Manuals / Company Introduction-->
+        <div class="col-3" id="manualOrIntro">
+        </div>
+      </div>
+      <!--Row 2-->
+      <div class="row mx-2" style="padding-bottom: 1.5em; height: 50%">
+        <script>createCard("TR MEA",3,"","cards/tr_mea.png","L","Télécharger TR MEA","Template TR MEA","LINK","https://keyence.sharepoint.com/sites/MEA_NE_KF/Produits%20MEA/Forms/AllItems.aspx?id=%2Fsites%2FMEA%5FNE%5FKF%2FProduits%20MEA%2FTest%20Report%20Template&viewid=65aedf80%2Df425%2D4253%2D9868%2D6e739895036c","","","",0);</script>
+        <script>createCard("Comparaison",3,"","cards/comparison.png","L","...","013","LINK","comparison.html","","","",0);</script>
+        <script>createCard("Applications",3,"","cards/application_loop.mp4","L","...","015","LINK","applications.html","","","016",0);</script>
+        <!--Competitors / Virtual Factories-->
+        <div class="col-3" data-card-id="06" id="compOrVF">
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

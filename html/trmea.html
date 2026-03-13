@@ -1,0 +1,540 @@
+<!doctype html>
+<html lang="fr">
+  <head id="htmlHeader" data-doclevel="0">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>HPM Guide - TR MEA (Rapports d'essai)</title>
+
+    <!-- Optionnels (la page reste fonctionnelle même s'ils ne sont pas présents en local) -->
+    <script src="../js/jquery.min.js"></script>
+    <script src="../js/papaparse.js"></script>
+    <script src="../js/bootstrap.bundle.min.js"></script>
+    <script src="../js/cardCreator.js"></script>
+    <script src="../js/headerLoader.js"></script>
+
+    <style>
+      /* Cartes */
+      .pdf-card {
+        border: 2px solid #E60012; border-radius: 12px; overflow: hidden; background: #fff;
+        transition: all 0.3s ease; cursor: pointer; height: 100%; display: flex; flex-direction: column;
+      }
+      .pdf-card:hover { box-shadow: 0 8px 20px rgba(230,0,18,0.4); transform: translateY(-5px); }
+      .pdf-card-image { width: 100%; height: 200px; object-fit: cover; background: #f5f5f5; border-bottom: 2px solid #E60012; }
+      .pdf-card-body { padding: 14px; display: flex; flex-direction: column; gap: 8px; }
+      .pdf-title { color: #E60012; font-weight: 700; font-size: 0.95rem; line-height: 1.3; }
+
+      .pdf-info { font-size: 0.86rem; display:flex; gap:6px; align-items:center; }
+      .pdf-label { font-weight: 700; color: #333; min-width: 165px; }
+      .pdf-value { color: #666; background: #f5f5f5; padding: 2px 8px; border-radius: 4px; font-size: 0.82rem; }
+
+      .section-title { text-align: center; color: #000; font-weight: bold; margin: 26px 0 12px 0; font-size: 1.7rem; }
+      .section-subtitle { text-align: center; color:#666; margin: 0 0 16px 0; }
+
+      /* Filtres compacts (barre) */
+      .filter-bar {
+        margin: 14px auto 18px auto; padding: 12px; background: #f8f8f8; border-radius: 10px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.06); max-width: 1100px;
+      }
+      .filter-grid {
+        display: grid; gap: 10px;
+        grid-template-columns: repeat(12, 1fr);
+        align-items: end;
+      }
+      .fg-head      { grid-column: span 3; }
+      .fg-controller{ grid-column: span 3; }
+      .fg-industry  { grid-column: span 3; }
+      .fg-product   { grid-column: span 3; }
+      .fg-reset     { grid-column: span 12; justify-self: end; }
+
+      @media (max-width: 992px){
+        .fg-head, .fg-controller, .fg-industry, .fg-product { grid-column: span 6; }
+      }
+      @media (max-width: 576px){
+        .fg-head, .fg-controller, .fg-industry, .fg-product, .fg-reset { grid-column: span 12; }
+      }
+
+      .filter-label { font-weight: 700; color: #E60012; margin-bottom: 6px; font-size: 0.95rem; }
+
+      /* --- Multi-select compact (bouton + dropdown avec coches) --- */
+      .ms{ position: relative; }
+
+      .ms-btn{
+        width: 100%;
+        padding: 10px 12px;
+        border: 2px solid #ddd;
+        border-radius: 10px;
+        background: #fff;
+        font-size: 0.95rem;
+        text-align: left;
+        cursor: pointer;
+      }
+      .ms-btn:focus{
+        outline: none;
+        border-color: #E60012;
+        box-shadow: 0 0 0 3px rgba(230,0,18,0.12);
+      }
+
+      .ms-btn .ms-placeholder{ color:#666; }
+      .ms-btn .ms-value{ color:#111; font-weight:600; }
+
+      .ms-panel{
+        position: absolute;
+        z-index: 50;
+        left: 0;
+        right: 0;
+        margin-top: 6px;
+        background: #fff;
+        border: 1px solid #ddd;
+        border-radius: 12px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+        padding: 10px;
+        display: none;
+      }
+      .ms.open .ms-panel{ display:block; }
+
+      .ms-search{
+        width: 100%;
+        padding: 8px 10px;
+        border: 1px solid #ddd;
+        border-radius: 10px;
+        margin-bottom: 8px;
+        font-size: 0.92rem;
+      }
+
+      .ms-options{
+        max-height: 220px;
+        overflow: auto;
+        padding-right: 4px;
+      }
+
+      .ms-opt{
+        display:flex;
+        align-items:center;
+        gap: 8px;
+        padding: 6px 6px;
+        border-radius: 8px;
+        cursor: pointer;
+        user-select: none;
+      }
+      .ms-opt:hover{ background:#f5f5f5; }
+
+      .ms-actions{
+        display:flex;
+        gap: 8px;
+        margin-top: 10px;
+        justify-content: flex-end;
+      }
+      .ms-smallbtn{
+        padding: 6px 10px;
+        border-radius: 999px;
+        border: 1px solid #ddd;
+        background:#fff;
+        font-weight: 700;
+        cursor: pointer;
+        font-size: 0.85rem;
+      }
+      .ms-smallbtn:hover{ border-color:#000; }
+
+      .btn-reset {
+        padding: 10px 18px; border: 2px solid #000; background: #fff; color: #000; font-weight: 700; border-radius: 25px; cursor: pointer;
+      }
+      .btn-reset:hover { background:#000; color:#fff; transform: translateY(-1px); }
+
+      .result-count { text-align:center; color:#666; font-size:1rem; margin: 12px 0 6px 0; font-weight:600; }
+
+      /* Grille fallback (même sans Bootstrap) */
+      .container-fluid { width: 100%; box-sizing: border-box; }
+      .row { display:flex; flex-wrap:wrap; margin-left:-8px; margin-right:-8px; }
+      .col-md-6, .col-lg-4, .col-xl-3 { padding-left:8px; padding-right:8px; width:100%; box-sizing:border-box; }
+      @media (min-width: 768px) { .col-md-6 { width: 50%; } }
+      @media (min-width: 992px) { .col-lg-4 { width: 33.333%; } }
+      @media (min-width: 1200px) { .col-xl-3 { width: 25%; } }
+      .mb-4 { margin-bottom: 1.2rem; }
+    </style>
+  </head>
+
+  <body class="overflow-auto">
+    <!-- Header -->
+    <div class="row mt-2 position-relative" id="frame" style="width:100%; --bs-gutter-x:0;">
+      <div class="d-flex col my-auto lowFormat justify-content-start">
+        <div class="row" id="menu">
+          <div class="col-sm-auto justify-content-center lowFormat" style="padding-left: .5em;">
+            <nav style="--bs-breadcrumb-divider: '>';" aria-label="breadcrumb">
+              <ol class="breadcrumb lowFormat">
+                <li class="breadcrumb-item lowFormat"><a href="index.html">Accueil</a></li>
+                <li class="breadcrumb-item active lowFormat" aria-current="page">TR MEA</li>
+              </ol>
+            </nav>
+          </div>
+        </div>
+      </div>
+      <div id="titleLogo" data-title="TR MEA - Rapports d'essai"></div>
+    </div>
+
+    <div id="sideBarWrapper"></div>
+
+    <div id="mainBody" style="width:100%; padding:20px;">
+      <div class="container-fluid">
+
+        <h2 class="section-title">Base de données : Rapports d’essai MEA (TR)</h2>
+        <p class="section-subtitle">Filtres compacts: Référence de tête, Référence de contrôleur, Industrie, Produit contrôlé</p>
+
+        <!-- Barre de filtres -->
+        <div class="filter-bar">
+          <div class="filter-grid">
+            <div class="fg-head">
+              <div class="filter-label">Référence de tête</div>
+              <div id="headSelect" class="ms"></div>
+            </div>
+            <div class="fg-controller">
+              <div class="filter-label">Référence de contrôleur</div>
+              <div id="controllerSelect" class="ms"></div>
+            </div>
+            <div class="fg-industry">
+              <div class="filter-label">Industrie</div>
+              <div id="industrySelect" class="ms"></div>
+            </div>
+            <div class="fg-product">
+              <div class="filter-label">Produit contrôlé</div>
+              <!-- ✅ liste déroulante avec coches (multi-select) -->
+              <div id="productSelect" class="ms"></div>
+            </div>
+            <div class="fg-reset">
+              <button class="btn-reset" id="btnReset">🔄 Réinitialiser</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="result-count" id="resultCount"></div>
+        <div class="row" id="pdfGrid"></div>
+      </div>
+    </div>
+
+    <script>
+      // Dossiers base
+      const PDF_BASE_PATH   = "../lib/pdf/tr/";
+      const COVER_BASE_PATH = "../lib/img/covers/tr/";
+
+      // Données
+      const reports = [
+        {"Title":"Test Report - Ferco - M. BORSENBERGER - 20260205.pdf","Industrie":"Équipement du bâtiment","Compagny":"FERCO SAS","Product":"Support d’angle de fenêtre","Head":"LJ-V7080","Controller":"LJ-X8000E"},
+        {"Title":"TR GV2_TM-X5000.pdf","Industrie":"Électronique","Compagny":"Schneider Electrique","Product":"Serrure GV2","Head":"TM-X5065","Controller":"TM-X5000"},
+        {"Title":"Rapport SOURIAU - Mathis LABBE - pièce usinage_TM-X5000.pdf","Industrie":"Électronique","Compagny":"SOURIAU","Product":"Connecteur","Head":"TM-X5065","Controller":"TM-X5000"},
+        {"Title":"TR-Crossject-Derraz_LJ-S8000.pdf","Industrie":"Pharmaceutique","Compagny":"Crossject","Product":"Tube en verre","Head":"LJ-S025","Controller":"LJ-S8000"},
+        {"Title":"TR TMX Megret et Fils.pdf","Industrie":"Agroalimentaire","Compagny":"Megret & Fils","Product":"Anse Louis Vuitton","Head":"TM-X5065","Controller":"TM-X5000"},
+        {"Title":"TR PVL_LJ-X2D.pdf","Industrie":"Électronique","Compagny":"PVL","Product":"Stickers","Head":"LJ-X8080","Controller":"LJ-X8000E"},
+        {"Title":"TR HYLEANCE_LJS.pdf","Industrie":"Électronique","Compagny":"HYLEANCE","Product":"Télécommande","Head":"LJ-S080","Controller":"LJ-S8000"},
+        {"Title":"TR MEA_LJS3D_WESTINGHOUSE_05122025.pdf","Industrie":"Énergie","Compagny":"Westing House","Product":"Bords de pièces métalliques","Head":"LJ-S080","Controller":"LJ-S8000"},
+        {"Title":"JST Transformers_M. FABRE_LJ-X8000_20260123.pdf","Industrie":"Énergie","Compagny":"JST Transformers","Product":"Transformateur","Head":"LJ-X8900","Controller":"LJ-X8000E"},
+        {"Title":"Test Report - SECMA - 20260202_LJX2D.pdf","Industrie":"Automobile","Compagny":"SECMA","Product":"Pièce en métal","Head":"LJ-X8080","Controller":"LJ-X8000E"},
+        {"Title":"CONTROLE CARTON_LJX3D.pdf","Industrie":"Logistique","Compagny":"CCIUCHHH","Product":"Colis carton","Head":"LJ-X8900","Controller":"LJ-X8000"},
+        {"Title":"LA FONTE ARDENNAISE DEFAUTS_LJ-S8000.pdf","Industrie":"Métallurgie","Compagny":"La Fonte Ardennaise","Product":"Pièce de fonderie","Head":"LJ-S080","Controller":"LJ-S8000"},
+        {"Title":"TR AKWELL_LJ-S8000.pdf","Industrie":"Électronique","Compagny":"MAVIC","Product":"Pièce usinée","Head":"LJ-S025","Controller":"LJ-S8000"},
+        {"Title":"TR LJ-S8000 JCEA FORVIA Orientation sonde lambda.pdf","Industrie":"Automobile","Compagny":"JCEA","Product":"Sonde lambda","Head":"LJ-S040","Controller":"LJ-S8000"},
+        {"Title":"E2SP_MICALLEF Jean-Charles_LJ-X8000_20260123.pdf","Industrie":"Automobile","Compagny":"E2SP","Product":"Soudure","Head":"LJ-X8020","Controller":"LJ-X8000"},
+        {"Title":"TR Bouvard_LJX3D.pdf","Industrie":"Agroalimentaire","Compagny":"Bouvard Alina Industrie","Product":"Langues de chats","Head":"LJ-X8200","Controller":"LJ-X8000"},
+        {"Title":"Demo Report - ENGLAB - 20260202.pdf","Industrie":"Automobile","Compagny":"ENGLAG","Product":"Silentbloc","Head":"LJ-S040","Controller":""},
+        {"Title":"Rapport Essais - CLEMESSY - Alain RABOT.pdf","Industrie":"Automobile","Compagny":"Clemessy – Volvo Trucks","Product":"Cordon d’étanchéité","Head":"LJ-S320","Controller":"XG-X2900LJ"},
+        {"Title":"TR_LJS3D_MGSYSTEM_03022026.pdf","Industrie":"Électronique","Compagny":"MG System","Product":"Enceinte","Head":"LJ-S640","Controller":"LJ-S8000"},
+        {"Title":"VIBRACOUSTIC silent bloc FORD LJS160 INDE.pdf","Industrie":"Automobile","Compagny":"Vibracoustic","Product":"Hydro support module","Head":"LJ-S160","Controller":"LJ-S8000"},
+        {"Title":"TRMEA_LJX3D_16012026_BACACIER.pdf","Industrie":"Métallurgie","Compagny":"Bacacier","Product":"Tôle emboutie","Head":"LJ-X8400","Controller":"LJ-X8000"},
+        {"Title":"TRMEA_LJS3D_VALEO_03022026.pdf","Industrie":"Automobile","Compagny":"Valeo","Product":"IBSG Gen 2","Head":"LJ-S080","Controller":"LJ-S8000"},
+        {"Title":"TR ITW _LJ-S8000.pdf","Industrie":"Automobile","Compagny":"ITW Bailly-Comte","Product":"Pièce Valeo","Head":"LJ-S040","Controller":"LJ-S8000"},
+      ];
+
+      // Etat des sélections (multi-choix)
+      const state = { Head: [], Controller: [], Industrie: [], Product: [] };
+
+      // Utils
+      function normalize(s){ return (s||"").toString().trim().toLowerCase(); }
+      function safe(v, fb="-"){ const s=(v??"").toString().trim(); return s.length?s:fb; }
+      function uniqueValues(arr, key){
+        const m = new Map();
+        arr.forEach(r => {
+          const v = safe(r[key], "");
+          if (!v || v === "-") return;
+          const k = normalize(v);
+          if (!m.has(k)) m.set(k, v);
+        });
+        return Array.from(m.values()).sort((a,b)=>a.localeCompare(b, 'fr', {sensitivity:'base'}));
+      }
+      function ensurePdfName(name){ return /\.pdf$/i.test(name) ? name : (name + ".pdf"); }
+
+      function escapeHtml(s){
+        return (s ?? "").toString()
+          .replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;")
+          .replaceAll('"',"&quot;").replaceAll("'","&#039;");
+      }
+
+      // ✅ Placeholder: "Aperçu non disponible"
+      const placeholderSVG =
+        'data:image/svg+xml,' +
+        encodeURIComponent(`
+          <svg xmlns="http://www.w3.org/2000/svg" width="800" height="600">
+            <rect width="800" height="600" fill="#f5f5f5"/>
+            <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle"
+                  font-family="Arial" font-size="34" fill="#666">
+              Aperçu non disponible
+            </text>
+          </svg>
+        `);
+
+      // MultiSelect avec coches
+      function createMultiSelect(containerId, values, getStateArr, setStateArr, onChange){
+        const root = document.getElementById(containerId);
+        if (!root) return;
+
+        root.classList.add("ms");
+        root.innerHTML = `
+          <button type="button" class="ms-btn" aria-haspopup="listbox" aria-expanded="false">
+            <span class="ms-placeholder">Tous</span>
+          </button>
+          <div class="ms-panel">
+            <input class="ms-search" type="text" placeholder="Rechercher...">
+            <div class="ms-options"></div>
+            <div class="ms-actions">
+              <button type="button" class="ms-smallbtn ms-clear">Tout effacer</button>
+              <button type="button" class="ms-smallbtn ms-close">OK</button>
+            </div>
+          </div>
+        `;
+
+        const btn = root.querySelector(".ms-btn");
+        const search = root.querySelector(".ms-search");
+        const optionsWrap = root.querySelector(".ms-options");
+        const btnClear = root.querySelector(".ms-clear");
+        const btnClose = root.querySelector(".ms-close");
+
+        function isOpen(){ return root.classList.contains("open"); }
+
+        function updateButtonLabel(){
+          const arr = getStateArr() || [];
+          if (!arr.length){
+            btn.innerHTML = `<span class="ms-placeholder">Tous</span>`;
+            return;
+          }
+          const shown = arr.slice(0,2).map(escapeHtml);
+          const more = arr.length > 2 ? ` +${arr.length-2}` : "";
+          btn.innerHTML = `<span class="ms-value">${shown.join(", ")}${more}</span>`;
+        }
+
+        function renderOptions(){
+          const q = (search.value || "").trim().toLowerCase();
+          const selected = new Set((getStateArr()||[]).map(v => normalize(v)));
+          const filtered = values.filter(v => !q || normalize(v).includes(q));
+
+          optionsWrap.innerHTML = filtered.map((v, idx) => {
+            const id = `${containerId}_opt_${idx}`;
+            const checked = selected.has(normalize(v)) ? "checked" : "";
+            return `
+              <label class="ms-opt" for="${id}">
+                <input id="${id}" type="checkbox" value="${escapeHtml(v)}" ${checked}>
+                <span>${escapeHtml(v)}</span>
+              </label>
+            `;
+          }).join("");
+
+          optionsWrap.querySelectorAll('input[type="checkbox"]').forEach(cb => {
+            cb.addEventListener("change", () => {
+              const checkedVals = Array.from(optionsWrap.querySelectorAll('input[type="checkbox"]:checked'))
+                .map(x => x.value);
+              setStateArr(checkedVals);
+              onChange && onChange();
+              updateButtonLabel();
+            });
+          });
+        }
+
+        function open(){
+          root.classList.add("open");
+          btn.setAttribute("aria-expanded","true");
+          search.value = "";
+          renderOptions();
+          setTimeout(()=>search.focus(), 0);
+        }
+
+        function close(){
+          root.classList.remove("open");
+          btn.setAttribute("aria-expanded","false");
+          updateButtonLabel();
+        }
+
+        btn.addEventListener("click", (e) => {
+          e.preventDefault();
+          isOpen() ? close() : open();
+        });
+
+        search.addEventListener("input", renderOptions);
+
+        btnClear.addEventListener("click", () => {
+          setStateArr([]);
+          onChange && onChange();
+          renderOptions();
+          updateButtonLabel();
+        });
+
+        btnClose.addEventListener("click", close);
+
+        document.addEventListener("click", (e) => {
+          if (!root.contains(e.target) && isOpen()) close();
+        });
+
+        updateButtonLabel();
+        return { open, close, updateButtonLabel };
+      }
+
+      // Cover candidates
+      function titleToCoverCandidates(title){
+        const base = (title || "").replace(/\.pdf$/i,"");
+        const cand1 = COVER_BASE_PATH + encodeURIComponent(base) + ".png";
+        const cand2 = COVER_BASE_PATH + encodeURIComponent(base) + ".jpg";
+        const slug = base
+          .normalize("NFD").replace(/[\u0300-\u036f]/g,"")
+          .toLowerCase().replace(/[^a-z0-9]+/g,"_").replace(/^_+|_+$/g,"");
+        const cand3 = COVER_BASE_PATH + slug + ".png";
+        const cand4 = COVER_BASE_PATH + slug + ".jpg";
+        const seen = new Set(); const out = [];
+        [cand1,cand2,cand3,cand4].forEach(p => { if(!seen.has(p)){ seen.add(p); out.push(p); }});
+        return out;
+      }
+
+      function nextCover(img){
+        try{
+          const list = (img.dataset.candidates || "").split("||").filter(Boolean);
+          let idx = parseInt(img.dataset.idx || "0", 10);
+          idx++;
+          if (idx < list.length){
+            img.dataset.idx = String(idx);
+            img.src = list[idx];
+          } else {
+            img.onerror = null;
+            img.src = placeholderSVG;
+          }
+        } catch(e){
+          img.onerror = null;
+          img.src = placeholderSVG;
+        }
+      }
+
+      function matchesRow(r){
+        const inMulti = (arr, field) => {
+          if (!arr || !arr.length) return true; // aucune coche => Tous
+          const rv = normalize(r[field]);
+          return arr.some(v => normalize(v) === rv);
+        };
+        return inMulti(state.Head,'Head')
+          && inMulti(state.Controller,'Controller')
+          && inMulti(state.Industrie,'Industrie')
+          && inMulti(state.Product,'Product');
+      }
+
+      function openPDF(filename){
+        const path = PDF_BASE_PATH + encodeURIComponent(ensurePdfName(filename));
+        try { window.open(path,'_blank'); } catch(_) { location.href = path; }
+      }
+
+      function renderCards(){
+        const grid = document.getElementById('pdfGrid');
+        grid.innerHTML = '';
+        let visible = 0;
+
+        reports.forEach(r => {
+          if (!matchesRow(r)) return;
+
+          const title = safe(r.Title,"Rapport");
+          const head = safe(r.Head);
+          const controller = safe(r.Controller);
+          const industrie = safe(r.Industrie);
+          const product = safe(r.Product);
+          const company = safe(r.Compagny);
+
+          const candidates = titleToCoverCandidates(title);
+          const first = candidates[0] || placeholderSVG;
+          const dataAttr = candidates.join("||").replace(/"/g,"%22");
+
+          const col = document.createElement('div');
+          col.className = 'col-md-6 col-lg-4 col-xl-3 mb-4';
+          col.innerHTML = `
+            <div class="pdf-card" onclick="openPDF('${title.replace(/'/g,"\\'")}')">
+              <img src="${first}" class="pdf-card-image" alt="${escapeHtml(title)}"
+                   data-candidates="${dataAttr}" data-idx="0"
+                   onerror="nextCover(this)">
+              <div class="pdf-card-body">
+                <div class="pdf-title">${escapeHtml(title)}</div>
+                <div class="pdf-info"><span class="pdf-label">Référence de tête:</span><span class="pdf-value">${escapeHtml(head)}</span></div>
+                <div class="pdf-info"><span class="pdf-label">Référence de contrôleur:</span><span class="pdf-value">${escapeHtml(controller)}</span></div>
+                <div class="pdf-info"><span class="pdf-label">Industrie:</span><span class="pdf-value">${escapeHtml(industrie)}</span></div>
+                <div class="pdf-info"><span class="pdf-label">Produit contrôlé:</span><span class="pdf-value">${escapeHtml(product)}</span></div>
+                <div class="pdf-info"><span class="pdf-label">Société:</span><span class="pdf-value">${escapeHtml(company)}</span></div>
+              </div>
+            </div>
+          `;
+          grid.appendChild(col);
+          visible++;
+        });
+
+        document.getElementById('resultCount').innerHTML =
+          `Affichage de <strong>${visible}</strong> rapport${visible>1?'s':''}`;
+      }
+
+      let msHead, msCtrl, msInd, msProd;
+
+      function initFilters(){
+        msHead = createMultiSelect(
+          "headSelect",
+          uniqueValues(reports,'Head'),
+          () => state.Head,
+          (arr) => state.Head = arr,
+          () => renderCards()
+        );
+
+        msCtrl = createMultiSelect(
+          "controllerSelect",
+          uniqueValues(reports,'Controller'),
+          () => state.Controller,
+          (arr) => state.Controller = arr,
+          () => renderCards()
+        );
+
+        msInd = createMultiSelect(
+          "industrySelect",
+          uniqueValues(reports,'Industrie'),
+          () => state.Industrie,
+          (arr) => state.Industrie = arr,
+          () => renderCards()
+        );
+
+        // ✅ Produit contrôlé: liste déroulante + coches (multi-select)
+        msProd = createMultiSelect(
+          "productSelect",
+          uniqueValues(reports,'Product'),
+          () => state.Product,
+          (arr) => state.Product = arr,
+          () => renderCards()
+        );
+      }
+
+      function resetFilters(){
+        state.Head = [];
+        state.Controller = [];
+        state.Industrie = [];
+        state.Product = [];
+        msHead && msHead.updateButtonLabel();
+        msCtrl && msCtrl.updateButtonLabel();
+        msInd && msInd.updateButtonLabel();
+        msProd && msProd.updateButtonLabel();
+        renderCards();
+      }
+
+      function wireEvents(){
+        document.getElementById('btnReset').addEventListener('click', resetFilters);
+      }
+
+      window.addEventListener('load', function(){
+        initFilters();
+        wireEvents();
+        renderCards(); // ✅ Sans sélection => tous les PDF
+      });
+    </script>
+  </body>
+</html>
